@@ -1,0 +1,41 @@
+{
+ "day": "2026-12-05",
+ "idx": 1,
+ "system": true,
+ "made_at": "2026-12-05T13:59:59+00:00",
+ "first": "2026-12-05T15:00+00:00",
+ "legs": [
+  {
+   "id": "c0c4d709b22b009d2a4c0c185c81b1c1",
+   "league": "E2",
+   "kickoff": "2026-12-05T15:00+00:00",
+   "home": "Peterborough United",
+   "away": "Oxford United",
+   "sel": "X2",
+   "p": 0.7238788596099449,
+   "odds": 1.45,
+   "src": "book",
+   "odds_now": 1.45,
+   "changes": [],
+   "flags": [],
+   "sq": null
+  },
+  {
+   "id": "6cbde05289c15c4d196f0654a5a9dbf6",
+   "league": "SP2",
+   "kickoff": "2026-12-05T15:15+00:00",
+   "home": "Sabadell FC",
+   "away": "SD Eibar",
+   "sel": "U",
+   "p": 0.7221848152598378,
+   "odds": 1.59,
+   "src": "book",
+   "odds_now": 1.59,
+   "changes": [],
+   "flags": [],
+   "sq": null
+  }
+ ],
+ "changed": 0,
+ "absent": 0
+}
