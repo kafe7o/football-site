@@ -1,0 +1,92 @@
+{
+ "day": "2026-12-06",
+ "idx": 0,
+ "system": "add",
+ "made_at": "2026-12-06T11:59:59+00:00",
+ "first": "2026-12-06T13:00+00:00",
+ "legs": [
+  {
+   "id": "fd:SP1:2026-12-06:Osasuna:Elche",
+   "league": "SP1",
+   "kickoff": "2026-12-06T13:00+00:00",
+   "home": "Osasuna",
+   "away": "Elche",
+   "sel": "O15",
+   "p": 0.7308,
+   "odds": 1.37,
+   "src": "est",
+   "odds_now": null,
+   "changes": [],
+   "flags": [],
+   "sq": null
+  },
+  {
+   "id": "fd:G1:2026-12-06:PAOK:Volos NFC",
+   "league": "G1",
+   "kickoff": "2026-12-06T17:30+00:00",
+   "home": "PAOK",
+   "away": "Volos NFC",
+   "sel": "O",
+   "p": 0.6837,
+   "odds": 1.44,
+   "src": "book",
+   "odds_now": 1.39,
+   "changes": [],
+   "flags": [
+    "коефициентът падна под 1.40 (1.39) - вече не е по правилото на майстора"
+   ],
+   "sq": null
+  },
+  {
+   "id": "fd:I2:2026-12-06:Cremonese:Catanzaro",
+   "league": "I2",
+   "kickoff": "2026-12-06T14:00+00:00",
+   "home": "Cremonese",
+   "away": "Catanzaro",
+   "sel": "U35",
+   "p": 0.6863,
+   "odds": 1.4,
+   "src": "est",
+   "odds_now": null,
+   "changes": [],
+   "flags": [],
+   "sq": null
+  },
+  {
+   "id": "fd:N1:2026-12-06:Ajax:Utrecht",
+   "league": "N1",
+   "kickoff": "2026-12-06T13:30+00:00",
+   "home": "Ajax",
+   "away": "Utrecht",
+   "sel": "O",
+   "p": 0.7154,
+   "odds": 1.34,
+   "src": "book",
+   "odds_now": 1.3,
+   "changes": [],
+   "flags": [
+    "коефициентът падна под 1.40 (1.30) - вече не е по правилото на майстора"
+   ],
+   "sq": null
+  },
+  {
+   "id": "fd:T1:2026-12-06:Besiktas:Samsunspor",
+   "league": "T1",
+   "kickoff": "2026-12-06T13:00+00:00",
+   "home": "Besiktas",
+   "away": "Samsunspor",
+   "sel": "O",
+   "p": 0.6656,
+   "odds": 1.42,
+   "src": "book",
+   "odds_now": 1.38,
+   "changes": [],
+   "flags": [
+    "коефициентът падна под 1.40 (1.38) - вече не е по правилото на майстора"
+   ],
+   "sq": null
+  }
+ ],
+ "changed": 3,
+ "absent": 0
+}
