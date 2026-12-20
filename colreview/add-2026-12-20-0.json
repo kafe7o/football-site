@@ -1,0 +1,88 @@
+{
+ "day": "2026-12-20",
+ "idx": 0,
+ "system": "add",
+ "made_at": "2026-12-20T12:29:59+00:00",
+ "first": "2026-12-20T13:30+00:00",
+ "legs": [
+  {
+   "id": "fd:EC:2026-12-20:Wealdstone:Barrow",
+   "league": "EC",
+   "kickoff": "2026-12-20T14:00+00:00",
+   "home": "Wealdstone",
+   "away": "Barrow",
+   "sel": "U35",
+   "p": 0.6742,
+   "odds": 1.45,
+   "src": "est",
+   "odds_now": null,
+   "changes": [],
+   "flags": [],
+   "sq": null
+  },
+  {
+   "id": "fd:SP1:2026-12-20:Alaves:Elche",
+   "league": "SP1",
+   "kickoff": "2026-12-20T17:30+00:00",
+   "home": "Alaves",
+   "away": "Elche",
+   "sel": "U35",
+   "p": 0.7083,
+   "odds": 1.38,
+   "src": "est",
+   "odds_now": null,
+   "changes": [],
+   "flags": [],
+   "sq": null
+  },
+  {
+   "id": "fd:B1:2026-12-20:Westerlo:Gent",
+   "league": "B1",
+   "kickoff": "2026-12-20T18:15+00:00",
+   "home": "Westerlo",
+   "away": "Gent",
+   "sel": "U35",
+   "p": 0.6554,
+   "odds": 1.49,
+   "src": "est",
+   "odds_now": null,
+   "changes": [],
+   "flags": [],
+   "sq": null
+  },
+  {
+   "id": "fd:I2:2026-12-20:Palermo:Virtus Entella",
+   "league": "I2",
+   "kickoff": "2026-12-20T16:15+00:00",
+   "home": "Palermo",
+   "away": "Virtus Entella",
+   "sel": "U35",
+   "p": 0.6727,
+   "odds": 1.43,
+   "src": "est",
+   "odds_now": null,
+   "changes": [],
+   "flags": [],
+   "sq": null
+  },
+  {
+   "id": "fd:N1:2026-12-20:Feyenoord:Twente",
+   "league": "N1",
+   "kickoff": "2026-12-20T13:30+00:00",
+   "home": "Feyenoord",
+   "away": "Twente",
+   "sel": "O",
+   "p": 0.6773,
+   "odds": 1.42,
+   "src": "book",
+   "odds_now": 1.38,
+   "changes": [],
+   "flags": [
+    "коефициентът падна под 1.40 (1.38) - вече не е по правилото на майстора"
+   ],
+   "sq": null
+  }
+ ],
+ "changed": 1,
+ "absent": 0
+}
