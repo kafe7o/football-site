@@ -1,0 +1,41 @@
+{
+ "day": "2026-12-20",
+ "idx": 1,
+ "system": true,
+ "made_at": "2026-12-20T14:14:59+00:00",
+ "first": "2026-12-20T15:15+00:00",
+ "legs": [
+  {
+   "id": "fd:I1:2026-12-20:Genoa:Udinese",
+   "league": "I1",
+   "kickoff": "2026-12-20T17:00+00:00",
+   "home": "Genoa",
+   "away": "Udinese",
+   "sel": "O15",
+   "p": 0.7443768261644184,
+   "odds": 1.42,
+   "src": "est",
+   "odds_now": null,
+   "changes": [],
+   "flags": [],
+   "sq": null
+  },
+  {
+   "id": "fd:SP2:2026-12-20:Tenerife:Oviedo",
+   "league": "SP2",
+   "kickoff": "2026-12-20T15:15+00:00",
+   "home": "Tenerife",
+   "away": "Oviedo",
+   "sel": "O15",
+   "p": 0.7267768261644185,
+   "odds": 1.4,
+   "src": "est",
+   "odds_now": null,
+   "changes": [],
+   "flags": [],
+   "sq": null
+  }
+ ],
+ "changed": 0,
+ "absent": 0
+}
