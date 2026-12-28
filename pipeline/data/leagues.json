@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-28",
  "band": [
   1.3,
   1.55
@@ -33,32 +33,32 @@
      "away": 0.3237
     },
     "current": {
-     "n": 150,
-     "avg": 2.793,
-     "over25": 0.5,
-     "cards": 4.15,
-     "cards_o45": 0.4067,
-     "corners": 9.73,
-     "corners_o95": 0.5067,
-     "btts": 0.5133,
-     "nil": 0.0667,
-     "home": 0.42,
-     "draw": 0.3,
-     "away": 0.28
+     "n": 160,
+     "avg": 2.831,
+     "over25": 0.5188,
+     "cards": 4.2,
+     "cards_o45": 0.4188,
+     "corners": 9.76,
+     "corners_o95": 0.5062,
+     "btts": 0.525,
+     "nil": 0.0625,
+     "home": 0.4313,
+     "draw": 0.2938,
+     "away": 0.275
     },
     "all": {
-     "n": 5470,
-     "avg": 2.799,
-     "over25": 0.5366,
-     "cards": 3.45,
-     "cards_o45": 0.2782,
+     "n": 5480,
+     "avg": 2.8,
+     "over25": 0.537,
+     "cards": 3.46,
+     "cards_o45": 0.2788,
      "corners": 10.48,
-     "corners_o95": 0.5898,
-     "btts": 0.5221,
-     "nil": 0.0669,
-     "home": 0.4448,
-     "draw": 0.2402,
-     "away": 0.315
+     "corners_o95": 0.5896,
+     "btts": 0.5224,
+     "nil": 0.0668,
+     "home": 0.4451,
+     "draw": 0.2401,
+     "away": 0.3148
     }
    },
    "goals_by_season": {
@@ -259,31 +259,31 @@
      "away": 0.3
     },
     "2026/2027": {
-     "n": 150,
-     "avg": 2.793,
-     "over25": 0.5,
-     "cards": 4.15,
-     "cards_o45": 0.4067,
-     "corners": 9.73,
-     "corners_o95": 0.5067,
-     "btts": 0.5133,
-     "nil": 0.0667,
-     "home": 0.42,
-     "draw": 0.3,
-     "away": 0.28
+     "n": 160,
+     "avg": 2.831,
+     "over25": 0.5188,
+     "cards": 4.2,
+     "cards_o45": 0.4188,
+     "corners": 9.76,
+     "corners_o95": 0.5062,
+     "btts": 0.525,
+     "nil": 0.0625,
+     "home": 0.4313,
+     "draw": 0.2938,
+     "away": 0.275
     }
    },
    "toto": {
     "all": {
-     "n": 962,
-     "fav_expected": 0.6893,
-     "fav_actual": 0.7089,
-     "diff": 0.0196,
-     "se": 0.0149,
-     "t": 1.32,
-     "roi": 0.009,
+     "n": 965,
+     "fav_expected": 0.6894,
+     "fav_actual": 0.7088,
+     "diff": 0.0194,
+     "se": 0.0148,
+     "t": 1.3,
+     "roi": 0.0086,
      "draw_expected": 0.1916,
-     "draw_actual": 0.1663
+     "draw_actual": 0.1668
     },
     "2012-2019": {
      "n": 435,
@@ -297,28 +297,28 @@
      "draw_actual": 0.1517
     },
     "2019-2026": {
-     "n": 527,
-     "fav_expected": 0.689,
-     "fav_actual": 0.704,
-     "diff": 0.015,
-     "se": 0.0201,
-     "t": 0.74,
-     "roi": 0.0048,
-     "draw_expected": 0.1876,
-     "draw_actual": 0.1784
+     "n": 530,
+     "fav_expected": 0.6892,
+     "fav_actual": 0.7038,
+     "diff": 0.0145,
+     "se": 0.02,
+     "t": 0.73,
+     "roi": 0.0041,
+     "draw_expected": 0.1875,
+     "draw_actual": 0.1792
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 5470,
+    "n": 5480,
     "fav_expected": 0.547,
-    "fav_actual": 0.5483,
+    "fav_actual": 0.5484,
     "diff": 0.0013,
     "se": 0.0065,
     "t": 0.2,
     "roi": -0.0254,
     "draw_expected": 0.239,
-    "draw_actual": 0.2402
+    "draw_actual": 0.2401
    },
    "after_break": {
     "after": {
@@ -333,15 +333,15 @@
      "draw_actual": 0.2403
     },
     "other": {
-     "n": 4854,
-     "fav_expected": 0.5475,
-     "fav_actual": 0.5441,
+     "n": 4864,
+     "fav_expected": 0.5476,
+     "fav_actual": 0.5442,
      "diff": -0.0034,
      "se": 0.0069,
      "t": -0.5,
      "roi": -0.0349,
-     "draw_expected": 0.2386,
-     "draw_actual": 0.2402
+     "draw_expected": 0.2385,
+     "draw_actual": 0.2401
     },
     "goals_after": {
      "n": 616,
@@ -375,49 +375,49 @@
    "referees": [
     {
      "name": "S Attwell",
-     "n": 44,
-     "yellows": 4.48,
+     "n": 43,
+     "yellows": 4.53,
      "reds": 0.14,
-     "fouls": 22.2,
-     "goals": 2.84,
-     "o45": 0.477,
-     "home_win": 0.295
-    },
-    {
-     "name": "S Hooper",
-     "n": 35,
-     "yellows": 4.46,
-     "reds": 0.11,
-     "fouls": 21.7,
-     "goals": 3.11,
-     "o45": 0.429,
-     "home_win": 0.457
+     "fouls": 22.4,
+     "goals": 2.81,
+     "o45": 0.488,
+     "home_win": 0.302
     },
     {
      "name": "J Brooks",
-     "n": 31,
-     "yellows": 4.45,
-     "reds": 0.26,
-     "fouls": 21.1,
-     "goals": 2.87,
-     "o45": 0.484,
-     "home_win": 0.548
+     "n": 32,
+     "yellows": 4.53,
+     "reds": 0.28,
+     "fouls": 21.5,
+     "goals": 2.84,
+     "o45": 0.5,
+     "home_win": 0.531
+    },
+    {
+     "name": "S Hooper",
+     "n": 34,
+     "yellows": 4.47,
+     "reds": 0.12,
+     "fouls": 21.9,
+     "goals": 3.06,
+     "o45": 0.441,
+     "home_win": 0.5
     },
     {
      "name": "D England",
-     "n": 44,
-     "yellows": 4.11,
-     "reds": 0.11,
-     "fouls": 22.2,
-     "goals": 2.73,
-     "o45": 0.386,
-     "home_win": 0.523
+     "n": 43,
+     "yellows": 4.16,
+     "reds": 0.12,
+     "fouls": 22.3,
+     "goals": 2.77,
+     "o45": 0.395,
+     "home_win": 0.512
     },
     {
      "name": "P Bankes",
      "n": 45,
      "yellows": 4.04,
-     "reds": 0.2,
+     "reds": 0.22,
      "fouls": 22.4,
      "goals": 2.73,
      "o45": 0.422,
@@ -426,52 +426,62 @@
     {
      "name": "C Kavanagh",
      "n": 55,
-     "yellows": 3.93,
+     "yellows": 3.96,
      "reds": 0.15,
-     "fouls": 22.8,
-     "goals": 2.53,
+     "fouls": 22.7,
+     "goals": 2.58,
      "o45": 0.382,
-     "home_win": 0.455
+     "home_win": 0.473
     },
     {
      "name": "R Jones",
-     "n": 39,
-     "yellows": 3.9,
+     "n": 38,
+     "yellows": 3.89,
      "reds": 0.03,
-     "fouls": 23.5,
-     "goals": 3.0,
-     "o45": 0.385,
-     "home_win": 0.385
+     "fouls": 23.2,
+     "goals": 3.03,
+     "o45": 0.395,
+     "home_win": 0.395
     },
     {
      "name": "J Gillett",
-     "n": 44,
-     "yellows": 3.84,
+     "n": 45,
+     "yellows": 3.89,
      "reds": 0.02,
      "fouls": 21.2,
-     "goals": 2.95,
-     "o45": 0.341,
-     "home_win": 0.273
+     "goals": 3.0,
+     "o45": 0.356,
+     "home_win": 0.289
     },
     {
      "name": "T Harrington",
-     "n": 27,
-     "yellows": 3.78,
-     "reds": 0.11,
-     "fouls": 21.8,
-     "goals": 2.33,
-     "o45": 0.37,
-     "home_win": 0.296
+     "n": 26,
+     "yellows": 3.77,
+     "reds": 0.08,
+     "fouls": 21.7,
+     "goals": 2.35,
+     "o45": 0.385,
+     "home_win": 0.269
     },
     {
      "name": "T Robinson",
-     "n": 18,
-     "yellows": 3.72,
-     "reds": 0.11,
+     "n": 17,
+     "yellows": 3.71,
+     "reds": 0.12,
      "fouls": 22.4,
-     "goals": 2.39,
-     "o45": 0.222,
-     "home_win": 0.389
+     "goals": 2.53,
+     "o45": 0.235,
+     "home_win": 0.412
+    },
+    {
+     "name": "S Barrott",
+     "n": 47,
+     "yellows": 3.68,
+     "reds": 0.06,
+     "fouls": 19.9,
+     "goals": 3.06,
+     "o45": 0.277,
+     "home_win": 0.383
     },
     {
      "name": "M Salisbury",
@@ -494,42 +504,22 @@
      "home_win": 0.45
     },
     {
-     "name": "S Barrott",
-     "n": 48,
-     "yellows": 3.65,
-     "reds": 0.06,
-     "fouls": 19.8,
-     "goals": 3.19,
-     "o45": 0.25,
-     "home_win": 0.354
-    },
-    {
      "name": "T Bramall",
      "n": 38,
      "yellows": 3.58,
-     "reds": 0.18,
-     "fouls": 20.9,
-     "goals": 2.53,
+     "reds": 0.21,
+     "fouls": 20.7,
+     "goals": 2.66,
      "o45": 0.316,
      "home_win": 0.421
     },
     {
-     "name": "C Pawson",
-     "n": 41,
-     "yellows": 3.46,
-     "reds": 0.15,
-     "fouls": 22.3,
-     "goals": 2.85,
-     "o45": 0.268,
-     "home_win": 0.366
-    },
-    {
      "name": "A Madley",
      "n": 43,
-     "yellows": 3.4,
+     "yellows": 3.44,
      "reds": 0.09,
-     "fouls": 23.0,
-     "goals": 2.72,
+     "fouls": 23.2,
+     "goals": 2.81,
      "o45": 0.279,
      "home_win": 0.372
     },
@@ -544,6 +534,16 @@
      "home_win": 0.375
     },
     {
+     "name": "C Pawson",
+     "n": 40,
+     "yellows": 3.38,
+     "reds": 0.12,
+     "fouls": 22.1,
+     "goals": 2.88,
+     "o45": 0.25,
+     "home_win": 0.35
+    },
+    {
      "name": "F Hallam",
      "n": 9,
      "yellows": 3.33,
@@ -555,23 +555,23 @@
     },
     {
      "name": "A Taylor",
-     "n": 47,
-     "yellows": 3.3,
-     "reds": 0.15,
-     "fouls": 20.7,
-     "goals": 3.15,
-     "o45": 0.298,
-     "home_win": 0.404
+     "n": 45,
+     "yellows": 3.33,
+     "reds": 0.13,
+     "fouls": 20.4,
+     "goals": 3.16,
+     "o45": 0.311,
+     "home_win": 0.4
     },
     {
      "name": "M Oliver",
-     "n": 52,
-     "yellows": 3.25,
-     "reds": 0.17,
+     "n": 51,
+     "yellows": 3.18,
+     "reds": 0.18,
      "fouls": 23.1,
-     "goals": 2.5,
-     "o45": 0.192,
-     "home_win": 0.346
+     "goals": 2.51,
+     "o45": 0.176,
+     "home_win": 0.353
     }
    ]
   },
@@ -603,32 +603,32 @@
      "away": 0.2995
     },
     "current": {
-     "n": 252,
-     "avg": 2.825,
-     "over25": 0.5595,
-     "cards": 3.86,
-     "cards_o45": 0.3532,
-     "corners": 10.46,
-     "corners_o95": 0.5833,
-     "btts": 0.5913,
-     "nil": 0.0516,
-     "home": 0.4325,
-     "draw": 0.2738,
-     "away": 0.2937
+     "n": 264,
+     "avg": 2.845,
+     "over25": 0.5568,
+     "cards": 3.89,
+     "cards_o45": 0.3598,
+     "corners": 10.5,
+     "corners_o95": 0.5871,
+     "btts": 0.5985,
+     "nil": 0.0492,
+     "home": 0.4356,
+     "draw": 0.2765,
+     "away": 0.2879
     },
     "all": {
-     "n": 7980,
-     "avg": 2.569,
+     "n": 7992,
+     "avg": 2.57,
      "over25": 0.4817,
      "cards": 3.42,
-     "cards_o45": 0.2745,
-     "corners": 10.36,
-     "corners_o95": 0.5699,
-     "btts": 0.5203,
-     "nil": 0.0758,
-     "home": 0.4307,
-     "draw": 0.269,
-     "away": 0.3003
+     "cards_o45": 0.2748,
+     "corners": 10.37,
+     "corners_o95": 0.57,
+     "btts": 0.5206,
+     "nil": 0.0757,
+     "home": 0.4308,
+     "draw": 0.2691,
+     "away": 0.3001
     }
    },
    "goals_by_season": {
@@ -829,31 +829,31 @@
      "away": 0.3188
     },
     "2026/2027": {
-     "n": 252,
-     "avg": 2.825,
-     "over25": 0.5595,
-     "cards": 3.86,
-     "cards_o45": 0.3532,
-     "corners": 10.46,
-     "corners_o95": 0.5833,
-     "btts": 0.5913,
-     "nil": 0.0516,
-     "home": 0.4325,
-     "draw": 0.2738,
-     "away": 0.2937
+     "n": 264,
+     "avg": 2.845,
+     "over25": 0.5568,
+     "cards": 3.89,
+     "cards_o45": 0.3598,
+     "corners": 10.5,
+     "corners_o95": 0.5871,
+     "btts": 0.5985,
+     "nil": 0.0492,
+     "home": 0.4356,
+     "draw": 0.2765,
+     "away": 0.2879
     }
    },
    "toto": {
     "all": {
-     "n": 530,
-     "fav_expected": 0.6725,
-     "fav_actual": 0.6547,
-     "diff": -0.0177,
+     "n": 532,
+     "fav_expected": 0.6724,
+     "fav_actual": 0.6541,
+     "diff": -0.0183,
      "se": 0.0203,
-     "t": -0.87,
-     "roi": -0.0518,
+     "t": -0.9,
+     "roi": -0.0528,
      "draw_expected": 0.2034,
-     "draw_actual": 0.2264
+     "draw_actual": 0.2274
     },
     "2012-2019": {
      "n": 233,
@@ -867,28 +867,28 @@
      "draw_actual": 0.2189
     },
     "2019-2026": {
-     "n": 297,
-     "fav_expected": 0.6753,
-     "fav_actual": 0.6364,
-     "diff": -0.0389,
-     "se": 0.0271,
-     "t": -1.44,
-     "roi": -0.0823,
+     "n": 299,
+     "fav_expected": 0.6752,
+     "fav_actual": 0.6355,
+     "diff": -0.0397,
+     "se": 0.027,
+     "t": -1.47,
+     "roi": -0.0837,
      "draw_expected": 0.1991,
-     "draw_actual": 0.2323
+     "draw_actual": 0.2341
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 7980,
+    "n": 7992,
     "fav_expected": 0.4728,
-    "fav_actual": 0.4684,
-    "diff": -0.0044,
+    "fav_actual": 0.4686,
+    "diff": -0.0042,
     "se": 0.0055,
-    "t": -0.8,
-    "roi": -0.0514,
+    "t": -0.77,
+    "roi": -0.051,
     "draw_expected": 0.2688,
-    "draw_actual": 0.269
+    "draw_actual": 0.2691
    },
    "after_break": {
     "after": {
@@ -903,15 +903,15 @@
      "draw_actual": 0.3029
     },
     "other": {
-     "n": 6993,
+     "n": 7005,
      "fav_expected": 0.4731,
-     "fav_actual": 0.4689,
-     "diff": -0.0042,
+     "fav_actual": 0.4691,
+     "diff": -0.004,
      "se": 0.0059,
-     "t": -0.72,
-     "roi": -0.0507,
+     "t": -0.69,
+     "roi": -0.0502,
      "draw_expected": 0.2687,
-     "draw_actual": 0.2643
+     "draw_actual": 0.2644
     },
     "goals_after": {
      "n": 987,
@@ -945,13 +945,13 @@
    "referees": [
     {
      "name": "T Robinson",
-     "n": 21,
-     "yellows": 4.81,
-     "reds": 0.1,
-     "fouls": 25.7,
-     "goals": 2.33,
-     "o45": 0.524,
-     "home_win": 0.429
+     "n": 22,
+     "yellows": 4.86,
+     "reds": 0.09,
+     "fouls": 26.1,
+     "goals": 2.32,
+     "o45": 0.545,
+     "home_win": 0.409
     },
     {
      "name": "J Simpson",
@@ -974,34 +974,24 @@
      "home_win": 0.353
     },
     {
-     "name": "L Doughty",
-     "n": 25,
-     "yellows": 4.44,
-     "reds": 0.16,
-     "fouls": 22.1,
-     "goals": 2.68,
-     "o45": 0.44,
-     "home_win": 0.32
-    },
-    {
-     "name": "E Duckworth",
-     "n": 14,
-     "yellows": 4.43,
-     "reds": 0,
-     "fouls": 21.1,
-     "goals": 2.21,
-     "o45": 0.5,
-     "home_win": 0.143
-    },
-    {
      "name": "S Martin",
      "n": 46,
-     "yellows": 4.41,
+     "yellows": 4.43,
      "reds": 0.09,
      "fouls": 23.1,
      "goals": 2.54,
-     "o45": 0.457,
+     "o45": 0.478,
      "home_win": 0.283
+    },
+    {
+     "name": "E Duckworth",
+     "n": 15,
+     "yellows": 4.4,
+     "reds": 0.07,
+     "fouls": 21.1,
+     "goals": 2.4,
+     "o45": 0.467,
+     "home_win": 0.2
     },
     {
      "name": "E Bell",
@@ -1014,64 +1004,64 @@
      "home_win": 0.458
     },
     {
-     "name": "A Backhouse",
-     "n": 41,
-     "yellows": 4.1,
-     "reds": 0.07,
-     "fouls": 20.6,
-     "goals": 3.02,
-     "o45": 0.415,
-     "home_win": 0.61
-    },
-    {
-     "name": "T Reeves",
-     "n": 15,
-     "yellows": 4.07,
-     "reds": 0.07,
-     "fouls": 21.1,
-     "goals": 2.27,
-     "o45": 0.333,
-     "home_win": 0.533
-    },
-    {
-     "name": "T Kirk",
-     "n": 34,
-     "yellows": 4.03,
+     "name": "L Doughty",
+     "n": 24,
+     "yellows": 4.29,
      "reds": 0.12,
      "fouls": 21.8,
-     "goals": 2.85,
-     "o45": 0.294,
-     "home_win": 0.324
+     "goals": 2.67,
+     "o45": 0.417,
+     "home_win": 0.292
     },
     {
      "name": "M Donohue",
      "n": 46,
-     "yellows": 4.0,
-     "reds": 0.2,
+     "yellows": 4.17,
+     "reds": 0.17,
      "fouls": 22.3,
-     "goals": 2.33,
-     "o45": 0.457,
+     "goals": 2.3,
+     "o45": 0.478,
      "home_win": 0.435
     },
     {
-     "name": "F Hallam",
+     "name": "A Backhouse",
      "n": 40,
-     "yellows": 3.95,
-     "reds": 0.03,
-     "fouls": 23.3,
-     "goals": 2.35,
-     "o45": 0.375,
-     "home_win": 0.3
+     "yellows": 4.15,
+     "reds": 0.05,
+     "fouls": 20.5,
+     "goals": 2.95,
+     "o45": 0.425,
+     "home_win": 0.625
     },
     {
-     "name": "R Madley",
-     "n": 30,
-     "yellows": 3.93,
-     "reds": 0.27,
+     "name": "T Kirk",
+     "n": 34,
+     "yellows": 4.06,
+     "reds": 0.18,
+     "fouls": 21.7,
+     "goals": 2.91,
+     "o45": 0.294,
+     "home_win": 0.324
+    },
+    {
+     "name": "T Reeves",
+     "n": 16,
+     "yellows": 4.0,
+     "reds": 0.06,
      "fouls": 21.1,
-     "goals": 2.33,
-     "o45": 0.433,
-     "home_win": 0.467
+     "goals": 2.31,
+     "o45": 0.312,
+     "home_win": 0.562
+    },
+    {
+     "name": "F Hallam",
+     "n": 41,
+     "yellows": 3.93,
+     "reds": 0.02,
+     "fouls": 23.4,
+     "goals": 2.32,
+     "o45": 0.366,
+     "home_win": 0.317
     },
     {
      "name": "M Corlett",
@@ -1084,24 +1074,14 @@
      "home_win": 0.5
     },
     {
-     "name": "T Bramall",
-     "n": 11,
-     "yellows": 3.82,
-     "reds": 0.09,
-     "fouls": 22.5,
-     "goals": 2.64,
-     "o45": 0.273,
-     "home_win": 0.818
-    },
-    {
-     "name": "B Toner",
-     "n": 27,
-     "yellows": 3.81,
-     "reds": 0.19,
-     "fouls": 24.7,
-     "goals": 2.44,
-     "o45": 0.296,
-     "home_win": 0.407
+     "name": "R Madley",
+     "n": 30,
+     "yellows": 3.9,
+     "reds": 0.27,
+     "fouls": 20.7,
+     "goals": 2.37,
+     "o45": 0.4,
+     "home_win": 0.467
     },
     {
      "name": "T Harrington",
@@ -1111,6 +1091,16 @@
      "fouls": 22.7,
      "goals": 2.9,
      "o45": 0.1,
+     "home_win": 0.8
+    },
+    {
+     "name": "T Bramall",
+     "n": 10,
+     "yellows": 3.8,
+     "reds": 0.1,
+     "fouls": 22.4,
+     "goals": 2.6,
+     "o45": 0.3,
      "home_win": 0.8
     },
     {
@@ -1124,24 +1114,34 @@
      "home_win": 0.5
     },
     {
+     "name": "B Toner",
+     "n": 26,
+     "yellows": 3.77,
+     "reds": 0.19,
+     "fouls": 24.9,
+     "goals": 2.42,
+     "o45": 0.269,
+     "home_win": 0.385
+    },
+    {
+     "name": "A Herczeg",
+     "n": 36,
+     "yellows": 3.75,
+     "reds": 0.17,
+     "fouls": 22.6,
+     "goals": 2.83,
+     "o45": 0.306,
+     "home_win": 0.5
+    },
+    {
      "name": "J Bell",
      "n": 34,
      "yellows": 3.71,
      "reds": 0.06,
-     "fouls": 21.2,
-     "goals": 2.62,
+     "fouls": 21.3,
+     "goals": 2.56,
      "o45": 0.235,
-     "home_win": 0.618
-    },
-    {
-     "name": "A Herczeg",
-     "n": 37,
-     "yellows": 3.68,
-     "reds": 0.19,
-     "fouls": 22.4,
-     "goals": 2.86,
-     "o45": 0.297,
-     "home_win": 0.514
+     "home_win": 0.588
     },
     {
      "name": "L Smith",
@@ -1155,23 +1155,23 @@
     },
     {
      "name": "J Smith",
-     "n": 45,
-     "yellows": 3.67,
+     "n": 44,
+     "yellows": 3.66,
      "reds": 0.18,
      "fouls": 21.7,
-     "goals": 2.58,
-     "o45": 0.4,
-     "home_win": 0.444
+     "goals": 2.61,
+     "o45": 0.409,
+     "home_win": 0.432
     },
     {
      "name": "W Finnie",
-     "n": 23,
-     "yellows": 3.52,
-     "reds": 0.17,
-     "fouls": 21.0,
-     "goals": 2.65,
-     "o45": 0.348,
-     "home_win": 0.391
+     "n": 22,
+     "yellows": 3.5,
+     "reds": 0.18,
+     "fouls": 21.2,
+     "goals": 2.5,
+     "o45": 0.364,
+     "home_win": 0.409
     },
     {
      "name": "J Busby",
@@ -1184,16 +1184,6 @@
      "home_win": 0.395
     },
     {
-     "name": "O Langford",
-     "n": 49,
-     "yellows": 3.41,
-     "reds": 0.18,
-     "fouls": 21.1,
-     "goals": 2.67,
-     "o45": 0.286,
-     "home_win": 0.367
-    },
-    {
      "name": "R Jones",
      "n": 10,
      "yellows": 3.4,
@@ -1204,44 +1194,54 @@
      "home_win": 0.4
     },
     {
+     "name": "O Langford",
+     "n": 48,
+     "yellows": 3.4,
+     "reds": 0.19,
+     "fouls": 21.0,
+     "goals": 2.69,
+     "o45": 0.292,
+     "home_win": 0.375
+    },
+    {
      "name": "J Linington",
-     "n": 29,
-     "yellows": 3.38,
-     "reds": 0.1,
-     "fouls": 19.9,
-     "goals": 2.72,
-     "o45": 0.241,
-     "home_win": 0.517
+     "n": 28,
+     "yellows": 3.36,
+     "reds": 0.11,
+     "fouls": 19.6,
+     "goals": 2.71,
+     "o45": 0.25,
+     "home_win": 0.5
     },
     {
      "name": "T Nield",
-     "n": 46,
-     "yellows": 3.35,
+     "n": 45,
+     "yellows": 3.36,
      "reds": 0.09,
-     "fouls": 23.0,
+     "fouls": 23.1,
      "goals": 2.67,
-     "o45": 0.261,
-     "home_win": 0.478
+     "o45": 0.267,
+     "home_win": 0.467
     },
     {
      "name": "S Allison",
      "n": 43,
-     "yellows": 3.33,
-     "reds": 0.12,
+     "yellows": 3.26,
+     "reds": 0.09,
      "fouls": 22.4,
-     "goals": 2.4,
+     "goals": 2.49,
      "o45": 0.279,
-     "home_win": 0.488
+     "home_win": 0.465
     },
     {
      "name": "D Whitestone",
-     "n": 35,
-     "yellows": 3.11,
+     "n": 34,
+     "yellows": 3.18,
      "reds": 0.09,
-     "fouls": 23.5,
-     "goals": 2.31,
-     "o45": 0.171,
-     "home_win": 0.314
+     "fouls": 23.3,
+     "goals": 2.24,
+     "o45": 0.176,
+     "home_win": 0.294
     },
     {
      "name": "A Davies",
@@ -1255,23 +1255,23 @@
     },
     {
      "name": "G Ward",
-     "n": 46,
-     "yellows": 3.07,
+     "n": 45,
+     "yellows": 3.09,
      "reds": 0.11,
      "fouls": 21.0,
-     "goals": 2.72,
-     "o45": 0.261,
-     "home_win": 0.478
+     "goals": 2.67,
+     "o45": 0.267,
+     "home_win": 0.467
     },
     {
      "name": "A Kitchen",
-     "n": 48,
-     "yellows": 2.96,
-     "reds": 0.06,
-     "fouls": 22.5,
-     "goals": 2.56,
-     "o45": 0.188,
-     "home_win": 0.479
+     "n": 49,
+     "yellows": 3.02,
+     "reds": 0.08,
+     "fouls": 22.3,
+     "goals": 2.55,
+     "o45": 0.204,
+     "home_win": 0.469
     },
     {
      "name": "P Tierney",
@@ -1285,13 +1285,13 @@
     },
     {
      "name": "D Webb",
-     "n": 49,
-     "yellows": 2.61,
+     "n": 48,
+     "yellows": 2.62,
      "reds": 0.04,
-     "fouls": 20.4,
-     "goals": 2.65,
-     "o45": 0.102,
-     "home_win": 0.388
+     "fouls": 20.3,
+     "goals": 2.69,
+     "o45": 0.104,
+     "home_win": 0.375
     },
     {
      "name": "B Speedie",
@@ -1333,32 +1333,32 @@
      "away": 0.3164
     },
     "current": {
-     "n": 219,
-     "avg": 2.772,
-     "over25": 0.5205,
+     "n": 232,
+     "avg": 2.737,
+     "over25": 0.5043,
      "cards": 3.74,
-     "cards_o45": 0.3059,
+     "cards_o45": 0.306,
      "corners": 10.77,
-     "corners_o95": 0.6256,
-     "btts": 0.5799,
-     "nil": 0.0776,
-     "home": 0.3973,
-     "draw": 0.3059,
-     "away": 0.2968
+     "corners_o95": 0.6121,
+     "btts": 0.5733,
+     "nil": 0.0733,
+     "home": 0.3879,
+     "draw": 0.306,
+     "away": 0.306
     },
     "all": {
-     "n": 7795,
+     "n": 7808,
      "avg": 2.61,
-     "over25": 0.4906,
+     "over25": 0.4901,
      "cards": 3.3,
-     "cards_o45": 0.2505,
+     "cards_o45": 0.2506,
      "corners": 10.51,
-     "corners_o95": 0.5906,
-     "btts": 0.5183,
-     "nil": 0.0743,
-     "home": 0.4294,
-     "draw": 0.2599,
-     "away": 0.3107
+     "corners_o95": 0.5903,
+     "btts": 0.5182,
+     "nil": 0.0742,
+     "home": 0.429,
+     "draw": 0.26,
+     "away": 0.311
     }
    },
    "goals_by_season": {
@@ -1559,18 +1559,18 @@
      "away": 0.288
     },
     "2026/2027": {
-     "n": 219,
-     "avg": 2.772,
-     "over25": 0.5205,
+     "n": 232,
+     "avg": 2.737,
+     "over25": 0.5043,
      "cards": 3.74,
-     "cards_o45": 0.3059,
+     "cards_o45": 0.306,
      "corners": 10.77,
-     "corners_o95": 0.6256,
-     "btts": 0.5799,
-     "nil": 0.0776,
-     "home": 0.3973,
-     "draw": 0.3059,
-     "away": 0.2968
+     "corners_o95": 0.6121,
+     "btts": 0.5733,
+     "nil": 0.0733,
+     "home": 0.3879,
+     "draw": 0.306,
+     "away": 0.306
     }
    },
    "toto": {
@@ -1610,28 +1610,28 @@
     "confirmed": false
    },
    "favourites": {
-    "n": 7794,
+    "n": 7807,
     "fav_expected": 0.473,
     "fav_actual": 0.4815,
-    "diff": 0.0086,
+    "diff": 0.0085,
     "se": 0.0056,
-    "t": 1.54,
-    "roi": -0.0297,
+    "t": 1.53,
+    "roi": -0.0299,
     "draw_expected": 0.2653,
-    "draw_actual": 0.2599
+    "draw_actual": 0.26
    },
    "after_break": {
     "after": null,
     "other": {
-     "n": 7782,
+     "n": 7795,
      "fav_expected": 0.473,
-     "fav_actual": 0.4819,
+     "fav_actual": 0.4818,
      "diff": 0.0089,
      "se": 0.0056,
-     "t": 1.6,
-     "roi": -0.0292,
+     "t": 1.59,
+     "roi": -0.0293,
      "draw_expected": 0.2653,
-     "draw_actual": 0.2596
+     "draw_actual": 0.2597
     },
     "goals_after": {
      "n": 12,
@@ -1660,16 +1660,6 @@
      "home_win": 0.4
     },
     {
-     "name": "T Kirk",
-     "n": 10,
-     "yellows": 4.9,
-     "reds": 0,
-     "fouls": 22.8,
-     "goals": 3.2,
-     "o45": 0.4,
-     "home_win": 0.3
-    },
-    {
      "name": "O Yates",
      "n": 33,
      "yellows": 4.67,
@@ -1680,14 +1670,14 @@
      "home_win": 0.424
     },
     {
-     "name": "S Stockbridge",
-     "n": 35,
-     "yellows": 4.63,
-     "reds": 0.17,
-     "fouls": 23.8,
-     "goals": 2.54,
-     "o45": 0.457,
-     "home_win": 0.4
+     "name": "T Kirk",
+     "n": 9,
+     "yellows": 4.56,
+     "reds": 0,
+     "fouls": 22.0,
+     "goals": 3.22,
+     "o45": 0.333,
+     "home_win": 0.333
     },
     {
      "name": "J O'Connor",
@@ -1710,6 +1700,16 @@
      "home_win": 0.357
     },
     {
+     "name": "S Stockbridge",
+     "n": 34,
+     "yellows": 4.53,
+     "reds": 0.18,
+     "fouls": 23.9,
+     "goals": 2.53,
+     "o45": 0.441,
+     "home_win": 0.412
+    },
+    {
      "name": "J Oldham",
      "n": 10,
      "yellows": 4.5,
@@ -1718,16 +1718,6 @@
      "goals": 2.6,
      "o45": 0.6,
      "home_win": 0.1
-    },
-    {
-     "name": "D Bourne",
-     "n": 10,
-     "yellows": 4.4,
-     "reds": 0.2,
-     "fouls": 22.6,
-     "goals": 2.1,
-     "o45": 0.5,
-     "home_win": 0.4
     },
     {
      "name": "L Doughty",
@@ -1740,54 +1730,64 @@
      "home_win": 0.214
     },
     {
+     "name": "R Ricardo",
+     "n": 11,
+     "yellows": 4.27,
+     "reds": 0.09,
+     "fouls": 19.8,
+     "goals": 2.73,
+     "o45": 0.455,
+     "home_win": 0.364
+    },
+    {
      "name": "S Jackson",
-     "n": 12,
-     "yellows": 4.17,
+     "n": 13,
+     "yellows": 4.23,
      "reds": 0.08,
-     "fouls": 22.8,
-     "goals": 2.17,
-     "o45": 0.333,
-     "home_win": 0.5
-    },
-    {
-     "name": "J Miles",
-     "n": 20,
-     "yellows": 4.15,
-     "reds": 0.4,
-     "fouls": 23.9,
-     "goals": 2.55,
-     "o45": 0.4,
-     "home_win": 0.45
-    },
-    {
-     "name": "C Brook",
-     "n": 33,
-     "yellows": 4.03,
-     "reds": 0.15,
-     "fouls": 22.5,
-     "goals": 3.0,
-     "o45": 0.333,
-     "home_win": 0.424
+     "fouls": 22.4,
+     "goals": 2.15,
+     "o45": 0.385,
+     "home_win": 0.462
     },
     {
      "name": "S Mather",
-     "n": 32,
-     "yellows": 4.0,
+     "n": 31,
+     "yellows": 4.06,
      "reds": 0.16,
-     "fouls": 22.5,
-     "goals": 2.75,
-     "o45": 0.375,
-     "home_win": 0.5
+     "fouls": 22.9,
+     "goals": 2.77,
+     "o45": 0.387,
+     "home_win": 0.484
     },
     {
-     "name": "R Ricardo",
-     "n": 12,
-     "yellows": 4.0,
-     "reds": 0.08,
-     "fouls": 20.2,
-     "goals": 2.75,
-     "o45": 0.417,
-     "home_win": 0.417
+     "name": "C Brook",
+     "n": 34,
+     "yellows": 4.06,
+     "reds": 0.21,
+     "fouls": 22.6,
+     "goals": 2.94,
+     "o45": 0.353,
+     "home_win": 0.412
+    },
+    {
+     "name": "J Miles",
+     "n": 19,
+     "yellows": 4.05,
+     "reds": 0.37,
+     "fouls": 23.4,
+     "goals": 2.53,
+     "o45": 0.368,
+     "home_win": 0.474
+    },
+    {
+     "name": "D Rock",
+     "n": 31,
+     "yellows": 4.03,
+     "reds": 0.03,
+     "fouls": 22.0,
+     "goals": 2.19,
+     "o45": 0.323,
+     "home_win": 0.387
     },
     {
      "name": "O Mackey",
@@ -1798,6 +1798,16 @@
      "goals": 1.8,
      "o45": 0.4,
      "home_win": 0.3
+    },
+    {
+     "name": "D Bourne",
+     "n": 9,
+     "yellows": 4.0,
+     "reds": 0.22,
+     "fouls": 22.3,
+     "goals": 2.22,
+     "o45": 0.444,
+     "home_win": 0.333
     },
     {
      "name": "C Breakspear",
@@ -1820,16 +1830,6 @@
      "home_win": 0.3
     },
     {
-     "name": "D Rock",
-     "n": 32,
-     "yellows": 3.94,
-     "reds": 0.03,
-     "fouls": 22.2,
-     "goals": 2.22,
-     "o45": 0.312,
-     "home_win": 0.406
-    },
-    {
      "name": "S Gill",
      "n": 8,
      "yellows": 3.88,
@@ -1837,16 +1837,6 @@
      "fouls": 25.9,
      "goals": 1.5,
      "o45": 0.375,
-     "home_win": 0.375
-    },
-    {
-     "name": "L Swabey",
-     "n": 24,
-     "yellows": 3.88,
-     "reds": 0.12,
-     "fouls": 22.7,
-     "goals": 2.92,
-     "o45": 0.417,
      "home_win": 0.375
     },
     {
@@ -1870,14 +1860,34 @@
      "home_win": 0.25
     },
     {
+     "name": "L Swabey",
+     "n": 23,
+     "yellows": 3.74,
+     "reds": 0.13,
+     "fouls": 22.7,
+     "goals": 2.96,
+     "o45": 0.391,
+     "home_win": 0.391
+    },
+    {
      "name": "D Drysdale",
-     "n": 29,
-     "yellows": 3.72,
+     "n": 30,
+     "yellows": 3.73,
      "reds": 0.17,
-     "fouls": 21.9,
-     "goals": 2.45,
-     "o45": 0.241,
-     "home_win": 0.31
+     "fouls": 22.1,
+     "goals": 2.43,
+     "o45": 0.233,
+     "home_win": 0.3
+    },
+    {
+     "name": "M Woods",
+     "n": 30,
+     "yellows": 3.6,
+     "reds": 0.17,
+     "fouls": 23.1,
+     "goals": 2.8,
+     "o45": 0.267,
+     "home_win": 0.633
     },
     {
      "name": "S Parkinson",
@@ -1890,24 +1900,14 @@
      "home_win": 0.611
     },
     {
-     "name": "B Toner",
-     "n": 20,
-     "yellows": 3.55,
-     "reds": 0.25,
-     "fouls": 25.2,
-     "goals": 2.3,
-     "o45": 0.25,
-     "home_win": 0.5
-    },
-    {
      "name": "P Howard",
-     "n": 19,
-     "yellows": 3.53,
+     "n": 18,
+     "yellows": 3.56,
      "reds": 0.11,
-     "fouls": 22.5,
+     "fouls": 22.1,
      "goals": 2.89,
-     "o45": 0.263,
-     "home_win": 0.263
+     "o45": 0.278,
+     "home_win": 0.278
     },
     {
      "name": "E Bell",
@@ -1921,23 +1921,23 @@
     },
     {
      "name": "T Parsons",
-     "n": 32,
-     "yellows": 3.5,
-     "reds": 0.12,
+     "n": 31,
+     "yellows": 3.42,
+     "reds": 0.13,
      "fouls": 23.5,
-     "goals": 2.69,
-     "o45": 0.219,
-     "home_win": 0.469
+     "goals": 2.65,
+     "o45": 0.194,
+     "home_win": 0.484
     },
     {
-     "name": "M Woods",
-     "n": 30,
-     "yellows": 3.47,
-     "reds": 0.13,
-     "fouls": 23.3,
-     "goals": 2.57,
-     "o45": 0.233,
-     "home_win": 0.633
+     "name": "B Toner",
+     "n": 20,
+     "yellows": 3.4,
+     "reds": 0.25,
+     "fouls": 24.9,
+     "goals": 2.15,
+     "o45": 0.2,
+     "home_win": 0.5
     },
     {
      "name": "S Oldham",
@@ -1991,13 +1991,13 @@
     },
     {
      "name": "B Speedie",
-     "n": 30,
-     "yellows": 3.2,
-     "reds": 0.07,
-     "fouls": 24.1,
-     "goals": 2.77,
-     "o45": 0.2,
-     "home_win": 0.367
+     "n": 31,
+     "yellows": 3.23,
+     "reds": 0.06,
+     "fouls": 24.4,
+     "goals": 2.81,
+     "o45": 0.194,
+     "home_win": 0.355
     },
     {
      "name": "A Chilowicz",
@@ -2021,22 +2021,12 @@
     },
     {
      "name": "W Finnie",
-     "n": 22,
+     "n": 21,
      "yellows": 3.05,
      "reds": 0.14,
-     "fouls": 22.2,
-     "goals": 2.73,
-     "o45": 0.273,
-     "home_win": 0.455
-    },
-    {
-     "name": "M Russell",
-     "n": 21,
-     "yellows": 3.0,
-     "reds": 0.05,
-     "fouls": 23.0,
-     "goals": 2.57,
-     "o45": 0.095,
+     "fouls": 22.1,
+     "goals": 2.81,
+     "o45": 0.286,
      "home_win": 0.429
     },
     {
@@ -2050,6 +2040,16 @@
      "home_win": 0.3
     },
     {
+     "name": "M Russell",
+     "n": 22,
+     "yellows": 2.95,
+     "reds": 0.05,
+     "fouls": 23.2,
+     "goals": 2.5,
+     "o45": 0.091,
+     "home_win": 0.409
+    },
+    {
      "name": "R Martin",
      "n": 13,
      "yellows": 2.92,
@@ -2060,14 +2060,14 @@
      "home_win": 0.385
     },
     {
-     "name": "N Hair",
-     "n": 17,
-     "yellows": 2.88,
-     "reds": 0.12,
-     "fouls": 24.5,
-     "goals": 2.59,
-     "o45": 0.059,
-     "home_win": 0.353
+     "name": "M Coy",
+     "n": 28,
+     "yellows": 2.86,
+     "reds": 0.11,
+     "fouls": 22.9,
+     "goals": 2.75,
+     "o45": 0.179,
+     "home_win": 0.571
     },
     {
      "name": "R Joyce",
@@ -2080,34 +2080,34 @@
      "home_win": 0.417
     },
     {
-     "name": "M Coy",
-     "n": 29,
+     "name": "N Hair",
+     "n": 18,
      "yellows": 2.83,
-     "reds": 0.1,
-     "fouls": 22.8,
-     "goals": 2.69,
-     "o45": 0.172,
-     "home_win": 0.552
+     "reds": 0.17,
+     "fouls": 23.8,
+     "goals": 2.56,
+     "o45": 0.056,
+     "home_win": 0.389
     },
     {
      "name": "C Hicks",
-     "n": 19,
-     "yellows": 2.68,
+     "n": 20,
+     "yellows": 2.65,
      "reds": 0,
-     "fouls": 22.2,
-     "goals": 2.53,
-     "o45": 0.053,
-     "home_win": 0.421
+     "fouls": 22.1,
+     "goals": 2.55,
+     "o45": 0.05,
+     "home_win": 0.45
     },
     {
      "name": "T Reeves",
-     "n": 23,
-     "yellows": 2.57,
-     "reds": 0.04,
-     "fouls": 22.6,
-     "goals": 2.83,
-     "o45": 0.174,
-     "home_win": 0.478
+     "n": 22,
+     "yellows": 2.5,
+     "reds": 0.05,
+     "fouls": 22.5,
+     "goals": 2.77,
+     "o45": 0.182,
+     "home_win": 0.455
     }
    ]
   },
@@ -2139,32 +2139,32 @@
      "away": 0.3128
     },
     "current": {
-     "n": 226,
-     "avg": 2.712,
-     "over25": 0.4912,
-     "cards": 3.85,
-     "cards_o45": 0.4071,
-     "corners": 10.0,
-     "corners_o95": 0.5619,
-     "btts": 0.5708,
-     "nil": 0.0752,
-     "home": 0.4823,
-     "draw": 0.3009,
-     "away": 0.2168
+     "n": 238,
+     "avg": 2.697,
+     "over25": 0.4874,
+     "cards": 3.84,
+     "cards_o45": 0.3992,
+     "corners": 10.01,
+     "corners_o95": 0.5588,
+     "btts": 0.5756,
+     "nil": 0.0756,
+     "home": 0.479,
+     "draw": 0.3067,
+     "away": 0.2143
     },
     "all": {
-     "n": 7842,
+     "n": 7854,
      "avg": 2.544,
-     "over25": 0.4702,
+     "over25": 0.4701,
      "cards": 3.23,
      "cards_o45": 0.2377,
      "corners": 10.25,
      "corners_o95": 0.5604,
-     "btts": 0.5149,
+     "btts": 0.5152,
      "nil": 0.0815,
      "home": 0.4197,
-     "draw": 0.2712,
-     "away": 0.3091
+     "draw": 0.2715,
+     "away": 0.3089
     }
    },
    "goals_by_season": {
@@ -2365,31 +2365,31 @@
      "away": 0.3315
     },
     "2026/2027": {
-     "n": 226,
-     "avg": 2.712,
-     "over25": 0.4912,
-     "cards": 3.85,
-     "cards_o45": 0.4071,
-     "corners": 10.0,
-     "corners_o95": 0.5619,
-     "btts": 0.5708,
-     "nil": 0.0752,
-     "home": 0.4823,
-     "draw": 0.3009,
-     "away": 0.2168
+     "n": 238,
+     "avg": 2.697,
+     "over25": 0.4874,
+     "cards": 3.84,
+     "cards_o45": 0.3992,
+     "corners": 10.01,
+     "corners_o95": 0.5588,
+     "btts": 0.5756,
+     "nil": 0.0756,
+     "home": 0.479,
+     "draw": 0.3067,
+     "away": 0.2143
     }
    },
    "toto": {
     "all": {
-     "n": 306,
-     "fav_expected": 0.6619,
-     "fav_actual": 0.6569,
-     "diff": -0.005,
-     "se": 0.027,
-     "t": -0.19,
-     "roi": -0.0384,
-     "draw_expected": 0.2066,
-     "draw_actual": 0.1993
+     "n": 307,
+     "fav_expected": 0.662,
+     "fav_actual": 0.658,
+     "diff": -0.004,
+     "se": 0.0269,
+     "t": -0.15,
+     "roi": -0.037,
+     "draw_expected": 0.2065,
+     "draw_actual": 0.1987
     },
     "2012-2019": {
      "n": 124,
@@ -2403,28 +2403,28 @@
      "draw_actual": 0.1935
     },
     "2019-2026": {
-     "n": 182,
-     "fav_expected": 0.6627,
-     "fav_actual": 0.6429,
-     "diff": -0.0199,
-     "se": 0.035,
-     "t": -0.57,
-     "roi": -0.061,
-     "draw_expected": 0.2032,
-     "draw_actual": 0.2033
+     "n": 183,
+     "fav_expected": 0.6629,
+     "fav_actual": 0.6448,
+     "diff": -0.0181,
+     "se": 0.0349,
+     "t": -0.52,
+     "roi": -0.0585,
+     "draw_expected": 0.2031,
+     "draw_actual": 0.2022
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 7837,
+    "n": 7849,
     "fav_expected": 0.4582,
-    "fav_actual": 0.4553,
-    "diff": -0.0029,
+    "fav_actual": 0.4551,
+    "diff": -0.0031,
     "se": 0.0056,
-    "t": -0.52,
-    "roi": -0.0554,
+    "t": -0.56,
+    "roi": -0.0559,
     "draw_expected": 0.2708,
-    "draw_actual": 0.2709
+    "draw_actual": 0.2711
    },
    "after_break": {
     "after": {
@@ -2439,15 +2439,15 @@
      "draw_actual": 0.2759
     },
     "other": {
-     "n": 7750,
+     "n": 7762,
      "fav_expected": 0.4583,
-     "fav_actual": 0.4552,
-     "diff": -0.003,
+     "fav_actual": 0.455,
+     "diff": -0.0033,
      "se": 0.0056,
-     "t": -0.54,
-     "roi": -0.0556,
+     "t": -0.58,
+     "roi": -0.0561,
      "draw_expected": 0.2708,
-     "draw_actual": 0.2708
+     "draw_actual": 0.2711
     },
     "goals_after": {
      "n": 88,
@@ -2471,13 +2471,13 @@
    "referees": [
     {
      "name": "Z Kennard-Kettle",
-     "n": 18,
-     "yellows": 5.33,
-     "reds": 0.17,
+     "n": 19,
+     "yellows": 5.16,
+     "reds": 0.16,
      "fouls": 24.8,
-     "goals": 2.5,
-     "o45": 0.722,
-     "home_win": 0.444
+     "goals": 2.58,
+     "o45": 0.684,
+     "home_win": 0.421
     },
     {
      "name": "B Toner",
@@ -2490,6 +2490,16 @@
      "home_win": 0.308
     },
     {
+     "name": "J Durkin",
+     "n": 17,
+     "yellows": 4.88,
+     "reds": 0.29,
+     "fouls": 25.3,
+     "goals": 2.47,
+     "o45": 0.588,
+     "home_win": 0.529
+    },
+    {
      "name": "L Doughty",
      "n": 10,
      "yellows": 4.8,
@@ -2500,14 +2510,14 @@
      "home_win": 0.4
     },
     {
-     "name": "J Durkin",
-     "n": 18,
-     "yellows": 4.72,
-     "reds": 0.28,
-     "fouls": 25.1,
-     "goals": 2.5,
-     "o45": 0.556,
-     "home_win": 0.556
+     "name": "S Mulhall",
+     "n": 14,
+     "yellows": 4.64,
+     "reds": 0.29,
+     "fouls": 21.5,
+     "goals": 2.21,
+     "o45": 0.571,
+     "home_win": 0.429
     },
     {
      "name": "C Breakspear",
@@ -2520,16 +2530,6 @@
      "home_win": 0.182
     },
     {
-     "name": "E Bell",
-     "n": 10,
-     "yellows": 4.5,
-     "reds": 0.3,
-     "fouls": 22.4,
-     "goals": 2.8,
-     "o45": 0.7,
-     "home_win": 0.8
-    },
-    {
      "name": "G Rollason",
      "n": 9,
      "yellows": 4.44,
@@ -2540,24 +2540,24 @@
      "home_win": 0.222
     },
     {
-     "name": "S Mulhall",
-     "n": 15,
-     "yellows": 4.4,
-     "reds": 0.33,
-     "fouls": 21.3,
-     "goals": 2.2,
-     "o45": 0.533,
-     "home_win": 0.4
+     "name": "E Bell",
+     "n": 9,
+     "yellows": 4.44,
+     "reds": 0.22,
+     "fouls": 22.0,
+     "goals": 2.78,
+     "o45": 0.667,
+     "home_win": 0.778
     },
     {
      "name": "A Young",
-     "n": 20,
-     "yellows": 4.35,
-     "reds": 0.2,
-     "fouls": 21.9,
-     "goals": 2.45,
-     "o45": 0.45,
-     "home_win": 0.55
+     "n": 19,
+     "yellows": 4.32,
+     "reds": 0.21,
+     "fouls": 21.5,
+     "goals": 2.42,
+     "o45": 0.421,
+     "home_win": 0.526
     },
     {
      "name": "S Stockbridge",
@@ -2590,16 +2590,6 @@
      "home_win": 0.5
     },
     {
-     "name": "M Corlett",
-     "n": 18,
-     "yellows": 4.22,
-     "reds": 0.17,
-     "fouls": 22.8,
-     "goals": 2.78,
-     "o45": 0.389,
-     "home_win": 0.389
-    },
-    {
      "name": "H Wager",
      "n": 9,
      "yellows": 4.22,
@@ -2610,14 +2600,34 @@
      "home_win": 0.556
     },
     {
-     "name": "E Duckworth",
-     "n": 19,
-     "yellows": 4.21,
-     "reds": 0.26,
-     "fouls": 22.9,
-     "goals": 3.21,
-     "o45": 0.421,
-     "home_win": 0.737
+     "name": "E Swallow",
+     "n": 10,
+     "yellows": 4.2,
+     "reds": 0.1,
+     "fouls": 25.4,
+     "goals": 2.2,
+     "o45": 0.5,
+     "home_win": 0.3
+    },
+    {
+     "name": "M Corlett",
+     "n": 17,
+     "yellows": 4.18,
+     "reds": 0.12,
+     "fouls": 22.6,
+     "goals": 2.76,
+     "o45": 0.353,
+     "home_win": 0.353
+    },
+    {
+     "name": "A Bannister",
+     "n": 12,
+     "yellows": 4.17,
+     "reds": 0.17,
+     "fouls": 25.9,
+     "goals": 2.33,
+     "o45": 0.417,
+     "home_win": 0.25
     },
     {
      "name": "B Atkinson",
@@ -2630,16 +2640,6 @@
      "home_win": 0.308
     },
     {
-     "name": "A Bannister",
-     "n": 13,
-     "yellows": 4.15,
-     "reds": 0.15,
-     "fouls": 26.2,
-     "goals": 2.23,
-     "o45": 0.385,
-     "home_win": 0.308
-    },
-    {
      "name": "P Wright",
      "n": 9,
      "yellows": 4.11,
@@ -2648,6 +2648,26 @@
      "goals": 2.22,
      "o45": 0.444,
      "home_win": 0.444
+    },
+    {
+     "name": "E Duckworth",
+     "n": 18,
+     "yellows": 4.11,
+     "reds": 0.28,
+     "fouls": 22.6,
+     "goals": 3.39,
+     "o45": 0.389,
+     "home_win": 0.778
+    },
+    {
+     "name": "A Byrne",
+     "n": 18,
+     "yellows": 4.06,
+     "reds": 0.17,
+     "fouls": 22.7,
+     "goals": 2.17,
+     "o45": 0.278,
+     "home_win": 0.667
     },
     {
      "name": "T Reeves",
@@ -2680,16 +2700,6 @@
      "home_win": 0.25
     },
     {
-     "name": "E Swallow",
-     "n": 9,
-     "yellows": 4.0,
-     "reds": 0.11,
-     "fouls": 25.3,
-     "goals": 2.11,
-     "o45": 0.444,
-     "home_win": 0.333
-    },
-    {
      "name": "D Rock",
      "n": 25,
      "yellows": 3.96,
@@ -2700,14 +2710,14 @@
      "home_win": 0.32
     },
     {
-     "name": "A Byrne",
-     "n": 19,
-     "yellows": 3.95,
-     "reds": 0.16,
-     "fouls": 22.5,
-     "goals": 2.16,
-     "o45": 0.263,
-     "home_win": 0.632
+     "name": "O Mackey",
+     "n": 18,
+     "yellows": 3.94,
+     "reds": 0.11,
+     "fouls": 25.1,
+     "goals": 3.22,
+     "o45": 0.389,
+     "home_win": 0.389
     },
     {
      "name": "P Howard",
@@ -2720,26 +2730,6 @@
      "home_win": 0.467
     },
     {
-     "name": "S Jackson",
-     "n": 24,
-     "yellows": 3.92,
-     "reds": 0.17,
-     "fouls": 22.7,
-     "goals": 2.71,
-     "o45": 0.333,
-     "home_win": 0.5
-    },
-    {
-     "name": "O Mackey",
-     "n": 19,
-     "yellows": 3.89,
-     "reds": 0.11,
-     "fouls": 24.8,
-     "goals": 3.16,
-     "o45": 0.368,
-     "home_win": 0.421
-    },
-    {
      "name": "N Hair",
      "n": 18,
      "yellows": 3.89,
@@ -2748,6 +2738,16 @@
      "goals": 1.94,
      "o45": 0.333,
      "home_win": 0.278
+    },
+    {
+     "name": "S Jackson",
+     "n": 23,
+     "yellows": 3.83,
+     "reds": 0.17,
+     "fouls": 22.7,
+     "goals": 2.74,
+     "o45": 0.304,
+     "home_win": 0.522
     },
     {
      "name": "J Oldham",
@@ -2780,16 +2780,6 @@
      "home_win": 0.385
     },
     {
-     "name": "S Oldham",
-     "n": 26,
-     "yellows": 3.69,
-     "reds": 0.15,
-     "fouls": 21.4,
-     "goals": 2.31,
-     "o45": 0.308,
-     "home_win": 0.346
-    },
-    {
      "name": "R Eley",
      "n": 19,
      "yellows": 3.68,
@@ -2798,6 +2788,16 @@
      "goals": 2.58,
      "o45": 0.263,
      "home_win": 0.421
+    },
+    {
+     "name": "S Oldham",
+     "n": 25,
+     "yellows": 3.68,
+     "reds": 0.12,
+     "fouls": 21.4,
+     "goals": 2.36,
+     "o45": 0.32,
+     "home_win": 0.36
     },
     {
      "name": "D Bourne",
@@ -2840,6 +2840,16 @@
      "home_win": 0.368
     },
     {
+     "name": "M Russell",
+     "n": 14,
+     "yellows": 3.5,
+     "reds": 0.07,
+     "fouls": 27.5,
+     "goals": 2.36,
+     "o45": 0.214,
+     "home_win": 0.429
+    },
+    {
      "name": "R Joyce",
      "n": 21,
      "yellows": 3.48,
@@ -2848,16 +2858,6 @@
      "goals": 2.76,
      "o45": 0.286,
      "home_win": 0.524
-    },
-    {
-     "name": "M Russell",
-     "n": 15,
-     "yellows": 3.47,
-     "reds": 0.07,
-     "fouls": 27.4,
-     "goals": 2.47,
-     "o45": 0.2,
-     "home_win": 0.467
     },
     {
      "name": "K Dowle",
@@ -2880,14 +2880,14 @@
      "home_win": 0.333
     },
     {
-     "name": "S Mather",
-     "n": 31,
+     "name": "R Martin",
+     "n": 19,
      "yellows": 3.42,
-     "reds": 0,
-     "fouls": 20.5,
-     "goals": 2.61,
-     "o45": 0.194,
-     "home_win": 0.516
+     "reds": 0.05,
+     "fouls": 22.9,
+     "goals": 2.21,
+     "o45": 0.263,
+     "home_win": 0.526
     },
     {
      "name": "L Swabey",
@@ -2900,24 +2900,24 @@
      "home_win": 0.583
     },
     {
-     "name": "M Barlow",
-     "n": 19,
-     "yellows": 3.37,
-     "reds": 0.11,
-     "fouls": 22.6,
-     "goals": 3.11,
-     "o45": 0.263,
-     "home_win": 0.368
+     "name": "S Mather",
+     "n": 32,
+     "yellows": 3.41,
+     "reds": 0,
+     "fouls": 20.4,
+     "goals": 2.69,
+     "o45": 0.188,
+     "home_win": 0.531
     },
     {
-     "name": "R Martin",
+     "name": "M Barlow",
      "n": 18,
      "yellows": 3.33,
-     "reds": 0.06,
-     "fouls": 23.1,
-     "goals": 2.11,
-     "o45": 0.222,
-     "home_win": 0.5
+     "reds": 0.11,
+     "fouls": 22.5,
+     "goals": 2.78,
+     "o45": 0.278,
+     "home_win": 0.333
     },
     {
      "name": "H Blair",
@@ -2960,24 +2960,24 @@
      "home_win": 0.45
     },
     {
-     "name": "B Speedie",
-     "n": 20,
-     "yellows": 3.2,
-     "reds": 0.15,
-     "fouls": 24.4,
-     "goals": 2.5,
-     "o45": 0.3,
-     "home_win": 0.35
+     "name": "W Davis",
+     "n": 13,
+     "yellows": 3.23,
+     "reds": 0.08,
+     "fouls": 21.2,
+     "goals": 3.46,
+     "o45": 0.231,
+     "home_win": 0.308
     },
     {
-     "name": "W Davis",
-     "n": 12,
+     "name": "A Chilowicz",
+     "n": 18,
      "yellows": 3.17,
-     "reds": 0,
-     "fouls": 20.8,
-     "goals": 3.58,
-     "o45": 0.25,
-     "home_win": 0.333
+     "reds": 0.17,
+     "fouls": 22.7,
+     "goals": 2.22,
+     "o45": 0.278,
+     "home_win": 0.278
     },
     {
      "name": "J O'Connor",
@@ -2990,34 +2990,44 @@
      "home_win": 0.421
     },
     {
-     "name": "A Chilowicz",
+     "name": "S Parkinson",
+     "n": 27,
+     "yellows": 3.11,
+     "reds": 0.04,
+     "fouls": 26.0,
+     "goals": 2.44,
+     "o45": 0.296,
+     "home_win": 0.407
+    },
+    {
+     "name": "B Speedie",
      "n": 19,
-     "yellows": 3.16,
-     "reds": 0.21,
-     "fouls": 22.6,
-     "goals": 2.32,
+     "yellows": 3.11,
+     "reds": 0.16,
+     "fouls": 24.5,
+     "goals": 2.53,
      "o45": 0.263,
      "home_win": 0.316
     },
     {
-     "name": "S Parkinson",
-     "n": 26,
-     "yellows": 3.12,
-     "reds": 0.04,
-     "fouls": 26.1,
-     "goals": 2.46,
-     "o45": 0.308,
-     "home_win": 0.423
+     "name": "O Yates",
+     "n": 18,
+     "yellows": 3.06,
+     "reds": 0.17,
+     "fouls": 21.4,
+     "goals": 2.61,
+     "o45": 0.167,
+     "home_win": 0.5
     },
     {
-     "name": "O Yates",
-     "n": 17,
-     "yellows": 3.06,
-     "reds": 0.18,
-     "fouls": 21.7,
-     "goals": 2.71,
-     "o45": 0.176,
-     "home_win": 0.471
+     "name": "S Copeland",
+     "n": 12,
+     "yellows": 3.0,
+     "reds": 0,
+     "fouls": 20.9,
+     "goals": 1.83,
+     "o45": 0.167,
+     "home_win": 0.333
     },
     {
      "name": "C Hicks",
@@ -3030,34 +3040,24 @@
      "home_win": 0.467
     },
     {
-     "name": "S Copeland",
-     "n": 13,
-     "yellows": 2.92,
-     "reds": 0,
-     "fouls": 20.5,
-     "goals": 1.85,
-     "o45": 0.154,
-     "home_win": 0.308
+     "name": "M Coy",
+     "n": 17,
+     "yellows": 2.88,
+     "reds": 0.18,
+     "fouls": 23.2,
+     "goals": 2.65,
+     "o45": 0.235,
+     "home_win": 0.529
     },
     {
      "name": "D Drysdale",
-     "n": 20,
-     "yellows": 2.9,
-     "reds": 0.2,
-     "fouls": 23.2,
+     "n": 19,
+     "yellows": 2.84,
+     "reds": 0.21,
+     "fouls": 23.3,
      "goals": 3.0,
-     "o45": 0.2,
-     "home_win": 0.65
-    },
-    {
-     "name": "M Coy",
-     "n": 18,
-     "yellows": 2.83,
-     "reds": 0.17,
-     "fouls": 22.9,
-     "goals": 2.61,
-     "o45": 0.222,
-     "home_win": 0.556
+     "o45": 0.211,
+     "home_win": 0.632
     }
    ]
   },
@@ -3087,32 +3087,32 @@
      "away": 0.317
     },
     "current": {
-     "n": 255,
-     "avg": 3.169,
-     "over25": 0.6353,
+     "n": 278,
+     "avg": 3.173,
+     "over25": 0.6439,
      "cards": 4.05,
-     "cards_o45": 0.3922,
-     "corners": 10.06,
-     "corners_o95": 0.5451,
-     "btts": 0.6392,
-     "nil": 0.0157,
-     "home": 0.4667,
-     "draw": 0.1804,
-     "away": 0.3529
+     "cards_o45": 0.3921,
+     "corners": 10.12,
+     "corners_o95": 0.554,
+     "btts": 0.6475,
+     "nil": 0.0144,
+     "home": 0.4676,
+     "draw": 0.1835,
+     "away": 0.3489
     },
     "all": {
-     "n": 7761,
-     "avg": 2.745,
-     "over25": 0.5145,
+     "n": 7784,
+     "avg": 2.747,
+     "over25": 0.5152,
      "cards": 3.17,
-     "cards_o45": 0.2304,
+     "cards_o45": 0.2309,
      "corners": 10.35,
-     "corners_o95": 0.5745,
-     "btts": 0.5373,
-     "nil": 0.0678,
-     "home": 0.43,
-     "draw": 0.2504,
-     "away": 0.3197
+     "corners_o95": 0.5752,
+     "btts": 0.5379,
+     "nil": 0.0676,
+     "home": 0.4301,
+     "draw": 0.2503,
+     "away": 0.3196
     }
    },
    "goals_by_season": {
@@ -3293,56 +3293,56 @@
      "away": 0.3351
     },
     "2026/2027": {
-     "n": 255,
-     "avg": 3.169,
-     "over25": 0.6353,
+     "n": 278,
+     "avg": 3.173,
+     "over25": 0.6439,
      "cards": 4.05,
-     "cards_o45": 0.3922,
-     "corners": 10.06,
-     "corners_o95": 0.5451,
-     "btts": 0.6392,
-     "nil": 0.0157,
-     "home": 0.4667,
-     "draw": 0.1804,
-     "away": 0.3529
+     "cards_o45": 0.3921,
+     "corners": 10.12,
+     "corners_o95": 0.554,
+     "btts": 0.6475,
+     "nil": 0.0144,
+     "home": 0.4676,
+     "draw": 0.1835,
+     "away": 0.3489
     }
    },
    "toto": {
     "all": {
-     "n": 411,
-     "fav_expected": 0.6679,
-     "fav_actual": 0.7007,
-     "diff": 0.0328,
-     "se": 0.0232,
-     "t": 1.42,
-     "roi": 0.0094,
-     "draw_expected": 0.1958,
-     "draw_actual": 0.1849
+     "n": 413,
+     "fav_expected": 0.668,
+     "fav_actual": 0.7022,
+     "diff": 0.0342,
+     "se": 0.0231,
+     "t": 1.48,
+     "roi": 0.0112,
+     "draw_expected": 0.1957,
+     "draw_actual": 0.184
     },
     "2012-2019": null,
     "2019-2026": {
-     "n": 411,
-     "fav_expected": 0.6679,
-     "fav_actual": 0.7007,
-     "diff": 0.0328,
-     "se": 0.0232,
-     "t": 1.42,
-     "roi": 0.0094,
-     "draw_expected": 0.1958,
-     "draw_actual": 0.1849
+     "n": 413,
+     "fav_expected": 0.668,
+     "fav_actual": 0.7022,
+     "diff": 0.0342,
+     "se": 0.0231,
+     "t": 1.48,
+     "roi": 0.0112,
+     "draw_expected": 0.1957,
+     "draw_actual": 0.184
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 3883,
-    "fav_expected": 0.4937,
-    "fav_actual": 0.4988,
-    "diff": 0.0052,
+    "n": 3906,
+    "fav_expected": 0.4939,
+    "fav_actual": 0.4987,
+    "diff": 0.0048,
     "se": 0.0078,
-    "t": 0.66,
-    "roi": -0.0471,
-    "draw_expected": 0.2492,
-    "draw_actual": 0.2459
+    "t": 0.61,
+    "roi": -0.048,
+    "draw_expected": 0.2491,
+    "draw_actual": 0.2458
    },
    "after_break": {
     "after": {
@@ -3357,15 +3357,15 @@
      "draw_actual": 0.2233
     },
     "other": {
-     "n": 3780,
-     "fav_expected": 0.4932,
-     "fav_actual": 0.4976,
-     "diff": 0.0044,
-     "se": 0.008,
-     "t": 0.56,
-     "roi": -0.0476,
-     "draw_expected": 0.2495,
-     "draw_actual": 0.2466
+     "n": 3803,
+     "fav_expected": 0.4935,
+     "fav_actual": 0.4975,
+     "diff": 0.004,
+     "se": 0.0079,
+     "t": 0.51,
+     "roi": -0.0485,
+     "draw_expected": 0.2493,
+     "draw_actual": 0.2464
     },
     "goals_after": {
      "n": 220,
@@ -3399,13 +3399,23 @@
     },
     {
      "name": "R Watkins",
-     "n": 15,
-     "yellows": 5.07,
-     "reds": 0.27,
-     "fouls": 23.3,
-     "goals": 2.13,
-     "o45": 0.6,
-     "home_win": 0.267
+     "n": 16,
+     "yellows": 5.12,
+     "reds": 0.31,
+     "fouls": 24.2,
+     "goals": 2.19,
+     "o45": 0.625,
+     "home_win": 0.25
+    },
+    {
+     "name": "P Johnson",
+     "n": 14,
+     "yellows": 4.93,
+     "reds": 0.14,
+     "fouls": 22.0,
+     "goals": 3.14,
+     "o45": 0.714,
+     "home_win": 0.286
     },
     {
      "name": "A Ajibola",
@@ -3438,14 +3448,24 @@
      "home_win": 0.308
     },
     {
-     "name": "P Johnson",
-     "n": 14,
-     "yellows": 4.64,
-     "reds": 0.14,
-     "fouls": 21.7,
-     "goals": 3.0,
-     "o45": 0.643,
-     "home_win": 0.286
+     "name": "D Watson",
+     "n": 16,
+     "yellows": 4.62,
+     "reds": 0.19,
+     "fouls": 28.0,
+     "goals": 3.19,
+     "o45": 0.5,
+     "home_win": 0.688
+    },
+    {
+     "name": "J Durkin",
+     "n": 21,
+     "yellows": 4.62,
+     "reds": 0.24,
+     "fouls": 24.4,
+     "goals": 3.14,
+     "o45": 0.429,
+     "home_win": 0.238
     },
     {
      "name": "A Byrne",
@@ -3469,13 +3489,13 @@
     },
     {
      "name": "T Sangowawa",
-     "n": 9,
-     "yellows": 4.56,
-     "reds": 0.22,
-     "fouls": 28.4,
-     "goals": 2.78,
-     "o45": 0.556,
-     "home_win": 0.778
+     "n": 10,
+     "yellows": 4.5,
+     "reds": 0.3,
+     "fouls": 28.3,
+     "goals": 2.6,
+     "o45": 0.5,
+     "home_win": 0.8
     },
     {
      "name": "S Mulhall",
@@ -3489,23 +3509,13 @@
     },
     {
      "name": "R Aspinall",
-     "n": 23,
-     "yellows": 4.48,
-     "reds": 0.09,
+     "n": 22,
+     "yellows": 4.5,
+     "reds": 0.05,
      "fouls": 22.4,
-     "goals": 2.87,
-     "o45": 0.435,
-     "home_win": 0.391
-    },
-    {
-     "name": "D Watson",
-     "n": 15,
-     "yellows": 4.47,
-     "reds": 0.2,
-     "fouls": 30.3,
-     "goals": 3.13,
-     "o45": 0.467,
-     "home_win": 0.667
+     "goals": 3.0,
+     "o45": 0.455,
+     "home_win": 0.409
     },
     {
      "name": "B Atkinson",
@@ -3528,16 +3538,6 @@
      "home_win": 0.562
     },
     {
-     "name": "J Durkin",
-     "n": 20,
-     "yellows": 4.25,
-     "reds": 0.25,
-     "fouls": 23.3,
-     "goals": 3.2,
-     "o45": 0.4,
-     "home_win": 0.25
-    },
-    {
      "name": "E Heaslip",
      "n": 10,
      "yellows": 4.2,
@@ -3556,16 +3556,6 @@
      "goals": 2.19,
      "o45": 0.562,
      "home_win": 0.375
-    },
-    {
-     "name": "H Wager",
-     "n": 18,
-     "yellows": 4.17,
-     "reds": 0.28,
-     "fouls": 29.2,
-     "goals": 3.22,
-     "o45": 0.278,
-     "home_win": 0.389
     },
     {
      "name": "O Mackey",
@@ -3588,14 +3578,24 @@
      "home_win": 0.385
     },
     {
-     "name": "M Mcquillan",
-     "n": 12,
+     "name": "H Wager",
+     "n": 19,
+     "yellows": 4.05,
+     "reds": 0.26,
+     "fouls": 28.3,
+     "goals": 3.37,
+     "o45": 0.263,
+     "home_win": 0.421
+    },
+    {
+     "name": "R Martin",
+     "n": 17,
      "yellows": 4.0,
-     "reds": 0.25,
-     "fouls": 22.8,
-     "goals": 2.33,
-     "o45": 0.167,
-     "home_win": 0.333
+     "reds": 0.12,
+     "fouls": 28.0,
+     "goals": 2.59,
+     "o45": 0.353,
+     "home_win": 0.471
     },
     {
      "name": "C Jones",
@@ -3608,16 +3608,6 @@
      "home_win": 0.538
     },
     {
-     "name": "A Farmer",
-     "n": 22,
-     "yellows": 4.0,
-     "reds": 0.14,
-     "fouls": 34.5,
-     "goals": 3.05,
-     "o45": 0.364,
-     "home_win": 0.5
-    },
-    {
      "name": "J Oldham",
      "n": 17,
      "yellows": 3.94,
@@ -3628,14 +3618,24 @@
      "home_win": 0.471
     },
     {
+     "name": "D Bourne",
+     "n": 16,
+     "yellows": 3.94,
+     "reds": 0.31,
+     "fouls": 24.0,
+     "goals": 3.0,
+     "o45": 0.375,
+     "home_win": 0.438
+    },
+    {
      "name": "A Jackson",
-     "n": 25,
+     "n": 24,
      "yellows": 3.92,
-     "reds": 0.16,
+     "reds": 0.17,
      "fouls": 21.1,
-     "goals": 2.48,
-     "o45": 0.44,
-     "home_win": 0.32
+     "goals": 2.46,
+     "o45": 0.458,
+     "home_win": 0.292
     },
     {
      "name": "D Brown",
@@ -3648,24 +3648,34 @@
      "home_win": 0.429
     },
     {
-     "name": "R Martin",
-     "n": 18,
-     "yellows": 3.89,
-     "reds": 0.11,
-     "fouls": 28.0,
-     "goals": 2.67,
-     "o45": 0.333,
-     "home_win": 0.444
-    },
-    {
-     "name": "D Bourne",
+     "name": "J O'Connor",
      "n": 15,
      "yellows": 3.87,
      "reds": 0.33,
-     "fouls": 22.5,
-     "goals": 3.0,
-     "o45": 0.333,
+     "fouls": 22.4,
+     "goals": 2.33,
+     "o45": 0.4,
      "home_win": 0.4
+    },
+    {
+     "name": "A Bannister",
+     "n": 15,
+     "yellows": 3.87,
+     "reds": 0.53,
+     "fouls": 17.0,
+     "goals": 2.53,
+     "o45": 0.333,
+     "home_win": 0.267
+    },
+    {
+     "name": "A Farmer",
+     "n": 22,
+     "yellows": 3.82,
+     "reds": 0.14,
+     "fouls": 30.0,
+     "goals": 2.86,
+     "o45": 0.318,
+     "home_win": 0.5
     },
     {
      "name": "S Jackson",
@@ -3678,6 +3688,16 @@
      "home_win": 0.571
     },
     {
+     "name": "M Mcquillan",
+     "n": 13,
+     "yellows": 3.77,
+     "reds": 0.23,
+     "fouls": 23.0,
+     "goals": 2.54,
+     "o45": 0.154,
+     "home_win": 0.385
+    },
+    {
      "name": "R Eley",
      "n": 12,
      "yellows": 3.75,
@@ -3686,6 +3706,16 @@
      "goals": 2.83,
      "o45": 0.333,
      "home_win": 0.667
+    },
+    {
+     "name": "E Swallow",
+     "n": 16,
+     "yellows": 3.75,
+     "reds": 0.19,
+     "fouls": 26.5,
+     "goals": 2.62,
+     "o45": 0.25,
+     "home_win": 0.625
     },
     {
      "name": "N Smith",
@@ -3708,54 +3738,34 @@
      "home_win": 0.611
     },
     {
-     "name": "P Marsden",
-     "n": 24,
-     "yellows": 3.71,
-     "reds": 0.08,
-     "fouls": 23.5,
-     "goals": 3.12,
-     "o45": 0.292,
-     "home_win": 0.417
-    },
-    {
-     "name": "A Bannister",
-     "n": 13,
-     "yellows": 3.69,
-     "reds": 0.46,
-     "fouls": 18.3,
-     "goals": 2.46,
-     "o45": 0.308,
-     "home_win": 0.231
-    },
-    {
-     "name": "J O'Connor",
-     "n": 16,
-     "yellows": 3.69,
-     "reds": 0.31,
-     "fouls": 22.4,
-     "goals": 2.56,
-     "o45": 0.375,
-     "home_win": 0.375
+     "name": "R Massey-Ellis",
+     "n": 34,
+     "yellows": 3.62,
+     "reds": 0.24,
+     "fouls": 24.0,
+     "goals": 3.44,
+     "o45": 0.324,
+     "home_win": 0.471
     },
     {
      "name": "C Walchester",
      "n": 27,
-     "yellows": 3.63,
+     "yellows": 3.59,
      "reds": 0.22,
-     "fouls": 24.2,
-     "goals": 2.78,
+     "fouls": 24.9,
+     "goals": 2.81,
      "o45": 0.333,
      "home_win": 0.37
     },
     {
-     "name": "E Swallow",
-     "n": 17,
-     "yellows": 3.59,
-     "reds": 0.18,
-     "fouls": 26.5,
-     "goals": 2.71,
-     "o45": 0.235,
-     "home_win": 0.588
+     "name": "P Marsden",
+     "n": 24,
+     "yellows": 3.58,
+     "reds": 0.08,
+     "fouls": 22.7,
+     "goals": 3.21,
+     "o45": 0.25,
+     "home_win": 0.458
     },
     {
      "name": "D Baines",
@@ -3768,14 +3778,14 @@
      "home_win": 0.417
     },
     {
-     "name": "R Massey-Ellis",
-     "n": 34,
-     "yellows": 3.56,
-     "reds": 0.24,
-     "fouls": 24.2,
-     "goals": 3.41,
-     "o45": 0.294,
-     "home_win": 0.5
+     "name": "A Dale",
+     "n": 24,
+     "yellows": 3.58,
+     "reds": 0.21,
+     "fouls": 26.2,
+     "goals": 2.71,
+     "o45": 0.375,
+     "home_win": 0.417
     },
     {
      "name": "J Westgate",
@@ -3788,14 +3798,14 @@
      "home_win": 0.444
     },
     {
-     "name": "A Dale",
-     "n": 24,
-     "yellows": 3.5,
-     "reds": 0.21,
-     "fouls": 27.4,
-     "goals": 2.71,
-     "o45": 0.333,
-     "home_win": 0.458
+     "name": "W Cartmel",
+     "n": 17,
+     "yellows": 3.41,
+     "reds": 0.06,
+     "fouls": null,
+     "goals": 2.82,
+     "o45": 0.235,
+     "home_win": 0.353
     },
     {
      "name": "J Bancroft",
@@ -3808,14 +3818,14 @@
      "home_win": 0.3
     },
     {
-     "name": "L Smith",
-     "n": 8,
-     "yellows": 3.38,
-     "reds": 0,
-     "fouls": 22.9,
-     "goals": 2.88,
-     "o45": 0.25,
-     "home_win": 0.375
+     "name": "A Miller",
+     "n": 28,
+     "yellows": 3.39,
+     "reds": 0.21,
+     "fouls": 21.8,
+     "goals": 2.75,
+     "o45": 0.214,
+     "home_win": 0.25
     },
     {
      "name": "L Sandoe",
@@ -3828,32 +3838,12 @@
      "home_win": 0.5
     },
     {
-     "name": "A Miller",
-     "n": 27,
-     "yellows": 3.37,
-     "reds": 0.19,
-     "fouls": 22.6,
-     "goals": 2.7,
-     "o45": 0.222,
-     "home_win": 0.259
-    },
-    {
-     "name": "W Cartmel",
-     "n": 18,
-     "yellows": 3.28,
-     "reds": 0.06,
-     "fouls": null,
-     "goals": 2.89,
-     "o45": 0.222,
-     "home_win": 0.333
-    },
-    {
      "name": "G Rhodes",
      "n": 31,
      "yellows": 3.26,
-     "reds": 0.1,
-     "fouls": 26.7,
-     "goals": 2.58,
+     "reds": 0.13,
+     "fouls": 25.9,
+     "goals": 2.39,
      "o45": 0.323,
      "home_win": 0.419
     },
@@ -3868,6 +3858,26 @@
      "home_win": 0.294
     },
     {
+     "name": "L Smith",
+     "n": 9,
+     "yellows": 3.22,
+     "reds": 0,
+     "fouls": 22.9,
+     "goals": 2.78,
+     "o45": 0.222,
+     "home_win": 0.333
+    },
+    {
+     "name": "S Parkinson",
+     "n": 9,
+     "yellows": 3.11,
+     "reds": 0,
+     "fouls": 26.0,
+     "goals": 3.11,
+     "o45": 0.222,
+     "home_win": 0.444
+    },
+    {
      "name": "M Barlow",
      "n": 14,
      "yellows": 3.0,
@@ -3878,34 +3888,34 @@
      "home_win": 0.571
     },
     {
-     "name": "A Humphries",
-     "n": 11,
+     "name": "A Merchant",
+     "n": 8,
      "yellows": 3.0,
-     "reds": 0.27,
-     "fouls": 22.0,
-     "goals": 3.18,
-     "o45": 0.091,
-     "home_win": 0.364
-    },
-    {
-     "name": "S Parkinson",
-     "n": 11,
-     "yellows": 2.91,
-     "reds": 0.09,
-     "fouls": 26.0,
-     "goals": 3.09,
-     "o45": 0.182,
-     "home_win": 0.455
+     "reds": 0.12,
+     "fouls": 25.8,
+     "goals": 3.62,
+     "o45": 0.25,
+     "home_win": 0.625
     },
     {
      "name": "G Thomas",
-     "n": 12,
-     "yellows": 2.83,
-     "reds": 0.17,
-     "fouls": 19.0,
-     "goals": 3.42,
-     "o45": 0.25,
-     "home_win": 0.333
+     "n": 13,
+     "yellows": 2.92,
+     "reds": 0.15,
+     "fouls": 19.5,
+     "goals": 3.54,
+     "o45": 0.231,
+     "home_win": 0.308
+    },
+    {
+     "name": "A Humphries",
+     "n": 10,
+     "yellows": 2.9,
+     "reds": 0.3,
+     "fouls": 22.0,
+     "goals": 3.0,
+     "o45": 0.1,
+     "home_win": 0.4
     },
     {
      "name": "M Burgin",
@@ -3929,13 +3939,13 @@
     },
     {
      "name": "W Davis",
-     "n": 21,
-     "yellows": 2.48,
-     "reds": 0.14,
+     "n": 20,
+     "yellows": 2.4,
+     "reds": 0.1,
      "fouls": 27.7,
-     "goals": 3.1,
-     "o45": 0.095,
-     "home_win": 0.381
+     "goals": 3.2,
+     "o45": 0.1,
+     "home_win": 0.4
     },
     {
      "name": "M Russell",
@@ -3977,32 +3987,32 @@
      "away": 0.3012
     },
     "current": {
-     "n": 105,
-     "avg": 3.114,
-     "over25": 0.6381,
-     "cards": 3.74,
-     "cards_o45": 0.3143,
-     "corners": 11.23,
-     "corners_o95": 0.5905,
-     "btts": 0.581,
-     "nil": 0.0286,
-     "home": 0.4286,
-     "draw": 0.181,
-     "away": 0.3905
+     "n": 111,
+     "avg": 3.117,
+     "over25": 0.6396,
+     "cards": 3.73,
+     "cards_o45": 0.3063,
+     "corners": 11.17,
+     "corners_o95": 0.5946,
+     "btts": 0.5766,
+     "nil": 0.027,
+     "home": 0.4324,
+     "draw": 0.1892,
+     "away": 0.3784
     },
     "all": {
-     "n": 3248,
-     "avg": 2.717,
-     "over25": 0.5216,
+     "n": 3254,
+     "avg": 2.718,
+     "over25": 0.5218,
      "cards": 3.49,
-     "cards_o45": 0.2799,
-     "corners": 10.54,
-     "corners_o95": 0.5905,
+     "cards_o45": 0.2797,
+     "corners": 10.53,
+     "corners_o95": 0.5907,
      "btts": 0.5,
-     "nil": 0.0662,
-     "home": 0.435,
-     "draw": 0.2386,
-     "away": 0.3264
+     "nil": 0.0661,
+     "home": 0.4352,
+     "draw": 0.2388,
+     "away": 0.3261
     }
    },
    "goals_by_season": {
@@ -4203,31 +4213,31 @@
      "away": 0.2851
     },
     "2026/2027": {
-     "n": 105,
-     "avg": 3.114,
-     "over25": 0.6381,
-     "cards": 3.74,
-     "cards_o45": 0.3143,
-     "corners": 11.23,
-     "corners_o95": 0.5905,
-     "btts": 0.581,
-     "nil": 0.0286,
-     "home": 0.4286,
-     "draw": 0.181,
-     "away": 0.3905
+     "n": 111,
+     "avg": 3.117,
+     "over25": 0.6396,
+     "cards": 3.73,
+     "cards_o45": 0.3063,
+     "corners": 11.17,
+     "corners_o95": 0.5946,
+     "btts": 0.5766,
+     "nil": 0.027,
+     "home": 0.4324,
+     "draw": 0.1892,
+     "away": 0.3784
     }
    },
    "toto": {
     "all": {
-     "n": 444,
+     "n": 445,
      "fav_expected": 0.6852,
-     "fav_actual": 0.6622,
-     "diff": -0.0231,
-     "se": 0.022,
-     "t": -1.05,
-     "roi": -0.0643,
+     "fav_actual": 0.6629,
+     "diff": -0.0223,
+     "se": 0.0219,
+     "t": -1.01,
+     "roi": -0.0632,
      "draw_expected": 0.1947,
-     "draw_actual": 0.205
+     "draw_actual": 0.2045
     },
     "2012-2019": {
      "n": 224,
@@ -4241,28 +4251,28 @@
      "draw_actual": 0.2277
     },
     "2019-2026": {
-     "n": 220,
-     "fav_expected": 0.6876,
-     "fav_actual": 0.6727,
-     "diff": -0.0148,
+     "n": 221,
+     "fav_expected": 0.6875,
+     "fav_actual": 0.6742,
+     "diff": -0.0133,
      "se": 0.0311,
-     "t": -0.48,
-     "roi": -0.0524,
-     "draw_expected": 0.1899,
-     "draw_actual": 0.1818
+     "t": -0.43,
+     "roi": -0.0501,
+     "draw_expected": 0.1898,
+     "draw_actual": 0.181
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 3248,
-    "fav_expected": 0.5372,
-    "fav_actual": 0.5333,
-    "diff": -0.004,
+    "n": 3254,
+    "fav_expected": 0.5373,
+    "fav_actual": 0.5335,
+    "diff": -0.0038,
     "se": 0.0083,
-    "t": -0.48,
-    "roi": -0.0527,
+    "t": -0.45,
+    "roi": -0.0524,
     "draw_expected": 0.2413,
-    "draw_actual": 0.2386
+    "draw_actual": 0.2388
    },
    "after_break": {
     "after": {
@@ -4277,15 +4287,15 @@
      "draw_actual": 0.2218
     },
     "other": {
-     "n": 2761,
-     "fav_expected": 0.5354,
-     "fav_actual": 0.531,
-     "diff": -0.0045,
-     "se": 0.0091,
-     "t": -0.49,
-     "roi": -0.054,
+     "n": 2767,
+     "fav_expected": 0.5355,
+     "fav_actual": 0.5313,
+     "diff": -0.0042,
+     "se": 0.009,
+     "t": -0.46,
+     "roi": -0.0536,
      "draw_expected": 0.2419,
-     "draw_actual": 0.2416
+     "draw_actual": 0.2418
     },
     "goals_after": {
      "n": 487,
@@ -4319,13 +4329,13 @@
    "referees": [
     {
      "name": "R Hardie",
-     "n": 26,
-     "yellows": 4.38,
-     "reds": 0.15,
-     "fouls": 23.3,
-     "goals": 2.96,
-     "o45": 0.538,
-     "home_win": 0.5
+     "n": 25,
+     "yellows": 4.32,
+     "reds": 0.16,
+     "fouls": 23.5,
+     "goals": 2.92,
+     "o45": 0.52,
+     "home_win": 0.48
     },
     {
      "name": "D McFarlane",
@@ -4339,33 +4349,23 @@
     },
     {
      "name": "D Dickinson",
-     "n": 46,
-     "yellows": 4.11,
+     "n": 45,
+     "yellows": 4.13,
      "reds": 0.09,
-     "fouls": 22.0,
-     "goals": 2.74,
-     "o45": 0.37,
-     "home_win": 0.5
-    },
-    {
-     "name": "D Nicolson",
-     "n": 27,
-     "yellows": 4.04,
-     "reds": 0.11,
-     "fouls": 24.9,
-     "goals": 2.74,
-     "o45": 0.259,
-     "home_win": 0.407
+     "fouls": 22.3,
+     "goals": 2.82,
+     "o45": 0.378,
+     "home_win": 0.489
     },
     {
      "name": "N Walsh",
-     "n": 48,
-     "yellows": 4.02,
+     "n": 47,
+     "yellows": 4.04,
      "reds": 0.15,
-     "fouls": 26.0,
-     "goals": 2.73,
-     "o45": 0.354,
-     "home_win": 0.479
+     "fouls": 26.1,
+     "goals": 2.72,
+     "o45": 0.362,
+     "home_win": 0.489
     },
     {
      "name": "G Irvine",
@@ -4378,34 +4378,44 @@
      "home_win": 0.25
     },
     {
+     "name": "D Nicolson",
+     "n": 28,
+     "yellows": 4.0,
+     "reds": 0.11,
+     "fouls": 24.5,
+     "goals": 2.68,
+     "o45": 0.25,
+     "home_win": 0.429
+    },
+    {
      "name": "J Beaton",
      "n": 45,
-     "yellows": 3.82,
+     "yellows": 3.89,
      "reds": 0.13,
-     "fouls": 22.7,
-     "goals": 3.33,
-     "o45": 0.4,
+     "fouls": 22.8,
+     "goals": 3.38,
+     "o45": 0.422,
      "home_win": 0.511
     },
     {
      "name": "M MacDermid",
-     "n": 38,
-     "yellows": 3.82,
-     "reds": 0.13,
-     "fouls": 22.1,
-     "goals": 3.34,
-     "o45": 0.342,
-     "home_win": 0.474
+     "n": 37,
+     "yellows": 3.81,
+     "reds": 0.14,
+     "fouls": 22.3,
+     "goals": 3.41,
+     "o45": 0.351,
+     "home_win": 0.459
     },
     {
      "name": "D Robertson",
-     "n": 43,
-     "yellows": 3.51,
+     "n": 42,
+     "yellows": 3.55,
      "reds": 0.14,
-     "fouls": 22.3,
+     "fouls": 22.4,
      "goals": 2.79,
-     "o45": 0.209,
-     "home_win": 0.349
+     "o45": 0.214,
+     "home_win": 0.357
     },
     {
      "name": "L Wilson",
@@ -4418,34 +4428,24 @@
      "home_win": 0.444
     },
     {
-     "name": "R Lee",
-     "n": 25,
-     "yellows": 3.28,
-     "reds": 0.2,
-     "fouls": 25.0,
-     "goals": 3.0,
-     "o45": 0.32,
-     "home_win": 0.44
+     "name": "K Clancy",
+     "n": 26,
+     "yellows": 3.27,
+     "reds": 0.15,
+     "fouls": 22.2,
+     "goals": 2.81,
+     "o45": 0.192,
+     "home_win": 0.5
     },
     {
      "name": "S McLean",
-     "n": 47,
-     "yellows": 3.26,
+     "n": 46,
+     "yellows": 3.24,
      "reds": 0.15,
-     "fouls": 22.1,
-     "goals": 2.79,
-     "o45": 0.234,
-     "home_win": 0.277
-    },
-    {
-     "name": "K Clancy",
-     "n": 26,
-     "yellows": 3.23,
-     "reds": 0.19,
      "fouls": 22.2,
-     "goals": 2.77,
-     "o45": 0.192,
-     "home_win": 0.5
+     "goals": 2.76,
+     "o45": 0.239,
+     "home_win": 0.283
     },
     {
      "name": "C Graham",
@@ -4458,14 +4458,24 @@
      "home_win": 0.667
     },
     {
+     "name": "R Lee",
+     "n": 26,
+     "yellows": 3.15,
+     "reds": 0.19,
+     "fouls": 24.7,
+     "goals": 3.0,
+     "o45": 0.308,
+     "home_win": 0.423
+    },
+    {
      "name": "C Scott",
-     "n": 28,
-     "yellows": 3.04,
-     "reds": 0.25,
-     "fouls": 21.4,
-     "goals": 3.07,
-     "o45": 0.143,
-     "home_win": 0.464
+     "n": 27,
+     "yellows": 3.0,
+     "reds": 0.26,
+     "fouls": 21.3,
+     "goals": 3.04,
+     "o45": 0.148,
+     "home_win": 0.444
     }
    ]
   },
@@ -4497,32 +4507,32 @@
      "away": 0.3093
     },
     "current": {
-     "n": 89,
-     "avg": 2.416,
-     "over25": 0.382,
-     "cards": 3.81,
-     "cards_o45": 0.3933,
-     "corners": 9.45,
-     "corners_o95": 0.4157,
-     "btts": 0.4157,
-     "nil": 0.0787,
-     "home": 0.4607,
-     "draw": 0.2022,
-     "away": 0.3371
+     "n": 96,
+     "avg": 2.375,
+     "over25": 0.375,
+     "cards": 3.83,
+     "cards_o45": 0.3958,
+     "corners": 9.4,
+     "corners_o95": 0.4271,
+     "btts": 0.4167,
+     "nil": 0.0729,
+     "home": 0.4583,
+     "draw": 0.1979,
+     "away": 0.3438
     },
     "all": {
-     "n": 2521,
-     "avg": 2.685,
-     "over25": 0.4958,
+     "n": 2528,
+     "avg": 2.682,
+     "over25": 0.4953,
      "cards": 3.56,
-     "cards_o45": 0.2924,
-     "corners": 10.32,
-     "corners_o95": 0.5669,
-     "btts": 0.5046,
-     "nil": 0.0785,
-     "home": 0.4141,
-     "draw": 0.2646,
-     "away": 0.3213
+     "cards_o45": 0.293,
+     "corners": 10.31,
+     "corners_o95": 0.567,
+     "btts": 0.5044,
+     "nil": 0.0783,
+     "home": 0.4142,
+     "draw": 0.2642,
+     "away": 0.3216
     }
    },
    "goals_by_season": {
@@ -4703,56 +4713,56 @@
      "away": 0.2722
     },
     "2026/2027": {
-     "n": 89,
-     "avg": 2.416,
-     "over25": 0.382,
-     "cards": 3.81,
-     "cards_o45": 0.3933,
-     "corners": 9.45,
-     "corners_o95": 0.4157,
-     "btts": 0.4157,
-     "nil": 0.0787,
-     "home": 0.4607,
-     "draw": 0.2022,
-     "away": 0.3371
+     "n": 96,
+     "avg": 2.375,
+     "over25": 0.375,
+     "cards": 3.83,
+     "cards_o45": 0.3958,
+     "corners": 9.4,
+     "corners_o95": 0.4271,
+     "btts": 0.4167,
+     "nil": 0.0729,
+     "home": 0.4583,
+     "draw": 0.1979,
+     "away": 0.3438
     }
    },
    "toto": {
     "all": {
-     "n": 132,
+     "n": 133,
      "fav_expected": 0.6617,
-     "fav_actual": 0.6061,
-     "diff": -0.0557,
-     "se": 0.0411,
-     "t": -1.36,
-     "roi": -0.1155,
-     "draw_expected": 0.2033,
-     "draw_actual": 0.2348
+     "fav_actual": 0.609,
+     "diff": -0.0527,
+     "se": 0.0409,
+     "t": -1.29,
+     "roi": -0.1113,
+     "draw_expected": 0.2032,
+     "draw_actual": 0.2331
     },
     "2012-2019": null,
     "2019-2026": {
-     "n": 132,
+     "n": 133,
      "fav_expected": 0.6617,
-     "fav_actual": 0.6061,
-     "diff": -0.0557,
-     "se": 0.0411,
-     "t": -1.36,
-     "roi": -0.1155,
-     "draw_expected": 0.2033,
-     "draw_actual": 0.2348
+     "fav_actual": 0.609,
+     "diff": -0.0527,
+     "se": 0.0409,
+     "t": -1.29,
+     "roi": -0.1113,
+     "draw_expected": 0.2032,
+     "draw_actual": 0.2331
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 1261,
-    "fav_expected": 0.4896,
-    "fav_actual": 0.4639,
-    "diff": -0.0257,
+    "n": 1268,
+    "fav_expected": 0.4899,
+    "fav_actual": 0.4637,
+    "diff": -0.0261,
     "se": 0.0138,
-    "t": -1.86,
-    "roi": -0.1061,
+    "t": -1.9,
+    "roi": -0.1073,
     "draw_expected": 0.2581,
-    "draw_actual": 0.2815
+    "draw_actual": 0.2808
    },
    "after_break": {
     "after": {
@@ -4767,15 +4777,15 @@
      "draw_actual": 0.2421
     },
     "other": {
-     "n": 1166,
-     "fav_expected": 0.4907,
-     "fav_actual": 0.4623,
-     "diff": -0.0284,
+     "n": 1173,
+     "fav_expected": 0.491,
+     "fav_actual": 0.4621,
+     "diff": -0.0289,
      "se": 0.0143,
-     "t": -1.98,
-     "roi": -0.1116,
-     "draw_expected": 0.258,
-     "draw_actual": 0.2847
+     "t": -2.02,
+     "roi": -0.1128,
+     "draw_expected": 0.2579,
+     "draw_actual": 0.2839
     },
     "goals_after": {
      "n": 170,
@@ -4820,22 +4830,22 @@
     {
      "name": "D McFarlane",
      "n": 22,
-     "yellows": 4.86,
-     "reds": 0.18,
-     "fouls": 26.4,
-     "goals": 2.41,
+     "yellows": 4.91,
+     "reds": 0.14,
+     "fouls": 25.8,
+     "goals": 2.36,
      "o45": 0.545,
-     "home_win": 0.409
+     "home_win": 0.364
     },
     {
      "name": "S Murdoch",
-     "n": 16,
-     "yellows": 4.56,
-     "reds": 0.19,
-     "fouls": 21.9,
-     "goals": 2.19,
-     "o45": 0.438,
-     "home_win": 0.25
+     "n": 17,
+     "yellows": 4.59,
+     "reds": 0.24,
+     "fouls": 22.4,
+     "goals": 2.24,
+     "o45": 0.471,
+     "home_win": 0.294
     },
     {
      "name": "L Wilson",
@@ -4850,9 +4860,9 @@
     {
      "name": "C Scott",
      "n": 22,
-     "yellows": 4.32,
-     "reds": 0.18,
-     "fouls": 23.6,
+     "yellows": 4.36,
+     "reds": 0.23,
+     "fouls": 23.5,
      "goals": 1.95,
      "o45": 0.455,
      "home_win": 0.364
@@ -4879,13 +4889,13 @@
     },
     {
      "name": "P Stuart",
-     "n": 19,
-     "yellows": 4.11,
-     "reds": 0.21,
-     "fouls": 20.3,
+     "n": 18,
+     "yellows": 4.22,
+     "reds": 0.22,
+     "fouls": 20.6,
      "goals": 2.0,
-     "o45": 0.368,
-     "home_win": 0.579
+     "o45": 0.389,
+     "home_win": 0.611
     },
     {
      "name": "K Clancy",
@@ -4909,13 +4919,13 @@
     },
     {
      "name": "M MacDermid",
-     "n": 10,
-     "yellows": 4.0,
-     "reds": 0.2,
-     "fouls": 23.3,
-     "goals": 3.3,
-     "o45": 0.3,
-     "home_win": 0.5
+     "n": 11,
+     "yellows": 3.91,
+     "reds": 0.18,
+     "fouls": 22.9,
+     "goals": 3.18,
+     "o45": 0.273,
+     "home_win": 0.455
     },
     {
      "name": "D Dickinson",
@@ -4949,33 +4959,23 @@
     },
     {
      "name": "G Irvine",
-     "n": 22,
-     "yellows": 3.64,
-     "reds": 0.14,
+     "n": 23,
+     "yellows": 3.65,
+     "reds": 0.13,
      "fouls": 22.1,
-     "goals": 2.73,
-     "o45": 0.318,
-     "home_win": 0.545
+     "goals": 2.65,
+     "o45": 0.304,
+     "home_win": 0.522
     },
     {
      "name": "J Wilkie",
-     "n": 9,
-     "yellows": 3.56,
+     "n": 10,
+     "yellows": 3.6,
      "reds": 0,
-     "fouls": 20.9,
-     "goals": 2.67,
-     "o45": 0.444,
-     "home_win": 0.556
-    },
-    {
-     "name": "C Steven",
-     "n": 26,
-     "yellows": 3.5,
-     "reds": 0.12,
-     "fouls": 22.1,
-     "goals": 2.73,
-     "o45": 0.385,
-     "home_win": 0.5
+     "fouls": 20.4,
+     "goals": 2.7,
+     "o45": 0.4,
+     "home_win": 0.6
     },
     {
      "name": "I Snedden",
@@ -4986,6 +4986,16 @@
      "goals": 2.46,
      "o45": 0.308,
      "home_win": 0.385
+    },
+    {
+     "name": "C Steven",
+     "n": 25,
+     "yellows": 3.44,
+     "reds": 0.12,
+     "fouls": 22.0,
+     "goals": 2.6,
+     "o45": 0.36,
+     "home_win": 0.52
     },
     {
      "name": "D Robertson",
@@ -5027,32 +5037,32 @@
      "away": 0.3333
     },
     "current": {
-     "n": 90,
-     "avg": 2.844,
-     "over25": 0.5778,
-     "cards": 4.52,
-     "cards_o45": 0.5444,
-     "corners": 9.22,
-     "corners_o95": 0.4667,
-     "btts": 0.5,
-     "nil": 0.0556,
-     "home": 0.4444,
-     "draw": 0.2111,
-     "away": 0.3444
+     "n": 97,
+     "avg": 2.845,
+     "over25": 0.5773,
+     "cards": 4.51,
+     "cards_o45": 0.5258,
+     "corners": 9.28,
+     "corners_o95": 0.4742,
+     "btts": 0.4742,
+     "nil": 0.0619,
+     "home": 0.4227,
+     "draw": 0.2062,
+     "away": 0.3711
     },
     "all": {
-     "n": 2499,
+     "n": 2506,
      "avg": 2.936,
-     "over25": 0.5618,
+     "over25": 0.5619,
      "cards": 3.51,
      "cards_o45": 0.2902,
      "corners": 9.92,
-     "corners_o95": 0.5194,
-     "btts": 0.5502,
-     "nil": 0.0464,
-     "home": 0.4358,
-     "draw": 0.2241,
-     "away": 0.3401
+     "corners_o95": 0.5196,
+     "btts": 0.5491,
+     "nil": 0.0467,
+     "home": 0.435,
+     "draw": 0.2239,
+     "away": 0.3412
     }
    },
    "goals_by_season": {
@@ -5233,56 +5243,56 @@
      "away": 0.3111
     },
     "2026/2027": {
-     "n": 90,
-     "avg": 2.844,
-     "over25": 0.5778,
-     "cards": 4.52,
-     "cards_o45": 0.5444,
-     "corners": 9.22,
-     "corners_o95": 0.4667,
-     "btts": 0.5,
-     "nil": 0.0556,
-     "home": 0.4444,
-     "draw": 0.2111,
-     "away": 0.3444
+     "n": 97,
+     "avg": 2.845,
+     "over25": 0.5773,
+     "cards": 4.51,
+     "cards_o45": 0.5258,
+     "corners": 9.28,
+     "corners_o95": 0.4742,
+     "btts": 0.4742,
+     "nil": 0.0619,
+     "home": 0.4227,
+     "draw": 0.2062,
+     "away": 0.3711
     }
    },
    "toto": {
     "all": {
-     "n": 160,
-     "fav_expected": 0.6679,
-     "fav_actual": 0.6687,
-     "diff": 0.0008,
-     "se": 0.0371,
-     "t": 0.02,
-     "roi": -0.0382,
-     "draw_expected": 0.1963,
-     "draw_actual": 0.2437
+     "n": 162,
+     "fav_expected": 0.6675,
+     "fav_actual": 0.6728,
+     "diff": 0.0053,
+     "se": 0.0369,
+     "t": 0.14,
+     "roi": -0.0317,
+     "draw_expected": 0.1964,
+     "draw_actual": 0.2407
     },
     "2012-2019": null,
     "2019-2026": {
-     "n": 160,
-     "fav_expected": 0.6679,
-     "fav_actual": 0.6687,
-     "diff": 0.0008,
-     "se": 0.0371,
-     "t": 0.02,
-     "roi": -0.0382,
-     "draw_expected": 0.1963,
-     "draw_actual": 0.2437
+     "n": 162,
+     "fav_expected": 0.6675,
+     "fav_actual": 0.6728,
+     "diff": 0.0053,
+     "se": 0.0369,
+     "t": 0.14,
+     "roi": -0.0317,
+     "draw_expected": 0.1964,
+     "draw_actual": 0.2407
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 1239,
-    "fav_expected": 0.5102,
-    "fav_actual": 0.5287,
-    "diff": 0.0184,
+    "n": 1246,
+    "fav_expected": 0.5106,
+    "fav_actual": 0.5297,
+    "diff": 0.0191,
     "se": 0.0138,
-    "t": 1.33,
-    "roi": -0.0165,
-    "draw_expected": 0.241,
-    "draw_actual": 0.2462
+    "t": 1.38,
+    "roi": -0.0144,
+    "draw_expected": 0.2409,
+    "draw_actual": 0.2456
    },
    "after_break": {
     "after": {
@@ -5297,15 +5307,15 @@
      "draw_actual": 0.2444
     },
     "other": {
-     "n": 1149,
-     "fav_expected": 0.5103,
-     "fav_actual": 0.5257,
-     "diff": 0.0154,
-     "se": 0.0144,
-     "t": 1.07,
-     "roi": -0.0228,
-     "draw_expected": 0.2412,
-     "draw_actual": 0.2463
+     "n": 1156,
+     "fav_expected": 0.5107,
+     "fav_actual": 0.5268,
+     "diff": 0.0161,
+     "se": 0.0143,
+     "t": 1.13,
+     "roi": -0.0206,
+     "draw_expected": 0.241,
+     "draw_actual": 0.2457
     },
     "goals_after": {
      "n": 174,
@@ -5328,6 +5338,16 @@
    },
    "referees": [
     {
+     "name": "C Ashwood",
+     "n": 8,
+     "yellows": 5.38,
+     "reds": 0,
+     "fouls": 23.8,
+     "goals": 3.62,
+     "o45": 0.625,
+     "home_win": 0.375
+    },
+    {
      "name": "L Hogarth",
      "n": 13,
      "yellows": 5.08,
@@ -5339,13 +5359,13 @@
     },
     {
      "name": "A Grieve",
-     "n": 17,
-     "yellows": 5.0,
-     "reds": 0.12,
-     "fouls": 26.9,
-     "goals": 2.24,
-     "o45": 0.471,
-     "home_win": 0.353
+     "n": 18,
+     "yellows": 4.94,
+     "reds": 0.11,
+     "fouls": 27.0,
+     "goals": 2.11,
+     "o45": 0.444,
+     "home_win": 0.333
     },
     {
      "name": "J Hay",
@@ -5418,16 +5438,6 @@
      "home_win": 0.696
     },
     {
-     "name": "D McFarlane",
-     "n": 11,
-     "yellows": 4.0,
-     "reds": 0.36,
-     "fouls": 26.2,
-     "goals": 2.36,
-     "o45": 0.364,
-     "home_win": 0.455
-    },
-    {
      "name": "P Stuart",
      "n": 19,
      "yellows": 3.95,
@@ -5448,14 +5458,34 @@
      "home_win": 0.545
     },
     {
+     "name": "D McFarlane",
+     "n": 12,
+     "yellows": 3.83,
+     "reds": 0.33,
+     "fouls": 25.2,
+     "goals": 2.67,
+     "o45": 0.333,
+     "home_win": 0.417
+    },
+    {
      "name": "G Soutar",
      "n": 16,
-     "yellows": 3.75,
+     "yellows": 3.69,
      "reds": 0.25,
-     "fouls": 25.5,
-     "goals": 3.44,
+     "fouls": 24.9,
+     "goals": 3.56,
      "o45": 0.375,
-     "home_win": 0.5
+     "home_win": 0.438
+    },
+    {
+     "name": "G Grainger",
+     "n": 20,
+     "yellows": 3.15,
+     "reds": 0.05,
+     "fouls": 23.1,
+     "goals": 2.95,
+     "o45": 0.2,
+     "home_win": 0.4
     },
     {
      "name": "G Hanvidge",
@@ -5466,16 +5496,6 @@
      "goals": 2.29,
      "o45": 0.286,
      "home_win": 0.714
-    },
-    {
-     "name": "G Grainger",
-     "n": 21,
-     "yellows": 3.1,
-     "reds": 0.05,
-     "fouls": 23.0,
-     "goals": 2.86,
-     "o45": 0.19,
-     "home_win": 0.381
     },
     {
      "name": "C Steven",
@@ -5547,32 +5567,32 @@
      "away": 0.2944
     },
     "current": {
-     "n": 84,
-     "avg": 3.381,
-     "over25": 0.6548,
-     "cards": 4.48,
-     "cards_o45": 0.4762,
-     "corners": 10.01,
-     "corners_o95": 0.5238,
-     "btts": 0.6071,
-     "nil": 0.0357,
-     "home": 0.5119,
-     "draw": 0.1786,
-     "away": 0.3095
+     "n": 91,
+     "avg": 3.484,
+     "over25": 0.6813,
+     "cards": 4.43,
+     "cards_o45": 0.4725,
+     "corners": 9.9,
+     "corners_o95": 0.5055,
+     "btts": 0.6044,
+     "nil": 0.033,
+     "home": 0.4725,
+     "draw": 0.1758,
+     "away": 0.3516
     },
     "all": {
-     "n": 2491,
-     "avg": 2.858,
-     "over25": 0.5391,
+     "n": 2498,
+     "avg": 2.863,
+     "over25": 0.5404,
      "cards": 3.76,
-     "cards_o45": 0.3224,
-     "corners": 9.67,
-     "corners_o95": 0.4805,
-     "btts": 0.5371,
-     "nil": 0.0538,
-     "home": 0.434,
-     "draw": 0.2316,
-     "away": 0.3344
+     "cards_o45": 0.3229,
+     "corners": 9.66,
+     "corners_o95": 0.4796,
+     "btts": 0.5372,
+     "nil": 0.0536,
+     "home": 0.4327,
+     "draw": 0.2314,
+     "away": 0.3359
     }
    },
    "goals_by_season": {
@@ -5753,56 +5773,56 @@
      "away": 0.3167
     },
     "2026/2027": {
-     "n": 84,
-     "avg": 3.381,
-     "over25": 0.6548,
-     "cards": 4.48,
-     "cards_o45": 0.4762,
-     "corners": 10.01,
-     "corners_o95": 0.5238,
-     "btts": 0.6071,
-     "nil": 0.0357,
-     "home": 0.5119,
-     "draw": 0.1786,
-     "away": 0.3095
+     "n": 91,
+     "avg": 3.484,
+     "over25": 0.6813,
+     "cards": 4.43,
+     "cards_o45": 0.4725,
+     "corners": 9.9,
+     "corners_o95": 0.5055,
+     "btts": 0.6044,
+     "nil": 0.033,
+     "home": 0.4725,
+     "draw": 0.1758,
+     "away": 0.3516
     }
    },
    "toto": {
     "all": {
-     "n": 95,
-     "fav_expected": 0.6669,
-     "fav_actual": 0.6737,
-     "diff": 0.0068,
-     "se": 0.0482,
-     "t": 0.14,
-     "roi": -0.0228,
-     "draw_expected": 0.1946,
-     "draw_actual": 0.1789
+     "n": 97,
+     "fav_expected": 0.6665,
+     "fav_actual": 0.6598,
+     "diff": -0.0067,
+     "se": 0.0477,
+     "t": -0.14,
+     "roi": -0.043,
+     "draw_expected": 0.1947,
+     "draw_actual": 0.1753
     },
     "2012-2019": null,
     "2019-2026": {
-     "n": 95,
-     "fav_expected": 0.6669,
-     "fav_actual": 0.6737,
-     "diff": 0.0068,
-     "se": 0.0482,
-     "t": 0.14,
-     "roi": -0.0228,
-     "draw_expected": 0.1946,
-     "draw_actual": 0.1789
+     "n": 97,
+     "fav_expected": 0.6665,
+     "fav_actual": 0.6598,
+     "diff": -0.0067,
+     "se": 0.0477,
+     "t": -0.14,
+     "roi": -0.043,
+     "draw_expected": 0.1947,
+     "draw_actual": 0.1753
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 1231,
+    "n": 1238,
     "fav_expected": 0.4832,
-    "fav_actual": 0.4728,
-    "diff": -0.0104,
-    "se": 0.014,
-    "t": -0.74,
-    "roi": -0.0863,
-    "draw_expected": 0.2501,
-    "draw_actual": 0.2429
+    "fav_actual": 0.4717,
+    "diff": -0.0115,
+    "se": 0.0139,
+    "t": -0.82,
+    "roi": -0.0882,
+    "draw_expected": 0.25,
+    "draw_actual": 0.2423
    },
    "after_break": {
     "after": {
@@ -5817,15 +5837,15 @@
      "draw_actual": 0.2222
     },
     "other": {
-     "n": 1132,
+     "n": 1139,
      "fav_expected": 0.4829,
-     "fav_actual": 0.4673,
-     "diff": -0.0156,
-     "se": 0.0146,
-     "t": -1.07,
-     "roi": -0.0964,
+     "fav_actual": 0.4662,
+     "diff": -0.0167,
+     "se": 0.0145,
+     "t": -1.15,
+     "roi": -0.0984,
      "draw_expected": 0.2503,
-     "draw_actual": 0.2447
+     "draw_actual": 0.2441
     },
     "goals_after": {
      "n": 172,
@@ -5849,13 +5869,13 @@
    "referees": [
     {
      "name": "J Kennedy",
-     "n": 22,
-     "yellows": 5.82,
-     "reds": 0.14,
+     "n": 23,
+     "yellows": 5.78,
+     "reds": 0.13,
      "fouls": 22.4,
-     "goals": 3.18,
-     "o45": 0.773,
-     "home_win": 0.364
+     "goals": 3.22,
+     "o45": 0.783,
+     "home_win": 0.348
     },
     {
      "name": "L Hogarth",
@@ -5878,16 +5898,6 @@
      "home_win": 0.429
     },
     {
-     "name": "C Whyte",
-     "n": 8,
-     "yellows": 5.0,
-     "reds": 0.12,
-     "fouls": 26.6,
-     "goals": 2.12,
-     "o45": 0.75,
-     "home_win": 0.75
-    },
-    {
      "name": "R Birrell",
      "n": 8,
      "yellows": 4.75,
@@ -5900,12 +5910,22 @@
     {
      "name": "D Graves",
      "n": 22,
-     "yellows": 4.45,
-     "reds": 0.23,
-     "fouls": 21.7,
-     "goals": 3.14,
-     "o45": 0.5,
+     "yellows": 4.59,
+     "reds": 0.27,
+     "fouls": 22.1,
+     "goals": 3.32,
+     "o45": 0.545,
      "home_win": 0.545
+    },
+    {
+     "name": "S Luke",
+     "n": 13,
+     "yellows": 4.54,
+     "reds": 0.08,
+     "fouls": 22.4,
+     "goals": 3.15,
+     "o45": 0.615,
+     "home_win": 0.462
     },
     {
      "name": "J Curran",
@@ -5928,16 +5948,6 @@
      "home_win": 0.25
     },
     {
-     "name": "S Luke",
-     "n": 14,
-     "yellows": 4.29,
-     "reds": 0.07,
-     "fouls": 21.9,
-     "goals": 3.36,
-     "o45": 0.571,
-     "home_win": 0.5
-    },
-    {
      "name": "A Grieve",
      "n": 18,
      "yellows": 4.28,
@@ -5948,26 +5958,6 @@
      "home_win": 0.778
     },
     {
-     "name": "S Murdoch",
-     "n": 13,
-     "yellows": 4.15,
-     "reds": 0.15,
-     "fouls": 21.4,
-     "goals": 2.92,
-     "o45": 0.462,
-     "home_win": 0.308
-    },
-    {
-     "name": "G Soutar",
-     "n": 19,
-     "yellows": 4.11,
-     "reds": 0.16,
-     "fouls": 22.9,
-     "goals": 2.32,
-     "o45": 0.421,
-     "home_win": 0.579
-    },
-    {
      "name": "D Williams",
      "n": 10,
      "yellows": 4.1,
@@ -5976,6 +5966,16 @@
      "goals": 2.5,
      "o45": 0.3,
      "home_win": 0.3
+    },
+    {
+     "name": "S Murdoch",
+     "n": 12,
+     "yellows": 4.08,
+     "reds": 0.17,
+     "fouls": 22.2,
+     "goals": 3.0,
+     "o45": 0.417,
+     "home_win": 0.25
     },
     {
      "name": "J McCunnie",
@@ -6008,6 +6008,16 @@
      "home_win": 0.167
     },
     {
+     "name": "G Soutar",
+     "n": 20,
+     "yellows": 3.9,
+     "reds": 0.15,
+     "fouls": 22.6,
+     "goals": 2.4,
+     "o45": 0.4,
+     "home_win": 0.55
+    },
+    {
      "name": "A Hendry",
      "n": 9,
      "yellows": 3.78,
@@ -6029,23 +6039,23 @@
     },
     {
      "name": "P Stuart",
-     "n": 10,
-     "yellows": 3.7,
-     "reds": 0.1,
-     "fouls": 26.2,
-     "goals": 3.4,
-     "o45": 0.3,
-     "home_win": 0.3
+     "n": 11,
+     "yellows": 3.64,
+     "reds": 0.09,
+     "fouls": 27.0,
+     "goals": 3.55,
+     "o45": 0.273,
+     "home_win": 0.273
     },
     {
      "name": "G Hanvidge",
      "n": 23,
-     "yellows": 3.65,
-     "reds": 0.13,
-     "fouls": 25.0,
-     "goals": 3.13,
+     "yellows": 3.61,
+     "reds": 0.09,
+     "fouls": 25.1,
+     "goals": 3.3,
      "o45": 0.304,
-     "home_win": 0.261
+     "home_win": 0.217
     },
     {
      "name": "G Duncan",
@@ -6097,32 +6107,32 @@
      "away": 0.3257
     },
     "current": {
-     "n": 117,
-     "avg": 3.496,
-     "over25": 0.7094,
-     "cards": 3.7,
-     "cards_o45": 0.2479,
-     "corners": 10.47,
-     "corners_o95": 0.5726,
-     "btts": 0.6154,
-     "nil": 0.0684,
-     "home": 0.4872,
-     "draw": 0.2137,
-     "away": 0.2991
+     "n": 126,
+     "avg": 3.5,
+     "over25": 0.7063,
+     "cards": 3.69,
+     "cards_o45": 0.246,
+     "corners": 10.5,
+     "corners_o95": 0.5794,
+     "btts": 0.627,
+     "nil": 0.0635,
+     "home": 0.5,
+     "draw": 0.2143,
+     "away": 0.2857
     },
     "all": {
-     "n": 4401,
-     "avg": 3.058,
-     "over25": 0.5903,
+     "n": 4410,
+     "avg": 3.059,
+     "over25": 0.5905,
      "cards": 3.73,
-     "cards_o45": 0.3339,
-     "corners": 9.7,
-     "corners_o95": 0.4995,
-     "btts": 0.5771,
-     "nil": 0.0586,
-     "home": 0.4465,
+     "cards_o45": 0.3336,
+     "corners": 9.71,
+     "corners_o95": 0.4999,
+     "btts": 0.5776,
+     "nil": 0.0585,
+     "home": 0.4469,
      "draw": 0.2454,
-     "away": 0.3081
+     "away": 0.3077
     }
    },
    "goals_by_season": {
@@ -6323,31 +6333,31 @@
      "away": 0.317
     },
     "2026/2027": {
-     "n": 117,
-     "avg": 3.496,
-     "over25": 0.7094,
-     "cards": 3.7,
-     "cards_o45": 0.2479,
-     "corners": 10.47,
-     "corners_o95": 0.5726,
-     "btts": 0.6154,
-     "nil": 0.0684,
-     "home": 0.4872,
-     "draw": 0.2137,
-     "away": 0.2991
+     "n": 126,
+     "avg": 3.5,
+     "over25": 0.7063,
+     "cards": 3.69,
+     "cards_o45": 0.246,
+     "corners": 10.5,
+     "corners_o95": 0.5794,
+     "btts": 0.627,
+     "nil": 0.0635,
+     "home": 0.5,
+     "draw": 0.2143,
+     "away": 0.2857
     }
    },
    "toto": {
     "all": {
-     "n": 693,
-     "fav_expected": 0.6854,
-     "fav_actual": 0.6811,
-     "diff": -0.0043,
+     "n": 695,
+     "fav_expected": 0.6855,
+     "fav_actual": 0.682,
+     "diff": -0.0035,
      "se": 0.0176,
-     "t": -0.25,
-     "roi": -0.0289,
-     "draw_expected": 0.1865,
-     "draw_actual": 0.1876
+     "t": -0.2,
+     "roi": -0.0278,
+     "draw_expected": 0.1864,
+     "draw_actual": 0.1871
     },
     "2012-2019": {
      "n": 312,
@@ -6361,26 +6371,26 @@
      "draw_actual": 0.1955
     },
     "2019-2026": {
-     "n": 381,
-     "fav_expected": 0.6862,
-     "fav_actual": 0.7008,
-     "diff": 0.0146,
-     "se": 0.0237,
-     "t": 0.61,
-     "roi": -0.0027,
-     "draw_expected": 0.1815,
-     "draw_actual": 0.1811
+     "n": 383,
+     "fav_expected": 0.6863,
+     "fav_actual": 0.7023,
+     "diff": 0.016,
+     "se": 0.0236,
+     "t": 0.68,
+     "roi": -0.0007,
+     "draw_expected": 0.1813,
+     "draw_actual": 0.1802
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 4401,
+    "n": 4410,
     "fav_expected": 0.5381,
-    "fav_actual": 0.5242,
-    "diff": -0.0139,
+    "fav_actual": 0.5247,
+    "diff": -0.0134,
     "se": 0.0072,
-    "t": -1.92,
-    "roi": -0.0585,
+    "t": -1.86,
+    "roi": -0.0577,
     "draw_expected": 0.2339,
     "draw_actual": 0.2454
    },
@@ -6397,13 +6407,13 @@
      "draw_actual": 0.2505
     },
     "other": {
-     "n": 3870,
+     "n": 3879,
      "fav_expected": 0.5381,
-     "fav_actual": 0.5238,
-     "diff": -0.0143,
+     "fav_actual": 0.5244,
+     "diff": -0.0138,
      "se": 0.0077,
-     "t": -1.86,
-     "roi": -0.0602,
+     "t": -1.79,
+     "roi": -0.0593,
      "draw_expected": 0.2339,
      "draw_actual": 0.2447
     },
@@ -6726,16 +6736,6 @@
      "goals": 3.45,
      "o45": 0.091,
      "home_win": 0.455
-    },
-    {
-     "name": "F. Brych",
-     "n": 8,
-     "yellows": 2.0,
-     "reds": 0,
-     "fouls": 19.8,
-     "goals": 2.75,
-     "o45": 0.0,
-     "home_win": 0.25
     }
    ]
   },
@@ -6767,32 +6767,32 @@
      "away": 0.3072
     },
     "current": {
-     "n": 135,
-     "avg": 2.956,
-     "over25": 0.5926,
-     "cards": 4.0,
-     "cards_o45": 0.4,
-     "corners": 11.04,
-     "corners_o95": 0.637,
-     "btts": 0.5556,
-     "nil": 0.0741,
-     "home": 0.4815,
-     "draw": 0.2741,
-     "away": 0.2444
+     "n": 144,
+     "avg": 3.014,
+     "over25": 0.5972,
+     "cards": 3.99,
+     "cards_o45": 0.3889,
+     "corners": 11.0,
+     "corners_o95": 0.625,
+     "btts": 0.5694,
+     "nil": 0.0694,
+     "home": 0.4792,
+     "draw": 0.2708,
+     "away": 0.25
     },
     "all": {
-     "n": 4419,
-     "avg": 2.807,
-     "over25": 0.5415,
+     "n": 4428,
+     "avg": 2.809,
+     "over25": 0.5418,
      "cards": 4.27,
-     "cards_o45": 0.4396,
+     "cards_o45": 0.4389,
      "corners": 10.15,
-     "corners_o95": 0.5386,
-     "btts": 0.5578,
-     "nil": 0.0699,
+     "corners_o95": 0.5383,
+     "btts": 0.5583,
+     "nil": 0.0698,
      "home": 0.4295,
-     "draw": 0.2768,
-     "away": 0.2937
+     "draw": 0.2766,
+     "away": 0.2938
     }
    },
    "goals_by_season": {
@@ -6973,18 +6973,18 @@
      "away": 0.2974
     },
     "2026/2027": {
-     "n": 135,
-     "avg": 2.956,
-     "over25": 0.5926,
-     "cards": 4.0,
-     "cards_o45": 0.4,
-     "corners": 11.04,
-     "corners_o95": 0.637,
-     "btts": 0.5556,
-     "nil": 0.0741,
-     "home": 0.4815,
-     "draw": 0.2741,
-     "away": 0.2444
+     "n": 144,
+     "avg": 3.014,
+     "over25": 0.5972,
+     "cards": 3.99,
+     "cards_o45": 0.3889,
+     "corners": 11.0,
+     "corners_o95": 0.625,
+     "btts": 0.5694,
+     "nil": 0.0694,
+     "home": 0.4792,
+     "draw": 0.2708,
+     "away": 0.25
     }
    },
    "toto": {
@@ -7024,15 +7024,15 @@
     "confirmed": false
    },
    "favourites": {
-    "n": 4419,
+    "n": 4428,
     "fav_expected": 0.4707,
-    "fav_actual": 0.4628,
-    "diff": -0.0079,
+    "fav_actual": 0.463,
+    "diff": -0.0077,
     "se": 0.0074,
-    "t": -1.07,
-    "roi": -0.0586,
-    "draw_expected": 0.2609,
-    "draw_actual": 0.2768
+    "t": -1.04,
+    "roi": -0.0581,
+    "draw_expected": 0.2608,
+    "draw_actual": 0.2766
    },
    "after_break": {
     "after": {
@@ -7047,15 +7047,15 @@
      "draw_actual": 0.2359
     },
     "other": {
-     "n": 4118,
+     "n": 4127,
      "fav_expected": 0.4706,
-     "fav_actual": 0.4597,
-     "diff": -0.0109,
+     "fav_actual": 0.4599,
+     "diff": -0.0107,
      "se": 0.0077,
-     "t": -1.43,
-     "roi": -0.0638,
+     "t": -1.4,
+     "roi": -0.0633,
      "draw_expected": 0.2615,
-     "draw_actual": 0.2797
+     "draw_actual": 0.2796
     },
     "goals_after": {
      "n": 301,
@@ -7099,13 +7099,13 @@
     },
     {
      "name": "W. Haslberger",
-     "n": 15,
-     "yellows": 6.07,
+     "n": 14,
+     "yellows": 6.14,
      "reds": 0.07,
-     "fouls": 21.7,
-     "goals": 2.87,
-     "o45": 0.867,
-     "home_win": 0.533
+     "fouls": 22.0,
+     "goals": 3.0,
+     "o45": 0.857,
+     "home_win": 0.571
     },
     {
      "name": "R. Hempel",
@@ -7179,13 +7179,13 @@
     },
     {
      "name": "M. Burda",
-     "n": 13,
-     "yellows": 4.54,
+     "n": 12,
+     "yellows": 4.5,
      "reds": 0,
-     "fouls": 22.5,
-     "goals": 2.77,
-     "o45": 0.462,
-     "home_win": 0.385
+     "fouls": 23.0,
+     "goals": 2.75,
+     "o45": 0.417,
+     "home_win": 0.417
     },
     {
      "name": "F. Exner",
@@ -7219,13 +7219,13 @@
     },
     {
      "name": "P. Schwengers",
-     "n": 12,
-     "yellows": 4.25,
-     "reds": 0.25,
-     "fouls": 24.5,
-     "goals": 2.58,
-     "o45": 0.5,
-     "home_win": 0.583
+     "n": 11,
+     "yellows": 4.27,
+     "reds": 0.18,
+     "fouls": 24.8,
+     "goals": 2.73,
+     "o45": 0.545,
+     "home_win": 0.545
     },
     {
      "name": "T. Gansloweit",
@@ -7530,32 +7530,32 @@
      "away": 0.3184
     },
     "current": {
-     "n": 150,
-     "avg": 3.067,
-     "over25": 0.6,
-     "cards": 3.29,
-     "cards_o45": 0.2667,
-     "corners": 9.91,
-     "corners_o95": 0.5067,
-     "btts": 0.54,
-     "nil": 0.0333,
-     "home": 0.48,
-     "draw": 0.1933,
-     "away": 0.3267
+     "n": 160,
+     "avg": 3.112,
+     "over25": 0.6062,
+     "cards": 3.34,
+     "cards_o45": 0.2812,
+     "corners": 9.89,
+     "corners_o95": 0.5062,
+     "btts": 0.55,
+     "nil": 0.0312,
+     "home": 0.4625,
+     "draw": 0.1938,
+     "away": 0.3438
     },
     "all": {
-     "n": 5470,
-     "avg": 2.728,
-     "over25": 0.5174,
+     "n": 5480,
+     "avg": 2.73,
+     "over25": 0.5177,
      "cards": 4.45,
      "cards_o45": 0.4704,
      "corners": 10.04,
-     "corners_o95": 0.5389,
-     "btts": 0.5331,
-     "nil": 0.0697,
-     "home": 0.4298,
-     "draw": 0.2559,
-     "away": 0.3143
+     "corners_o95": 0.5388,
+     "btts": 0.5334,
+     "nil": 0.0695,
+     "home": 0.4294,
+     "draw": 0.2558,
+     "away": 0.3148
     }
    },
    "goals_by_season": {
@@ -7756,18 +7756,18 @@
      "away": 0.35
     },
     "2026/2027": {
-     "n": 150,
-     "avg": 3.067,
-     "over25": 0.6,
-     "cards": 3.29,
-     "cards_o45": 0.2667,
-     "corners": 9.91,
-     "corners_o95": 0.5067,
-     "btts": 0.54,
-     "nil": 0.0333,
-     "home": 0.48,
-     "draw": 0.1933,
-     "away": 0.3267
+     "n": 160,
+     "avg": 3.112,
+     "over25": 0.6062,
+     "cards": 3.34,
+     "cards_o45": 0.2812,
+     "corners": 9.89,
+     "corners_o95": 0.5062,
+     "btts": 0.55,
+     "nil": 0.0312,
+     "home": 0.4625,
+     "draw": 0.1938,
+     "away": 0.3438
     }
    },
    "toto": {
@@ -7807,15 +7807,15 @@
     "confirmed": false
    },
    "favourites": {
-    "n": 5469,
-    "fav_expected": 0.538,
-    "fav_actual": 0.5507,
-    "diff": 0.0127,
+    "n": 5479,
+    "fav_expected": 0.5379,
+    "fav_actual": 0.5505,
+    "diff": 0.0126,
     "se": 0.0065,
-    "t": 1.96,
-    "roi": -0.0113,
-    "draw_expected": 0.248,
-    "draw_actual": 0.256
+    "t": 1.93,
+    "roi": -0.0118,
+    "draw_expected": 0.2481,
+    "draw_actual": 0.2559
    },
    "after_break": {
     "after": {
@@ -7830,15 +7830,15 @@
      "draw_actual": 0.2687
     },
     "other": {
-     "n": 4829,
-     "fav_expected": 0.5391,
-     "fav_actual": 0.551,
-     "diff": 0.012,
+     "n": 4839,
+     "fav_expected": 0.5389,
+     "fav_actual": 0.5507,
+     "diff": 0.0118,
      "se": 0.0069,
-     "t": 1.73,
-     "roi": -0.0141,
-     "draw_expected": 0.2476,
-     "draw_actual": 0.2543
+     "t": 1.71,
+     "roi": -0.0147,
+     "draw_expected": 0.2477,
+     "draw_actual": 0.2542
     },
     "goals_after": {
      "n": 641,
@@ -7901,6 +7901,16 @@
      "home_win": 0.0
     },
     {
+     "name": "D. Massa",
+     "n": 21,
+     "yellows": 4.67,
+     "reds": 0.33,
+     "fouls": 27.1,
+     "goals": 2.38,
+     "o45": 0.476,
+     "home_win": 0.19
+    },
+    {
      "name": "Giovanni Ayroldi",
      "n": 8,
      "yellows": 4.62,
@@ -7909,16 +7919,6 @@
      "goals": 2.12,
      "o45": 0.5,
      "home_win": 0.125
-    },
-    {
-     "name": "D. Massa",
-     "n": 22,
-     "yellows": 4.55,
-     "reds": 0.32,
-     "fouls": 26.8,
-     "goals": 2.41,
-     "o45": 0.455,
-     "home_win": 0.182
     },
     {
      "name": "Giuseppe Collu",
@@ -7951,16 +7951,6 @@
      "home_win": 0.368
     },
     {
-     "name": "M. Marcenaro",
-     "n": 8,
-     "yellows": 4.38,
-     "reds": 0.12,
-     "fouls": 22.8,
-     "goals": 3.0,
-     "o45": 0.5,
-     "home_win": 0.5
-    },
-    {
      "name": "A. Colombo",
      "n": 17,
      "yellows": 4.35,
@@ -7981,6 +7971,16 @@
      "home_win": 0.889
     },
     {
+     "name": "F. La Penna",
+     "n": 14,
+     "yellows": 4.29,
+     "reds": 0.29,
+     "fouls": 27.6,
+     "goals": 2.64,
+     "o45": 0.429,
+     "home_win": 0.429
+    },
+    {
      "name": "Simone Sozza",
      "n": 11,
      "yellows": 4.27,
@@ -7989,16 +7989,6 @@
      "goals": 2.18,
      "o45": 0.455,
      "home_win": 0.364
-    },
-    {
-     "name": "F. La Penna",
-     "n": 15,
-     "yellows": 4.2,
-     "reds": 0.27,
-     "fouls": 26.8,
-     "goals": 2.67,
-     "o45": 0.4,
-     "home_win": 0.4
     },
     {
      "name": "G. Collu",
@@ -8071,6 +8061,16 @@
      "home_win": 0.455
     },
     {
+     "name": "M. Piccinini",
+     "n": 14,
+     "yellows": 3.79,
+     "reds": 0.07,
+     "fouls": 23.0,
+     "goals": 2.21,
+     "o45": 0.5,
+     "home_win": 0.357
+    },
+    {
      "name": "Federico La Penna",
      "n": 11,
      "yellows": 3.73,
@@ -8089,16 +8089,6 @@
      "goals": 2.33,
      "o45": 0.278,
      "home_win": 0.5
-    },
-    {
-     "name": "M. Piccinini",
-     "n": 15,
-     "yellows": 3.67,
-     "reds": 0.07,
-     "fouls": 23.3,
-     "goals": 2.2,
-     "o45": 0.467,
-     "home_win": 0.333
     },
     {
      "name": "M. Marchetti",
@@ -8152,13 +8142,13 @@
     },
     {
      "name": "G. Manganiello",
-     "n": 17,
-     "yellows": 3.18,
-     "reds": 0.12,
+     "n": 16,
+     "yellows": 3.12,
+     "reds": 0.06,
      "fouls": 23.8,
-     "goals": 2.24,
-     "o45": 0.118,
-     "home_win": 0.118
+     "goals": 2.19,
+     "o45": 0.125,
+     "home_win": 0.125
     },
     {
      "name": "Marco Di Bello",
@@ -8262,23 +8252,23 @@
     },
     {
      "name": "M. Di Bello",
-     "n": 15,
-     "yellows": 2.2,
+     "n": 14,
+     "yellows": 2.14,
      "reds": 0.07,
-     "fouls": 26.1,
-     "goals": 2.33,
-     "o45": 0.133,
-     "home_win": 0.333
+     "fouls": 26.6,
+     "goals": 2.14,
+     "o45": 0.143,
+     "home_win": 0.286
     },
     {
      "name": "E. Feliciani",
-     "n": 10,
-     "yellows": 1.9,
+     "n": 9,
+     "yellows": 1.89,
      "reds": 0,
-     "fouls": 22.9,
-     "goals": 2.8,
+     "fouls": 22.6,
+     "goals": 2.56,
      "o45": 0.0,
-     "home_win": 0.4
+     "home_win": 0.333
     }
    ]
   },
@@ -8310,32 +8300,32 @@
      "away": 0.2702
     },
     "current": {
-     "n": 170,
-     "avg": 2.682,
-     "over25": 0.4941,
+     "n": 180,
+     "avg": 2.689,
+     "over25": 0.4889,
      "cards": 4.04,
-     "cards_o45": 0.4059,
-     "corners": 9.68,
-     "corners_o95": 0.5059,
-     "btts": 0.5882,
-     "nil": 0.0294,
-     "home": 0.4176,
+     "cards_o45": 0.4,
+     "corners": 9.67,
+     "corners_o95": 0.5111,
+     "btts": 0.5833,
+     "nil": 0.0278,
+     "home": 0.4167,
      "draw": 0.3,
-     "away": 0.2824
+     "away": 0.2833
     },
     "all": {
-     "n": 5944,
+     "n": 5954,
      "avg": 2.454,
-     "over25": 0.4438,
-     "cards": 4.83,
-     "cards_o45": 0.5529,
+     "over25": 0.4437,
+     "cards": 4.82,
+     "cards_o45": 0.5522,
      "corners": 9.74,
-     "corners_o95": 0.5074,
-     "btts": 0.5281,
-     "nil": 0.093,
+     "corners_o95": 0.5077,
+     "btts": 0.528,
+     "nil": 0.0929,
      "home": 0.4216,
-     "draw": 0.3212,
-     "away": 0.2572
+     "draw": 0.3211,
+     "away": 0.2573
     }
    },
    "goals_by_season": {
@@ -8516,31 +8506,31 @@
      "away": 0.2395
     },
     "2026/2027": {
-     "n": 170,
-     "avg": 2.682,
-     "over25": 0.4941,
+     "n": 180,
+     "avg": 2.689,
+     "over25": 0.4889,
      "cards": 4.04,
-     "cards_o45": 0.4059,
-     "corners": 9.68,
-     "corners_o95": 0.5059,
-     "btts": 0.5882,
-     "nil": 0.0294,
-     "home": 0.4176,
+     "cards_o45": 0.4,
+     "corners": 9.67,
+     "corners_o95": 0.5111,
+     "btts": 0.5833,
+     "nil": 0.0278,
+     "home": 0.4167,
      "draw": 0.3,
-     "away": 0.2824
+     "away": 0.2833
     }
    },
    "toto": {
     "all": {
-     "n": 239,
+     "n": 240,
      "fav_expected": 0.6618,
-     "fav_actual": 0.7155,
-     "diff": 0.0537,
+     "fav_actual": 0.7167,
+     "diff": 0.0548,
      "se": 0.0305,
-     "t": 1.76,
-     "roi": 0.0435,
-     "draw_expected": 0.2146,
-     "draw_actual": 0.205
+     "t": 1.8,
+     "roi": 0.0452,
+     "draw_expected": 0.2145,
+     "draw_actual": 0.2042
     },
     "2012-2019": {
      "n": 120,
@@ -8554,26 +8544,26 @@
      "draw_actual": 0.2417
     },
     "2019-2026": {
-     "n": 119,
+     "n": 120,
      "fav_expected": 0.6595,
-     "fav_actual": 0.7563,
-     "diff": 0.0968,
-     "se": 0.0433,
-     "t": 2.23,
-     "roi": 0.1082,
-     "draw_expected": 0.2116,
-     "draw_actual": 0.1681
+     "fav_actual": 0.7583,
+     "diff": 0.0988,
+     "se": 0.0432,
+     "t": 2.29,
+     "roi": 0.1109,
+     "draw_expected": 0.2115,
+     "draw_actual": 0.1667
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 5933,
+    "n": 5943,
     "fav_expected": 0.4558,
-    "fav_actual": 0.4448,
-    "diff": -0.011,
+    "fav_actual": 0.4447,
+    "diff": -0.0111,
     "se": 0.0064,
-    "t": -1.72,
-    "roi": -0.0808,
+    "t": -1.73,
+    "roi": -0.081,
     "draw_expected": 0.2892,
     "draw_actual": 0.3214
    },
@@ -8590,15 +8580,15 @@
      "draw_actual": 0.3121
     },
     "other": {
-     "n": 5494,
+     "n": 5504,
      "fav_expected": 0.4559,
-     "fav_actual": 0.4441,
-     "diff": -0.0118,
+     "fav_actual": 0.444,
+     "diff": -0.0119,
      "se": 0.0066,
-     "t": -1.78,
-     "roi": -0.0835,
-     "draw_expected": 0.2895,
-     "draw_actual": 0.3222
+     "t": -1.8,
+     "roi": -0.0837,
+     "draw_expected": 0.2894,
+     "draw_actual": 0.3221
     },
     "goals_after": {
      "n": 439,
@@ -8622,13 +8612,13 @@
    "referees": [
     {
      "name": "G. Ayroldi",
-     "n": 13,
-     "yellows": 6.08,
-     "reds": 0.85,
-     "fouls": 29.9,
-     "goals": 2.62,
-     "o45": 0.769,
-     "home_win": 0.462
+     "n": 12,
+     "yellows": 6.42,
+     "reds": 0.92,
+     "fouls": 30.8,
+     "goals": 2.58,
+     "o45": 0.833,
+     "home_win": 0.417
     },
     {
      "name": "S. Galipo",
@@ -8661,16 +8651,6 @@
      "home_win": 0.4
     },
     {
-     "name": "P. Tremolada",
-     "n": 16,
-     "yellows": 5.56,
-     "reds": 0.31,
-     "fouls": 29.3,
-     "goals": 2.44,
-     "o45": 0.5,
-     "home_win": 0.438
-    },
-    {
      "name": "Mario Perri",
      "n": 9,
      "yellows": 5.56,
@@ -8681,14 +8661,14 @@
      "home_win": 0.556
     },
     {
-     "name": "G. Collu",
-     "n": 9,
-     "yellows": 5.22,
-     "reds": 0,
-     "fouls": 29.9,
-     "goals": 2.33,
-     "o45": 0.778,
-     "home_win": 0.556
+     "name": "P. Tremolada",
+     "n": 15,
+     "yellows": 5.33,
+     "reds": 0.33,
+     "fouls": 28.7,
+     "goals": 2.4,
+     "o45": 0.467,
+     "home_win": 0.4
     },
     {
      "name": "A. Rapuano",
@@ -8701,16 +8681,6 @@
      "home_win": 0.444
     },
     {
-     "name": "F. Dionisi",
-     "n": 16,
-     "yellows": 4.88,
-     "reds": 0.19,
-     "fouls": 33.8,
-     "goals": 2.5,
-     "o45": 0.562,
-     "home_win": 0.5
-    },
-    {
      "name": "M. Monaldi",
      "n": 8,
      "yellows": 4.75,
@@ -8719,6 +8689,16 @@
      "goals": 2.5,
      "o45": 0.625,
      "home_win": 0.375
+    },
+    {
+     "name": "G. Collu",
+     "n": 8,
+     "yellows": 4.75,
+     "reds": 0,
+     "fouls": 28.9,
+     "goals": 2.12,
+     "o45": 0.75,
+     "home_win": 0.5
     },
     {
      "name": "E. Feliciani",
@@ -8731,14 +8711,24 @@
      "home_win": 0.0
     },
     {
-     "name": "A. Arena",
-     "n": 11,
+     "name": "F. Dionisi",
+     "n": 15,
      "yellows": 4.73,
-     "reds": 0.09,
-     "fouls": 27.7,
-     "goals": 3.64,
-     "o45": 0.545,
-     "home_win": 0.455
+     "reds": 0.13,
+     "fouls": 33.7,
+     "goals": 2.6,
+     "o45": 0.533,
+     "home_win": 0.467
+    },
+    {
+     "name": "R. Abisso",
+     "n": 9,
+     "yellows": 4.67,
+     "reds": 0.33,
+     "fouls": 33.9,
+     "goals": 2.67,
+     "o45": 0.556,
+     "home_win": 0.556
     },
     {
      "name": "Claudio Giuseppe Allegretta",
@@ -8749,26 +8739,6 @@
      "goals": 2.5,
      "o45": 0.625,
      "home_win": 0.5
-    },
-    {
-     "name": "R. Abisso",
-     "n": 10,
-     "yellows": 4.6,
-     "reds": 0.3,
-     "fouls": 33.6,
-     "goals": 2.8,
-     "o45": 0.5,
-     "home_win": 0.6
-    },
-    {
-     "name": "M. Marchetti",
-     "n": 8,
-     "yellows": 4.5,
-     "reds": 0.25,
-     "fouls": 31.0,
-     "goals": 1.88,
-     "o45": 0.25,
-     "home_win": 0.625
     },
     {
      "name": "F. La Penna",
@@ -8802,13 +8772,23 @@
     },
     {
      "name": "I. Pezzuto",
-     "n": 17,
-     "yellows": 4.41,
-     "reds": 0.18,
-     "fouls": 31.2,
+     "n": 16,
+     "yellows": 4.44,
+     "reds": 0.12,
+     "fouls": 31.1,
      "goals": 2.12,
-     "o45": 0.471,
-     "home_win": 0.529
+     "o45": 0.5,
+     "home_win": 0.5
+    },
+    {
+     "name": "A. Arena",
+     "n": 10,
+     "yellows": 4.4,
+     "reds": 0,
+     "fouls": 26.8,
+     "goals": 3.8,
+     "o45": 0.5,
+     "home_win": 0.5
     },
     {
      "name": "L. Massimi",
@@ -8821,16 +8801,6 @@
      "home_win": 0.462
     },
     {
-     "name": "A. Santoro",
-     "n": 8,
-     "yellows": 4.38,
-     "reds": 0,
-     "fouls": 29.4,
-     "goals": 2.62,
-     "o45": 0.625,
-     "home_win": 0.375
-    },
-    {
      "name": "Andrea Zanotti",
      "n": 9,
      "yellows": 4.33,
@@ -8839,16 +8809,6 @@
      "goals": 2.22,
      "o45": 0.444,
      "home_win": 0.222
-    },
-    {
-     "name": "M. Ferrieri Caputi",
-     "n": 8,
-     "yellows": 4.25,
-     "reds": 0.12,
-     "fouls": 34.5,
-     "goals": 2.38,
-     "o45": 0.375,
-     "home_win": 0.375
     },
     {
      "name": "M. Caputi",
@@ -8952,23 +8912,13 @@
     },
     {
      "name": "A. Prontera",
-     "n": 9,
-     "yellows": 3.22,
-     "reds": 0.33,
-     "fouls": 29.1,
-     "goals": 1.89,
-     "o45": 0.111,
-     "home_win": 0.222
-    },
-    {
-     "name": "D. Ghersini",
      "n": 8,
-     "yellows": 3.0,
-     "reds": 0.12,
-     "fouls": 25.5,
-     "goals": 2.62,
-     "o45": 0.375,
-     "home_win": 0.5
+     "yellows": 3.25,
+     "reds": 0.25,
+     "fouls": 30.6,
+     "goals": 1.88,
+     "o45": 0.125,
+     "home_win": 0.25
     }
    ]
   },
@@ -9000,32 +8950,32 @@
      "away": 0.2816
     },
     "current": {
-     "n": 162,
-     "avg": 3.056,
-     "over25": 0.5741,
-     "cards": 4.5,
-     "cards_o45": 0.4815,
-     "corners": 9.98,
-     "corners_o95": 0.537,
-     "btts": 0.5802,
-     "nil": 0.0864,
-     "home": 0.4074,
-     "draw": 0.2654,
-     "away": 0.3272
+     "n": 172,
+     "avg": 3.047,
+     "over25": 0.5756,
+     "cards": 4.55,
+     "cards_o45": 0.5,
+     "corners": 10.0,
+     "corners_o95": 0.5349,
+     "btts": 0.564,
+     "nil": 0.0814,
+     "home": 0.4186,
+     "draw": 0.25,
+     "away": 0.3314
     },
     "all": {
-     "n": 5482,
-     "avg": 2.669,
-     "over25": 0.4929,
+     "n": 5492,
+     "avg": 2.67,
+     "over25": 0.4931,
      "cards": 4.95,
-     "cards_o45": 0.5498,
+     "cards_o45": 0.5503,
      "corners": 9.8,
      "corners_o95": 0.5124,
-     "btts": 0.5113,
-     "nil": 0.0744,
-     "home": 0.4591,
-     "draw": 0.2539,
-     "away": 0.2869
+     "btts": 0.5109,
+     "nil": 0.0743,
+     "home": 0.4594,
+     "draw": 0.2535,
+     "away": 0.2871
     }
    },
    "goals_by_season": {
@@ -9226,31 +9176,31 @@
      "away": 0.2658
     },
     "2026/2027": {
-     "n": 162,
-     "avg": 3.056,
-     "over25": 0.5741,
-     "cards": 4.5,
-     "cards_o45": 0.4815,
-     "corners": 9.98,
-     "corners_o95": 0.537,
-     "btts": 0.5802,
-     "nil": 0.0864,
-     "home": 0.4074,
-     "draw": 0.2654,
-     "away": 0.3272
+     "n": 172,
+     "avg": 3.047,
+     "over25": 0.5756,
+     "cards": 4.55,
+     "cards_o45": 0.5,
+     "corners": 10.0,
+     "corners_o95": 0.5349,
+     "btts": 0.564,
+     "nil": 0.0814,
+     "home": 0.4186,
+     "draw": 0.25,
+     "away": 0.3314
     }
    },
    "toto": {
     "all": {
-     "n": 828,
-     "fav_expected": 0.6856,
-     "fav_actual": 0.7186,
-     "diff": 0.033,
+     "n": 829,
+     "fav_expected": 0.6855,
+     "fav_actual": 0.7189,
+     "diff": 0.0334,
      "se": 0.0161,
-     "t": 2.05,
-     "roi": 0.0242,
+     "t": 2.08,
+     "roi": 0.0248,
      "draw_expected": 0.1965,
-     "draw_actual": 0.1679
+     "draw_actual": 0.1677
     },
     "2012-2019": {
      "n": 407,
@@ -9264,28 +9214,28 @@
      "draw_actual": 0.172
     },
     "2019-2026": {
-     "n": 421,
-     "fav_expected": 0.6862,
-     "fav_actual": 0.7387,
-     "diff": 0.0525,
+     "n": 422,
+     "fav_expected": 0.6861,
+     "fav_actual": 0.7393,
+     "diff": 0.0533,
      "se": 0.0225,
-     "t": 2.33,
-     "roi": 0.0563,
+     "t": 2.37,
+     "roi": 0.0574,
      "draw_expected": 0.1947,
-     "draw_actual": 0.1639
+     "draw_actual": 0.1635
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 5482,
-    "fav_expected": 0.5368,
-    "fav_actual": 0.5427,
-    "diff": 0.0059,
-    "se": 0.0065,
-    "t": 0.91,
-    "roi": -0.0232,
-    "draw_expected": 0.2484,
-    "draw_actual": 0.2539
+    "n": 5492,
+    "fav_expected": 0.5369,
+    "fav_actual": 0.5433,
+    "diff": 0.0064,
+    "se": 0.0064,
+    "t": 1.0,
+    "roi": -0.0221,
+    "draw_expected": 0.2483,
+    "draw_actual": 0.2535
    },
    "after_break": {
     "after": {
@@ -9300,15 +9250,15 @@
      "draw_actual": 0.2541
     },
     "other": {
-     "n": 4876,
-     "fav_expected": 0.5365,
-     "fav_actual": 0.5447,
-     "diff": 0.0082,
+     "n": 4886,
+     "fav_expected": 0.5366,
+     "fav_actual": 0.5454,
+     "diff": 0.0089,
      "se": 0.0068,
-     "t": 1.2,
-     "roi": -0.0182,
-     "draw_expected": 0.2484,
-     "draw_actual": 0.2539
+     "t": 1.3,
+     "roi": -0.017,
+     "draw_expected": 0.2483,
+     "draw_actual": 0.2534
     },
     "goals_after": {
      "n": 606,
@@ -9371,16 +9321,6 @@
      "home_win": 0.2
     },
     {
-     "name": "Mateo Busquets",
-     "n": 9,
-     "yellows": 5.89,
-     "reds": 0.33,
-     "fouls": 26.8,
-     "goals": 2.56,
-     "o45": 0.667,
-     "home_win": 0.556
-    },
-    {
      "name": "Juan Martínez",
      "n": 8,
      "yellows": 5.75,
@@ -9389,6 +9329,16 @@
      "goals": 2.0,
      "o45": 0.5,
      "home_win": 0.25
+    },
+    {
+     "name": "Mateo Busquets",
+     "n": 8,
+     "yellows": 5.62,
+     "reds": 0.38,
+     "fouls": 26.1,
+     "goals": 2.62,
+     "o45": 0.625,
+     "home_win": 0.5
     },
     {
      "name": "M. Busquets",
@@ -9471,6 +9421,16 @@
      "home_win": 0.6
     },
     {
+     "name": "Víctor García",
+     "n": 10,
+     "yellows": 4.8,
+     "reds": 0.2,
+     "fouls": 25.4,
+     "goals": 1.3,
+     "o45": 0.6,
+     "home_win": 0.4
+    },
+    {
      "name": "M. Sesma",
      "n": 10,
      "yellows": 4.8,
@@ -9489,26 +9449,6 @@
      "goals": 3.75,
      "o45": 0.75,
      "home_win": 0.75
-    },
-    {
-     "name": "Víctor García",
-     "n": 11,
-     "yellows": 4.73,
-     "reds": 0.18,
-     "fouls": 25.2,
-     "goals": 1.36,
-     "o45": 0.545,
-     "home_win": 0.364
-    },
-    {
-     "name": "José Munuera",
-     "n": 10,
-     "yellows": 4.7,
-     "reds": 0.2,
-     "fouls": 25.6,
-     "goals": 2.2,
-     "o45": 0.4,
-     "home_win": 0.3
     },
     {
      "name": "Iosu Galech Apezteguia",
@@ -9559,6 +9499,16 @@
      "goals": 2.7,
      "o45": 0.3,
      "home_win": 0.5
+    },
+    {
+     "name": "José Munuera",
+     "n": 9,
+     "yellows": 4.44,
+     "reds": 0.22,
+     "fouls": 24.9,
+     "goals": 2.33,
+     "o45": 0.333,
+     "home_win": 0.333
     },
     {
      "name": "Isidro Diaz de Mera Escuderos",
@@ -9651,6 +9601,26 @@
      "home_win": 0.6
     },
     {
+     "name": "Ricardo De Burgos",
+     "n": 8,
+     "yellows": 4.12,
+     "reds": 0.12,
+     "fouls": 20.9,
+     "goals": 2.62,
+     "o45": 0.25,
+     "home_win": 0.125
+    },
+    {
+     "name": "Alejandro Muñiz",
+     "n": 8,
+     "yellows": 4.12,
+     "reds": 0,
+     "fouls": 26.2,
+     "goals": 1.75,
+     "o45": 0.5,
+     "home_win": 0.125
+    },
+    {
      "name": "Juan Martinez Munuera",
      "n": 11,
      "yellows": 4.09,
@@ -9671,16 +9641,6 @@
      "home_win": 0.444
     },
     {
-     "name": "Ricardo De Burgos",
-     "n": 9,
-     "yellows": 4.0,
-     "reds": 0.11,
-     "fouls": 20.7,
-     "goals": 2.67,
-     "o45": 0.222,
-     "home_win": 0.111
-    },
-    {
      "name": "Jesus Gil Manzano",
      "n": 12,
      "yellows": 4.0,
@@ -9691,24 +9651,14 @@
      "home_win": 0.333
     },
     {
-     "name": "Alejandro Muñiz",
-     "n": 9,
-     "yellows": 4.0,
-     "reds": 0.22,
-     "fouls": 26.9,
-     "goals": 2.33,
-     "o45": 0.444,
-     "home_win": 0.111
-    },
-    {
      "name": "Isidro Díaz de Mera",
-     "n": 11,
-     "yellows": 3.91,
+     "n": 10,
+     "yellows": 4.0,
      "reds": 0,
-     "fouls": 25.5,
-     "goals": 2.91,
-     "o45": 0.364,
-     "home_win": 0.636
+     "fouls": 26.1,
+     "goals": 2.6,
+     "o45": 0.4,
+     "home_win": 0.6
     },
     {
      "name": "César Soto",
@@ -9802,13 +9752,13 @@
     },
     {
      "name": "Javier Alberola",
-     "n": 9,
-     "yellows": 3.33,
-     "reds": 0.56,
-     "fouls": 28.0,
-     "goals": 3.44,
-     "o45": 0.222,
-     "home_win": 0.333
+     "n": 8,
+     "yellows": 3.38,
+     "reds": 0.62,
+     "fouls": 27.1,
+     "goals": 3.38,
+     "o45": 0.25,
+     "home_win": 0.375
     },
     {
      "name": "R. De Burgos",
@@ -9819,6 +9769,16 @@
      "goals": 3.12,
      "o45": 0.125,
      "home_win": 0.5
+    },
+    {
+     "name": "Alejandro Quintero",
+     "n": 8,
+     "yellows": 3.12,
+     "reds": 0.62,
+     "fouls": 27.0,
+     "goals": 3.25,
+     "o45": 0.375,
+     "home_win": 0.375
     },
     {
      "name": "Miguel Ortiz",
@@ -9839,16 +9799,6 @@
      "goals": 1.92,
      "o45": 0.231,
      "home_win": 0.308
-    },
-    {
-     "name": "Alejandro Quintero",
-     "n": 9,
-     "yellows": 2.89,
-     "reds": 0.56,
-     "fouls": 26.6,
-     "goals": 3.22,
-     "o45": 0.333,
-     "home_win": 0.333
     },
     {
      "name": "J. Alberola",
@@ -9900,28 +9850,28 @@
      "away": 0.2641
     },
     "current": {
-     "n": 198,
-     "avg": 2.682,
-     "over25": 0.4949,
+     "n": 209,
+     "avg": 2.675,
+     "over25": 0.4976,
      "cards": 5.47,
-     "cards_o45": 0.6667,
-     "corners": 9.55,
-     "corners_o95": 0.4949,
-     "btts": 0.5152,
+     "cards_o45": 0.6603,
+     "corners": 9.5,
+     "corners_o95": 0.4928,
+     "btts": 0.5167,
      "nil": 0.0909,
-     "home": 0.4596,
-     "draw": 0.2525,
-     "away": 0.2879
+     "home": 0.4593,
+     "draw": 0.2536,
+     "away": 0.2871
     },
     "all": {
-     "n": 6666,
+     "n": 6677,
      "avg": 2.338,
-     "over25": 0.4131,
+     "over25": 0.4134,
      "cards": 5.03,
      "cards_o45": 0.5739,
      "corners": 9.31,
      "corners_o95": 0.451,
-     "btts": 0.4799,
+     "btts": 0.48,
      "nil": 0.1053,
      "home": 0.452,
      "draw": 0.2955,
@@ -10106,31 +10056,31 @@
      "away": 0.303
     },
     "2026/2027": {
-     "n": 198,
-     "avg": 2.682,
-     "over25": 0.4949,
+     "n": 209,
+     "avg": 2.675,
+     "over25": 0.4976,
      "cards": 5.47,
-     "cards_o45": 0.6667,
-     "corners": 9.55,
-     "corners_o95": 0.4949,
-     "btts": 0.5152,
+     "cards_o45": 0.6603,
+     "corners": 9.5,
+     "corners_o95": 0.4928,
+     "btts": 0.5167,
      "nil": 0.0909,
-     "home": 0.4596,
-     "draw": 0.2525,
-     "away": 0.2879
+     "home": 0.4593,
+     "draw": 0.2536,
+     "away": 0.2871
     }
    },
    "toto": {
     "all": {
-     "n": 303,
-     "fav_expected": 0.6577,
-     "fav_actual": 0.6865,
-     "diff": 0.0288,
-     "se": 0.0272,
-     "t": 1.06,
-     "roi": 0.0071,
-     "draw_expected": 0.2167,
-     "draw_actual": 0.1848
+     "n": 304,
+     "fav_expected": 0.6578,
+     "fav_actual": 0.6875,
+     "diff": 0.0297,
+     "se": 0.0271,
+     "t": 1.09,
+     "roi": 0.0084,
+     "draw_expected": 0.2165,
+     "draw_actual": 0.1842
     },
     "2012-2019": {
      "n": 142,
@@ -10144,28 +10094,28 @@
      "draw_actual": 0.2394
     },
     "2019-2026": {
-     "n": 161,
-     "fav_expected": 0.6581,
-     "fav_actual": 0.7391,
-     "diff": 0.081,
-     "se": 0.0373,
-     "t": 2.17,
-     "roi": 0.0858,
-     "draw_expected": 0.2131,
-     "draw_actual": 0.1366
+     "n": 162,
+     "fav_expected": 0.6583,
+     "fav_actual": 0.7407,
+     "diff": 0.0824,
+     "se": 0.0372,
+     "t": 2.22,
+     "roi": 0.0877,
+     "draw_expected": 0.2129,
+     "draw_actual": 0.1358
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 6645,
+    "n": 6656,
     "fav_expected": 0.4629,
-    "fav_actual": 0.4685,
-    "diff": 0.0056,
+    "fav_actual": 0.4686,
+    "diff": 0.0057,
     "se": 0.006,
-    "t": 0.93,
-    "roi": -0.0436,
-    "draw_expected": 0.2869,
-    "draw_actual": 0.2965
+    "t": 0.95,
+    "roi": -0.0435,
+    "draw_expected": 0.2868,
+    "draw_actual": 0.2964
    },
    "after_break": {
     "after": {
@@ -10180,13 +10130,13 @@
      "draw_actual": 0.4013
     },
     "other": {
-     "n": 6493,
-     "fav_expected": 0.463,
-     "fav_actual": 0.4704,
-     "diff": 0.0073,
+     "n": 6504,
+     "fav_expected": 0.4631,
+     "fav_actual": 0.4705,
+     "diff": 0.0074,
      "se": 0.0061,
-     "t": 1.2,
-     "roi": -0.0398,
+     "t": 1.22,
+     "roi": -0.0396,
      "draw_expected": 0.2868,
      "draw_actual": 0.294
     },
@@ -10272,13 +10222,13 @@
     },
     {
      "name": "Eder Mallo",
-     "n": 11,
-     "yellows": 6.09,
+     "n": 10,
+     "yellows": 5.9,
      "reds": 0,
-     "fouls": 26.6,
-     "goals": 2.82,
-     "o45": 0.909,
-     "home_win": 0.545
+     "fouls": 25.3,
+     "goals": 2.6,
+     "o45": 0.9,
+     "home_win": 0.6
     },
     {
      "name": "M. Perez",
@@ -10289,6 +10239,16 @@
      "goals": 2.77,
      "o45": 0.846,
      "home_win": 0.538
+    },
+    {
+     "name": "José Sánchez",
+     "n": 10,
+     "yellows": 5.8,
+     "reds": 0.2,
+     "fouls": 26.2,
+     "goals": 3.0,
+     "o45": 0.7,
+     "home_win": 0.4
     },
     {
      "name": "Damaso Arcediano Monescillo",
@@ -10381,16 +10341,6 @@
      "home_win": 0.222
     },
     {
-     "name": "José Sánchez",
-     "n": 11,
-     "yellows": 5.55,
-     "reds": 0.18,
-     "fouls": 26.0,
-     "goals": 2.91,
-     "o45": 0.636,
-     "home_win": 0.364
-    },
-    {
      "name": "Jon González",
      "n": 11,
      "yellows": 5.45,
@@ -10408,6 +10358,16 @@
      "fouls": 30.2,
      "goals": 1.67,
      "o45": 0.778,
+     "home_win": 0.333
+    },
+    {
+     "name": "Rubén Ávalos",
+     "n": 12,
+     "yellows": 5.42,
+     "reds": 0.25,
+     "fouls": 26.7,
+     "goals": 2.17,
+     "o45": 0.667,
      "home_win": 0.333
     },
     {
@@ -10461,14 +10421,14 @@
      "home_win": 0.5
     },
     {
-     "name": "Rubén Ávalos",
-     "n": 13,
-     "yellows": 5.15,
-     "reds": 0.31,
-     "fouls": 26.9,
-     "goals": 2.15,
-     "o45": 0.615,
-     "home_win": 0.308
+     "name": "Manuel Orellana",
+     "n": 11,
+     "yellows": 5.18,
+     "reds": 0.45,
+     "fouls": 24.2,
+     "goals": 2.82,
+     "o45": 0.636,
+     "home_win": 0.364
     },
     {
      "name": "Rafael Sanchez Lopez",
@@ -10519,16 +10479,6 @@
      "goals": 2.87,
      "o45": 0.667,
      "home_win": 0.733
-    },
-    {
-     "name": "Manuel Orellana",
-     "n": 12,
-     "yellows": 5.0,
-     "reds": 0.42,
-     "fouls": 24.3,
-     "goals": 2.75,
-     "o45": 0.583,
-     "home_win": 0.333
     },
     {
      "name": "D. Palencia",
@@ -10591,16 +10541,6 @@
      "home_win": 0.333
     },
     {
-     "name": "Germán Cid",
-     "n": 12,
-     "yellows": 4.75,
-     "reds": 0.25,
-     "fouls": 28.8,
-     "goals": 2.92,
-     "o45": 0.417,
-     "home_win": 0.583
-    },
-    {
      "name": "M. H. De Aza",
      "n": 11,
      "yellows": 4.73,
@@ -10621,16 +10561,6 @@
      "home_win": 0.615
     },
     {
-     "name": "Daniel Palencia",
-     "n": 11,
-     "yellows": 4.64,
-     "reds": 0.55,
-     "fouls": 27.2,
-     "goals": 2.82,
-     "o45": 0.455,
-     "home_win": 0.818
-    },
-    {
      "name": "R. Sanchez",
      "n": 13,
      "yellows": 4.62,
@@ -10641,6 +10571,16 @@
      "home_win": 0.308
     },
     {
+     "name": "Daniel Palencia",
+     "n": 10,
+     "yellows": 4.6,
+     "reds": 0.5,
+     "fouls": 27.3,
+     "goals": 3.0,
+     "o45": 0.4,
+     "home_win": 0.8
+    },
+    {
      "name": "Saul Ais Reig",
      "n": 12,
      "yellows": 4.58,
@@ -10649,6 +10589,16 @@
      "goals": 1.75,
      "o45": 0.333,
      "home_win": 0.25
+    },
+    {
+     "name": "Germán Cid",
+     "n": 11,
+     "yellows": 4.55,
+     "reds": 0.18,
+     "fouls": 29.0,
+     "goals": 3.0,
+     "o45": 0.364,
+     "home_win": 0.636
     },
     {
      "name": "S. Lax",
@@ -10731,16 +10681,6 @@
      "home_win": 0.364
     },
     {
-     "name": "Manuel Pérez",
-     "n": 12,
-     "yellows": 4.17,
-     "reds": 0.25,
-     "fouls": 27.6,
-     "goals": 2.0,
-     "o45": 0.417,
-     "home_win": 0.5
-    },
-    {
      "name": "Álvaro Moreno",
      "n": 11,
      "yellows": 4.09,
@@ -10749,6 +10689,16 @@
      "goals": 2.73,
      "o45": 0.455,
      "home_win": 0.364
+    },
+    {
+     "name": "Manuel Pérez",
+     "n": 11,
+     "yellows": 4.09,
+     "reds": 0.27,
+     "fouls": 26.6,
+     "goals": 2.09,
+     "o45": 0.364,
+     "home_win": 0.455
     },
     {
      "name": "J. A. Gonzalez Esteban",
@@ -10771,6 +10721,16 @@
      "home_win": 0.417
     },
     {
+     "name": "José Guzmán",
+     "n": 11,
+     "yellows": 3.91,
+     "reds": 0,
+     "fouls": 23.8,
+     "goals": 2.64,
+     "o45": 0.273,
+     "home_win": 0.545
+    },
+    {
      "name": "Carlos Muniz Munoz",
      "n": 10,
      "yellows": 3.9,
@@ -10779,16 +10739,6 @@
      "goals": 2.1,
      "o45": 0.4,
      "home_win": 0.2
-    },
-    {
-     "name": "José Guzmán",
-     "n": 12,
-     "yellows": 3.83,
-     "reds": 0,
-     "fouls": 24.3,
-     "goals": 2.75,
-     "o45": 0.25,
-     "home_win": 0.5
     },
     {
      "name": "Rafael Sánchez",
@@ -10802,23 +10752,13 @@
     },
     {
      "name": "Andrés Fuentes",
-     "n": 11,
-     "yellows": 3.73,
-     "reds": 0.45,
-     "fouls": 23.3,
-     "goals": 3.27,
-     "o45": 0.182,
-     "home_win": 0.455
-    },
-    {
-     "name": "Sergiu Muresan",
-     "n": 11,
-     "yellows": 3.64,
-     "reds": 0.36,
-     "fouls": 24.5,
-     "goals": 3.0,
-     "o45": 0.364,
-     "home_win": 0.455
+     "n": 10,
+     "yellows": 3.7,
+     "reds": 0.4,
+     "fouls": 23.5,
+     "goals": 3.2,
+     "o45": 0.2,
+     "home_win": 0.5
     },
     {
      "name": "Oliver De La Fuente",
@@ -10827,6 +10767,16 @@
      "reds": 0.2,
      "fouls": 27.4,
      "goals": 3.3,
+     "o45": 0.3,
+     "home_win": 0.5
+    },
+    {
+     "name": "Sergiu Muresan",
+     "n": 10,
+     "yellows": 3.5,
+     "reds": 0.4,
+     "fouls": 24.2,
+     "goals": 2.9,
      "o45": 0.3,
      "home_win": 0.5
     },
@@ -12080,32 +12030,32 @@
      "away": 0.3028
     },
     "current": {
-     "n": 142,
-     "avg": 3.725,
-     "over25": 0.6972,
-     "cards": 3.15,
-     "cards_o45": 0.2394,
-     "corners": 10.13,
-     "corners_o95": 0.5141,
-     "btts": 0.6761,
-     "nil": 0.0211,
-     "home": 0.3521,
-     "draw": 0.2606,
-     "away": 0.3873
+     "n": 151,
+     "avg": 3.642,
+     "over25": 0.6887,
+     "cards": 3.11,
+     "cards_o45": 0.2318,
+     "corners": 10.19,
+     "corners_o95": 0.5232,
+     "btts": 0.6623,
+     "nil": 0.0331,
+     "home": 0.351,
+     "draw": 0.2583,
+     "away": 0.3907
     },
     "all": {
-     "n": 4352,
-     "avg": 3.114,
-     "over25": 0.599,
+     "n": 4361,
+     "avg": 3.113,
+     "over25": 0.5989,
      "cards": 3.01,
-     "cards_o45": 0.2116,
-     "corners": 10.26,
-     "corners_o95": 0.562,
-     "btts": 0.5779,
-     "nil": 0.0464,
-     "home": 0.4501,
+     "cards_o45": 0.2112,
+     "corners": 10.27,
+     "corners_o95": 0.5623,
+     "btts": 0.5776,
+     "nil": 0.0468,
+     "home": 0.4499,
      "draw": 0.241,
-     "away": 0.3088
+     "away": 0.3091
     }
    },
    "goals_by_season": {
@@ -12286,31 +12236,31 @@
      "away": 0.2941
     },
     "2026/2027": {
-     "n": 142,
-     "avg": 3.725,
-     "over25": 0.6972,
-     "cards": 3.15,
-     "cards_o45": 0.2394,
-     "corners": 10.13,
-     "corners_o95": 0.5141,
-     "btts": 0.6761,
-     "nil": 0.0211,
-     "home": 0.3521,
-     "draw": 0.2606,
-     "away": 0.3873
+     "n": 151,
+     "avg": 3.642,
+     "over25": 0.6887,
+     "cards": 3.11,
+     "cards_o45": 0.2318,
+     "corners": 10.19,
+     "corners_o95": 0.5232,
+     "btts": 0.6623,
+     "nil": 0.0331,
+     "home": 0.351,
+     "draw": 0.2583,
+     "away": 0.3907
     }
    },
    "toto": {
     "all": {
-     "n": 818,
-     "fav_expected": 0.6843,
-     "fav_actual": 0.6394,
-     "diff": -0.0449,
+     "n": 819,
+     "fav_expected": 0.6842,
+     "fav_actual": 0.6398,
+     "diff": -0.0444,
      "se": 0.0162,
-     "t": -2.77,
-     "roi": -0.0937,
+     "t": -2.75,
+     "roi": -0.093,
      "draw_expected": 0.1875,
-     "draw_actual": 0.2359
+     "draw_actual": 0.2357
     },
     "2012-2019": {
      "n": 397,
@@ -12324,26 +12274,26 @@
      "draw_actual": 0.2317
     },
     "2019-2026": {
-     "n": 421,
-     "fav_expected": 0.6849,
-     "fav_actual": 0.6413,
-     "diff": -0.0435,
-     "se": 0.0226,
-     "t": -1.93,
-     "roi": -0.0888,
+     "n": 422,
+     "fav_expected": 0.6848,
+     "fav_actual": 0.6422,
+     "diff": -0.0426,
+     "se": 0.0225,
+     "t": -1.89,
+     "roi": -0.0875,
      "draw_expected": 0.184,
-     "draw_actual": 0.2399
+     "draw_actual": 0.2393
     },
     "confirmed": true
    },
    "favourites": {
-    "n": 4352,
+    "n": 4361,
     "fav_expected": 0.5688,
-    "fav_actual": 0.551,
-    "diff": -0.0178,
+    "fav_actual": 0.5512,
+    "diff": -0.0175,
     "se": 0.0072,
-    "t": -2.49,
-    "roi": -0.0663,
+    "t": -2.45,
+    "roi": -0.0657,
     "draw_expected": 0.2203,
     "draw_actual": 0.241
    },
@@ -12360,15 +12310,15 @@
      "draw_actual": 0.2517
     },
     "other": {
-     "n": 3760,
-     "fav_expected": 0.5681,
-     "fav_actual": 0.5532,
-     "diff": -0.0149,
+     "n": 3769,
+     "fav_expected": 0.568,
+     "fav_actual": 0.5535,
+     "diff": -0.0145,
      "se": 0.0077,
-     "t": -1.93,
-     "roi": -0.0593,
+     "t": -1.89,
+     "roi": -0.0586,
      "draw_expected": 0.2206,
-     "draw_actual": 0.2394
+     "draw_actual": 0.2393
     },
     "goals_after": {
      "n": 592,
@@ -12431,6 +12381,16 @@
      "home_win": 0.5
     },
     {
+     "name": "M. Vos",
+     "n": 9,
+     "yellows": 3.78,
+     "reds": 0.22,
+     "fouls": 24.6,
+     "goals": 3.33,
+     "o45": 0.333,
+     "home_win": 0.333
+    },
+    {
      "name": "S. Gozubuyuk",
      "n": 19,
      "yellows": 3.74,
@@ -12439,16 +12399,6 @@
      "goals": 3.32,
      "o45": 0.263,
      "home_win": 0.474
-    },
-    {
-     "name": "M. Vos",
-     "n": 10,
-     "yellows": 3.7,
-     "reds": 0.2,
-     "fouls": 24.3,
-     "goals": 3.3,
-     "o45": 0.3,
-     "home_win": 0.4
     },
     {
      "name": "Joey Kooij",
@@ -12542,23 +12492,23 @@
     },
     {
      "name": "A. Bos",
-     "n": 20,
-     "yellows": 3.1,
-     "reds": 0.25,
-     "fouls": 22.4,
-     "goals": 3.45,
-     "o45": 0.25,
-     "home_win": 0.35
+     "n": 19,
+     "yellows": 2.95,
+     "reds": 0.21,
+     "fouls": 22.1,
+     "goals": 3.26,
+     "o45": 0.211,
+     "home_win": 0.368
     },
     {
      "name": "S. Gözübüyük",
-     "n": 17,
-     "yellows": 3.0,
+     "n": 16,
+     "yellows": 2.94,
      "reds": 0.12,
-     "fouls": 20.2,
-     "goals": 3.35,
-     "o45": 0.235,
-     "home_win": 0.353
+     "fouls": 19.9,
+     "goals": 3.38,
+     "o45": 0.25,
+     "home_win": 0.312
     },
     {
      "name": "R. Dieperink",
@@ -12612,13 +12562,23 @@
     },
     {
      "name": "A. Lindhout",
-     "n": 26,
-     "yellows": 2.73,
+     "n": 25,
+     "yellows": 2.72,
      "reds": 0.12,
-     "fouls": 19.1,
-     "goals": 3.15,
-     "o45": 0.038,
-     "home_win": 0.385
+     "fouls": 19.2,
+     "goals": 3.2,
+     "o45": 0.04,
+     "home_win": 0.4
+    },
+    {
+     "name": "B. Nijhuis",
+     "n": 16,
+     "yellows": 2.69,
+     "reds": 0.06,
+     "fouls": 17.6,
+     "goals": 3.5,
+     "o45": 0.25,
+     "home_win": 0.5
     },
     {
      "name": "D. Higler",
@@ -12629,26 +12589,6 @@
      "goals": 2.53,
      "o45": 0.158,
      "home_win": 0.368
-    },
-    {
-     "name": "J. Kooij",
-     "n": 22,
-     "yellows": 2.68,
-     "reds": 0.09,
-     "fouls": 22.2,
-     "goals": 2.82,
-     "o45": 0.136,
-     "home_win": 0.364
-    },
-    {
-     "name": "B. Nijhuis",
-     "n": 17,
-     "yellows": 2.65,
-     "reds": 0.06,
-     "fouls": 17.2,
-     "goals": 3.47,
-     "o45": 0.235,
-     "home_win": 0.529
     },
     {
      "name": "M. Nagtegaal",
@@ -12669,6 +12609,16 @@
      "goals": 4.38,
      "o45": 0.0,
      "home_win": 0.25
+    },
+    {
+     "name": "J. Kooij",
+     "n": 21,
+     "yellows": 2.48,
+     "reds": 0.1,
+     "fouls": 22.1,
+     "goals": 2.9,
+     "o45": 0.095,
+     "home_win": 0.333
     },
     {
      "name": "Dennis Higler",
@@ -12750,32 +12700,32 @@
      "away": 0.3027
     },
     "current": {
-     "n": 126,
-     "avg": 3.151,
-     "over25": 0.6349,
-     "cards": 3.68,
-     "cards_o45": 0.3413,
-     "corners": 10.33,
-     "corners_o95": 0.5159,
-     "btts": 0.4921,
-     "nil": 0.0317,
-     "home": 0.4921,
-     "draw": 0.2063,
-     "away": 0.3016
+     "n": 135,
+     "avg": 3.215,
+     "over25": 0.637,
+     "cards": 3.66,
+     "cards_o45": 0.3333,
+     "corners": 10.23,
+     "corners_o95": 0.5111,
+     "btts": 0.5111,
+     "nil": 0.0296,
+     "home": 0.4815,
+     "draw": 0.2222,
+     "away": 0.2963
     },
     "all": {
-     "n": 3891,
-     "avg": 2.857,
-     "over25": 0.5497,
+     "n": 3900,
+     "avg": 2.86,
+     "over25": 0.55,
      "cards": 4.0,
-     "cards_o45": 0.385,
-     "corners": 10.05,
-     "corners_o95": 0.5352,
-     "btts": 0.5502,
-     "nil": 0.0612,
-     "home": 0.4449,
-     "draw": 0.2449,
-     "away": 0.3102
+     "cards_o45": 0.3844,
+     "corners": 10.04,
+     "corners_o95": 0.5349,
+     "btts": 0.5508,
+     "nil": 0.061,
+     "home": 0.4446,
+     "draw": 0.2454,
+     "away": 0.31
     }
    },
    "goals_by_season": {
@@ -12956,31 +12906,31 @@
      "away": 0.3408
     },
     "2026/2027": {
-     "n": 126,
-     "avg": 3.151,
-     "over25": 0.6349,
-     "cards": 3.68,
-     "cards_o45": 0.3413,
-     "corners": 10.33,
-     "corners_o95": 0.5159,
-     "btts": 0.4921,
-     "nil": 0.0317,
-     "home": 0.4921,
-     "draw": 0.2063,
-     "away": 0.3016
+     "n": 135,
+     "avg": 3.215,
+     "over25": 0.637,
+     "cards": 3.66,
+     "cards_o45": 0.3333,
+     "corners": 10.23,
+     "corners_o95": 0.5111,
+     "btts": 0.5111,
+     "nil": 0.0296,
+     "home": 0.4815,
+     "draw": 0.2222,
+     "away": 0.2963
     }
    },
    "toto": {
     "all": {
-     "n": 666,
+     "n": 667,
      "fav_expected": 0.6776,
-     "fav_actual": 0.6847,
-     "diff": 0.0071,
-     "se": 0.0181,
-     "t": 0.39,
-     "roi": -0.0217,
-     "draw_expected": 0.1946,
-     "draw_actual": 0.1772
+     "fav_actual": 0.6852,
+     "diff": 0.0075,
+     "se": 0.018,
+     "t": 0.42,
+     "roi": -0.0211,
+     "draw_expected": 0.1945,
+     "draw_actual": 0.1769
     },
     "2012-2019": {
      "n": 312,
@@ -12994,28 +12944,28 @@
      "draw_actual": 0.2019
     },
     "2019-2026": {
-     "n": 354,
-     "fav_expected": 0.6804,
-     "fav_actual": 0.709,
-     "diff": 0.0286,
+     "n": 355,
+     "fav_expected": 0.6805,
+     "fav_actual": 0.7099,
+     "diff": 0.0294,
      "se": 0.0247,
-     "t": 1.16,
-     "roi": 0.013,
+     "t": 1.19,
+     "roi": 0.0141,
      "draw_expected": 0.1896,
-     "draw_actual": 0.1554
+     "draw_actual": 0.1549
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 3891,
-    "fav_expected": 0.5252,
-    "fav_actual": 0.5215,
-    "diff": -0.0038,
+    "n": 3900,
+    "fav_expected": 0.5251,
+    "fav_actual": 0.521,
+    "diff": -0.004,
     "se": 0.0078,
-    "t": -0.48,
-    "roi": -0.0532,
+    "t": -0.52,
+    "roi": -0.0539,
     "draw_expected": 0.2412,
-    "draw_actual": 0.2449
+    "draw_actual": 0.2454
    },
    "after_break": {
     "after": {
@@ -13030,15 +12980,15 @@
      "draw_actual": 0.2077
     },
     "other": {
-     "n": 3400,
-     "fav_expected": 0.5238,
-     "fav_actual": 0.5194,
-     "diff": -0.0044,
+     "n": 3409,
+     "fav_expected": 0.5236,
+     "fav_actual": 0.5189,
+     "diff": -0.0047,
      "se": 0.0083,
-     "t": -0.53,
-     "roi": -0.056,
-     "draw_expected": 0.2417,
-     "draw_actual": 0.2503
+     "t": -0.57,
+     "roi": -0.0567,
+     "draw_expected": 0.2418,
+     "draw_actual": 0.2508
     },
     "goals_after": {
      "n": 491,
@@ -13056,29 +13006,29 @@
     }
    },
    "derbies": {
-    "n": 94,
+    "n": 95,
     "calib": {
-     "n": 94,
-     "fav_expected": 0.5394,
-     "fav_actual": 0.4894,
-     "diff": -0.05,
-     "se": 0.05,
-     "t": -1.0,
-     "roi": -0.161,
-     "draw_expected": 0.237,
-     "draw_actual": 0.3404
+     "n": 95,
+     "fav_expected": 0.5385,
+     "fav_actual": 0.4947,
+     "diff": -0.0437,
+     "se": 0.0498,
+     "t": -0.88,
+     "roi": -0.148,
+     "draw_expected": 0.2372,
+     "draw_actual": 0.3368
     }
    },
    "referees": [
     {
      "name": "L. D'hondt",
-     "n": 15,
-     "yellows": 5.0,
-     "reds": 0.33,
-     "fouls": 25.8,
-     "goals": 2.4,
-     "o45": 0.6,
-     "home_win": 0.4
+     "n": 14,
+     "yellows": 5.14,
+     "reds": 0.36,
+     "fouls": 26.1,
+     "goals": 2.29,
+     "o45": 0.643,
+     "home_win": 0.429
     },
     {
      "name": "Lawrence Visser",
@@ -13092,23 +13042,23 @@
     },
     {
      "name": "N. Laforge",
-     "n": 31,
-     "yellows": 4.32,
-     "reds": 0.23,
-     "fouls": 20.7,
-     "goals": 2.84,
-     "o45": 0.419,
-     "home_win": 0.419
+     "n": 29,
+     "yellows": 4.41,
+     "reds": 0.24,
+     "fouls": 20.8,
+     "goals": 2.76,
+     "o45": 0.414,
+     "home_win": 0.448
     },
     {
      "name": "K. Van Damme",
-     "n": 11,
-     "yellows": 4.18,
-     "reds": 0.64,
-     "fouls": 18.5,
-     "goals": 2.55,
-     "o45": 0.455,
-     "home_win": 0.455
+     "n": 10,
+     "yellows": 4.4,
+     "reds": 0.7,
+     "fouls": 18.9,
+     "goals": 2.5,
+     "o45": 0.5,
+     "home_win": 0.4
     },
     {
      "name": "Jasper Vergoote",
@@ -13122,13 +13072,23 @@
     },
     {
      "name": "B. Van Driessche",
-     "n": 22,
-     "yellows": 4.09,
-     "reds": 0.18,
-     "fouls": 22.1,
-     "goals": 2.36,
-     "o45": 0.409,
-     "home_win": 0.5
+     "n": 21,
+     "yellows": 4.1,
+     "reds": 0.19,
+     "fouls": 22.2,
+     "goals": 2.38,
+     "o45": 0.429,
+     "home_win": 0.524
+    },
+    {
+     "name": "N. Verboomen",
+     "n": 21,
+     "yellows": 4.05,
+     "reds": 0.38,
+     "fouls": 21.3,
+     "goals": 2.24,
+     "o45": 0.429,
+     "home_win": 0.476
     },
     {
      "name": "Nathan Verboomen",
@@ -13149,16 +13109,6 @@
      "goals": 2.58,
      "o45": 0.458,
      "home_win": 0.417
-    },
-    {
-     "name": "N. Verboomen",
-     "n": 22,
-     "yellows": 3.95,
-     "reds": 0.36,
-     "fouls": 21.1,
-     "goals": 2.45,
-     "o45": 0.409,
-     "home_win": 0.5
     },
     {
      "name": "Nicolas Laforge",
@@ -13201,34 +13151,34 @@
      "home_win": 0.455
     },
     {
+     "name": "B. Put",
+     "n": 16,
+     "yellows": 3.75,
+     "reds": 0.25,
+     "fouls": 20.9,
+     "goals": 2.94,
+     "o45": 0.312,
+     "home_win": 0.438
+    },
+    {
      "name": "J. Boterberg",
-     "n": 27,
-     "yellows": 3.67,
-     "reds": 0.19,
-     "fouls": 20.3,
-     "goals": 2.59,
-     "o45": 0.259,
-     "home_win": 0.296
+     "n": 25,
+     "yellows": 3.68,
+     "reds": 0.2,
+     "fouls": 20.7,
+     "goals": 2.72,
+     "o45": 0.24,
+     "home_win": 0.28
     },
     {
      "name": "L. Visser",
-     "n": 31,
-     "yellows": 3.61,
-     "reds": 0.26,
+     "n": 30,
+     "yellows": 3.6,
+     "reds": 0.27,
      "fouls": 21.5,
-     "goals": 3.45,
-     "o45": 0.355,
-     "home_win": 0.355
-    },
-    {
-     "name": "B. Put",
-     "n": 17,
-     "yellows": 3.59,
-     "reds": 0.24,
-     "fouls": 20.6,
-     "goals": 3.0,
-     "o45": 0.294,
-     "home_win": 0.412
+     "goals": 3.43,
+     "o45": 0.367,
+     "home_win": 0.367
     },
     {
      "name": "Jan Boterberg",
@@ -13272,13 +13222,13 @@
     },
     {
      "name": "J. Vergoote",
-     "n": 30,
-     "yellows": 2.87,
-     "reds": 0.2,
-     "fouls": 20.4,
-     "goals": 2.6,
-     "o45": 0.133,
-     "home_win": 0.367
+     "n": 28,
+     "yellows": 2.75,
+     "reds": 0.21,
+     "fouls": 20.5,
+     "goals": 2.71,
+     "o45": 0.107,
+     "home_win": 0.393
     },
     {
      "name": "M. Allaerts",
@@ -13302,13 +13252,13 @@
     },
     {
      "name": "W. Smet",
-     "n": 13,
+     "n": 12,
      "yellows": 2.0,
      "reds": 0,
-     "fouls": 21.9,
-     "goals": 3.62,
-     "o45": 0.077,
-     "home_win": 0.462
+     "fouls": 21.2,
+     "goals": 3.5,
+     "o45": 0.083,
+     "home_win": 0.5
     }
    ]
   },
@@ -13340,31 +13290,31 @@
      "away": 0.3159
     },
     "current": {
-     "n": 125,
-     "avg": 2.744,
-     "over25": 0.552,
-     "cards": 4.6,
-     "cards_o45": 0.472,
-     "corners": 9.17,
-     "corners_o95": 0.464,
-     "btts": 0.504,
-     "nil": 0.056,
-     "home": 0.408,
-     "draw": 0.224,
-     "away": 0.368
+     "n": 134,
+     "avg": 2.799,
+     "over25": 0.5448,
+     "cards": 4.57,
+     "cards_o45": 0.4701,
+     "corners": 9.31,
+     "corners_o95": 0.4776,
+     "btts": 0.5299,
+     "nil": 0.0522,
+     "home": 0.3955,
+     "draw": 0.2388,
+     "away": 0.3657
     },
     "all": {
-     "n": 4277,
-     "avg": 2.597,
-     "over25": 0.4866,
+     "n": 4286,
+     "avg": 2.599,
+     "over25": 0.4865,
      "cards": 5.08,
-     "cards_o45": 0.5735,
+     "cards_o45": 0.5731,
      "corners": 10.01,
-     "corners_o95": 0.5255,
-     "btts": 0.4835,
-     "nil": 0.072,
-     "home": 0.4405,
-     "draw": 0.245,
+     "corners_o95": 0.526,
+     "btts": 0.4844,
+     "nil": 0.0719,
+     "home": 0.44,
+     "draw": 0.2455,
      "away": 0.3145
     }
    },
@@ -13546,31 +13496,31 @@
      "away": 0.317
     },
     "2026/2027": {
-     "n": 125,
-     "avg": 2.744,
-     "over25": 0.552,
-     "cards": 4.6,
-     "cards_o45": 0.472,
-     "corners": 9.17,
-     "corners_o95": 0.464,
-     "btts": 0.504,
-     "nil": 0.056,
-     "home": 0.408,
-     "draw": 0.224,
-     "away": 0.368
+     "n": 134,
+     "avg": 2.799,
+     "over25": 0.5448,
+     "cards": 4.57,
+     "cards_o45": 0.4701,
+     "corners": 9.31,
+     "corners_o95": 0.4776,
+     "btts": 0.5299,
+     "nil": 0.0522,
+     "home": 0.3955,
+     "draw": 0.2388,
+     "away": 0.3657
     }
    },
    "toto": {
     "all": {
-     "n": 684,
-     "fav_expected": 0.6895,
-     "fav_actual": 0.7135,
-     "diff": 0.024,
+     "n": 686,
+     "fav_expected": 0.6894,
+     "fav_actual": 0.7143,
+     "diff": 0.0248,
      "se": 0.0176,
-     "t": 1.36,
-     "roi": 0.0049,
+     "t": 1.41,
+     "roi": 0.0061,
      "draw_expected": 0.1979,
-     "draw_actual": 0.1915
+     "draw_actual": 0.191
     },
     "2012-2019": {
      "n": 307,
@@ -13584,28 +13534,28 @@
      "draw_actual": 0.1922
     },
     "2019-2026": {
-     "n": 377,
-     "fav_expected": 0.6894,
-     "fav_actual": 0.7029,
-     "diff": 0.0135,
-     "se": 0.0238,
-     "t": 0.57,
-     "roi": -0.0113,
+     "n": 379,
+     "fav_expected": 0.6893,
+     "fav_actual": 0.7045,
+     "diff": 0.0151,
+     "se": 0.0237,
+     "t": 0.64,
+     "roi": -0.009,
      "draw_expected": 0.1945,
-     "draw_actual": 0.191
+     "draw_actual": 0.19
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 4277,
+    "n": 4286,
     "fav_expected": 0.5458,
-    "fav_actual": 0.5593,
-    "diff": 0.0135,
+    "fav_actual": 0.559,
+    "diff": 0.0132,
     "se": 0.0072,
-    "t": 1.87,
-    "roi": -0.0222,
+    "t": 1.83,
+    "roi": -0.0231,
     "draw_expected": 0.2453,
-    "draw_actual": 0.245
+    "draw_actual": 0.2455
    },
    "after_break": {
     "after": {
@@ -13620,15 +13570,15 @@
      "draw_actual": 0.2253
     },
     "other": {
-     "n": 3842,
-     "fav_expected": 0.5463,
-     "fav_actual": 0.5565,
-     "diff": 0.0102,
+     "n": 3851,
+     "fav_expected": 0.5464,
+     "fav_actual": 0.5562,
+     "diff": 0.0098,
      "se": 0.0076,
-     "t": 1.34,
-     "roi": -0.0294,
-     "draw_expected": 0.2451,
-     "draw_actual": 0.2473
+     "t": 1.29,
+     "roi": -0.0304,
+     "draw_expected": 0.245,
+     "draw_actual": 0.2477
     },
     "goals_after": {
      "n": 435,
@@ -13731,16 +13681,6 @@
      "home_win": 0.5
     },
     {
-     "name": "Miguel Nogueira",
-     "n": 14,
-     "yellows": 4.93,
-     "reds": 0.36,
-     "fouls": 27.0,
-     "goals": 2.57,
-     "o45": 0.5,
-     "home_win": 0.214
-    },
-    {
      "name": "F. Verissimo",
      "n": 10,
      "yellows": 4.8,
@@ -13781,6 +13721,16 @@
      "home_win": 0.5
     },
     {
+     "name": "Miguel Nogueira",
+     "n": 13,
+     "yellows": 4.62,
+     "reds": 0.38,
+     "fouls": 27.2,
+     "goals": 2.54,
+     "o45": 0.462,
+     "home_win": 0.231
+    },
+    {
      "name": "S. Guelho",
      "n": 9,
      "yellows": 4.33,
@@ -13791,16 +13741,6 @@
      "home_win": 0.444
     },
     {
-     "name": "Iancu Vasilica",
-     "n": 8,
-     "yellows": 4.25,
-     "reds": 0.62,
-     "fouls": 29.9,
-     "goals": 1.38,
-     "o45": 0.375,
-     "home_win": 0.125
-    },
-    {
      "name": "A. Rodrigues",
      "n": 9,
      "yellows": 4.11,
@@ -13809,16 +13749,6 @@
      "goals": 3.22,
      "o45": 0.444,
      "home_win": 0.444
-    },
-    {
-     "name": "Cláudio Pereira",
-     "n": 8,
-     "yellows": 4.0,
-     "reds": 0.25,
-     "fouls": 29.1,
-     "goals": 1.75,
-     "o45": 0.375,
-     "home_win": 0.125
     },
     {
      "name": "H. Carvalho",
@@ -13880,32 +13810,32 @@
      "away": 0.2831
     },
     "current": {
-     "n": 135,
-     "avg": 3.052,
-     "over25": 0.6074,
-     "cards": 4.02,
-     "cards_o45": 0.3407,
-     "corners": 9.29,
-     "corners_o95": 0.4741,
-     "btts": 0.4963,
-     "nil": 0.0444,
-     "home": 0.4667,
-     "draw": 0.1704,
-     "away": 0.363
+     "n": 144,
+     "avg": 2.979,
+     "over25": 0.5903,
+     "cards": 4.04,
+     "cards_o45": 0.3542,
+     "corners": 9.38,
+     "corners_o95": 0.4792,
+     "btts": 0.4931,
+     "nil": 0.0486,
+     "home": 0.4653,
+     "draw": 0.1875,
+     "away": 0.3472
     },
     "all": {
-     "n": 4753,
-     "avg": 2.796,
-     "over25": 0.5357,
+     "n": 4762,
+     "avg": 2.795,
+     "over25": 0.5353,
      "cards": 4.53,
-     "cards_o45": 0.4696,
-     "corners": 9.6,
-     "corners_o95": 0.489,
-     "btts": 0.5502,
-     "nil": 0.0734,
+     "cards_o45": 0.4699,
+     "corners": 9.61,
+     "corners_o95": 0.4892,
+     "btts": 0.55,
+     "nil": 0.0735,
      "home": 0.4542,
-     "draw": 0.2544,
-     "away": 0.2914
+     "draw": 0.2547,
+     "away": 0.2911
     }
    },
    "goals_by_season": {
@@ -14086,31 +14016,31 @@
      "away": 0.2876
     },
     "2026/2027": {
-     "n": 135,
-     "avg": 3.052,
-     "over25": 0.6074,
-     "cards": 4.02,
-     "cards_o45": 0.3407,
-     "corners": 9.29,
-     "corners_o95": 0.4741,
-     "btts": 0.4963,
-     "nil": 0.0444,
-     "home": 0.4667,
-     "draw": 0.1704,
-     "away": 0.363
+     "n": 144,
+     "avg": 2.979,
+     "over25": 0.5903,
+     "cards": 4.04,
+     "cards_o45": 0.3542,
+     "corners": 9.38,
+     "corners_o95": 0.4792,
+     "btts": 0.4931,
+     "nil": 0.0486,
+     "home": 0.4653,
+     "draw": 0.1875,
+     "away": 0.3472
     }
    },
    "toto": {
     "all": {
-     "n": 656,
-     "fav_expected": 0.6805,
-     "fav_actual": 0.7104,
-     "diff": 0.0298,
+     "n": 661,
+     "fav_expected": 0.6806,
+     "fav_actual": 0.708,
+     "diff": 0.0274,
      "se": 0.0181,
-     "t": 1.64,
-     "roi": 0.0103,
-     "draw_expected": 0.1939,
-     "draw_actual": 0.1738
+     "t": 1.52,
+     "roi": 0.0067,
+     "draw_expected": 0.1938,
+     "draw_actual": 0.1755
     },
     "2012-2019": {
      "n": 290,
@@ -14124,28 +14054,28 @@
      "draw_actual": 0.1897
     },
     "2019-2026": {
-     "n": 366,
-     "fav_expected": 0.6792,
-     "fav_actual": 0.7186,
-     "diff": 0.0394,
-     "se": 0.0243,
-     "t": 1.62,
-     "roi": 0.0257,
-     "draw_expected": 0.1903,
-     "draw_actual": 0.1612
+     "n": 371,
+     "fav_expected": 0.6793,
+     "fav_actual": 0.7143,
+     "diff": 0.035,
+     "se": 0.0242,
+     "t": 1.45,
+     "roi": 0.0191,
+     "draw_expected": 0.1902,
+     "draw_actual": 0.1644
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 4723,
-    "fav_expected": 0.5096,
-    "fav_actual": 0.5274,
-    "diff": 0.0178,
+    "n": 4732,
+    "fav_expected": 0.5098,
+    "fav_actual": 0.527,
+    "diff": 0.0172,
     "se": 0.0071,
-    "t": 2.52,
-    "roi": -0.0114,
-    "draw_expected": 0.2501,
-    "draw_actual": 0.256
+    "t": 2.44,
+    "roi": -0.0123,
+    "draw_expected": 0.25,
+    "draw_actual": 0.2563
    },
    "after_break": {
     "after": {
@@ -14160,15 +14090,15 @@
      "draw_actual": 0.2469
     },
     "other": {
-     "n": 4164,
-     "fav_expected": 0.5103,
-     "fav_actual": 0.5271,
-     "diff": 0.0168,
+     "n": 4173,
+     "fav_expected": 0.5105,
+     "fav_actual": 0.5267,
+     "diff": 0.0162,
      "se": 0.0075,
-     "t": 2.24,
-     "roi": -0.0125,
-     "draw_expected": 0.2497,
-     "draw_actual": 0.2572
+     "t": 2.15,
+     "roi": -0.0135,
+     "draw_expected": 0.2496,
+     "draw_actual": 0.2576
     },
     "goals_after": {
      "n": 562,
@@ -14232,13 +14162,13 @@
     },
     {
      "name": "O. Ergün",
-     "n": 16,
-     "yellows": 5.62,
+     "n": 15,
+     "yellows": 5.6,
      "reds": 0,
-     "fouls": 25.1,
-     "goals": 3.0,
-     "o45": 0.625,
-     "home_win": 0.688
+     "fouls": 24.9,
+     "goals": 3.13,
+     "o45": 0.6,
+     "home_win": 0.667
     },
     {
      "name": "A. Karaoğlan",
@@ -14321,14 +14251,14 @@
      "home_win": 0.364
     },
     {
-     "name": "Z. Küçük",
-     "n": 8,
-     "yellows": 4.62,
-     "reds": 0.25,
-     "fouls": 27.5,
-     "goals": 2.62,
-     "o45": 0.5,
-     "home_win": 0.375
+     "name": "C. Aydın",
+     "n": 11,
+     "yellows": 4.64,
+     "reds": 0.18,
+     "fouls": 28.0,
+     "goals": 2.82,
+     "o45": 0.545,
+     "home_win": 0.455
     },
     {
      "name": "Ç. Altay",
@@ -14351,26 +14281,6 @@
      "home_win": 0.727
     },
     {
-     "name": "C. Aydın",
-     "n": 12,
-     "yellows": 4.5,
-     "reds": 0.17,
-     "fouls": 28.3,
-     "goals": 2.75,
-     "o45": 0.5,
-     "home_win": 0.417
-    },
-    {
-     "name": "A. Şansalan",
-     "n": 12,
-     "yellows": 4.33,
-     "reds": 0.33,
-     "fouls": 23.1,
-     "goals": 2.58,
-     "o45": 0.583,
-     "home_win": 0.667
-    },
-    {
      "name": "Oguzhan Cakir",
      "n": 11,
      "yellows": 4.27,
@@ -14381,14 +14291,14 @@
      "home_win": 0.273
     },
     {
-     "name": "O. Çakır",
-     "n": 9,
-     "yellows": 4.0,
-     "reds": 0.11,
-     "fouls": 22.3,
-     "goals": 3.56,
-     "o45": 0.444,
-     "home_win": 0.556
+     "name": "A. Şansalan",
+     "n": 11,
+     "yellows": 4.09,
+     "reds": 0.27,
+     "fouls": 23.1,
+     "goals": 2.82,
+     "o45": 0.545,
+     "home_win": 0.727
     },
     {
      "name": "A. D. Kayatepe",
@@ -14399,6 +14309,16 @@
      "goals": 3.0,
      "o45": 0.417,
      "home_win": 0.583
+    },
+    {
+     "name": "O. Çakır",
+     "n": 8,
+     "yellows": 3.88,
+     "reds": 0,
+     "fouls": 22.0,
+     "goals": 3.75,
+     "o45": 0.375,
+     "home_win": 0.5
     },
     {
      "name": "O. Cakir",
@@ -14492,13 +14412,13 @@
     },
     {
      "name": "M. Türkmen",
-     "n": 10,
-     "yellows": 1.8,
+     "n": 9,
+     "yellows": 1.89,
      "reds": 0,
-     "fouls": 17.1,
-     "goals": 2.8,
-     "o45": 0.1,
-     "home_win": 0.8
+     "fouls": 17.7,
+     "goals": 2.44,
+     "o45": 0.111,
+     "home_win": 0.889
     }
    ]
   },
@@ -14530,32 +14450,32 @@
      "away": 0.3244
     },
     "current": {
-     "n": 97,
-     "avg": 2.773,
-     "over25": 0.5361,
-     "cards": 4.78,
-     "cards_o45": 0.5464,
-     "corners": 9.03,
-     "corners_o95": 0.433,
-     "btts": 0.4948,
-     "nil": 0.0619,
-     "home": 0.4845,
-     "draw": 0.2062,
-     "away": 0.3093
+     "n": 105,
+     "avg": 2.762,
+     "over25": 0.5429,
+     "cards": 4.73,
+     "cards_o45": 0.5333,
+     "corners": 9.2,
+     "corners_o95": 0.4571,
+     "btts": 0.5048,
+     "nil": 0.0667,
+     "home": 0.4857,
+     "draw": 0.219,
+     "away": 0.2952
     },
     "all": {
-     "n": 3576,
+     "n": 3584,
      "avg": 2.407,
-     "over25": 0.4463,
-     "cards": 5.18,
-     "cards_o45": 0.5946,
-     "corners": 8.71,
-     "corners_o95": 0.3778,
-     "btts": 0.4332,
-     "nil": 0.1012,
-     "home": 0.4583,
-     "draw": 0.2612,
-     "away": 0.2805
+     "over25": 0.4467,
+     "cards": 5.17,
+     "cards_o45": 0.5938,
+     "corners": 8.72,
+     "corners_o95": 0.3791,
+     "btts": 0.4336,
+     "nil": 0.1013,
+     "home": 0.4584,
+     "draw": 0.2614,
+     "away": 0.2801
     }
    },
    "goals_by_season": {
@@ -14736,31 +14656,31 @@
      "away": 0.3051
     },
     "2026/2027": {
-     "n": 97,
-     "avg": 2.773,
-     "over25": 0.5361,
-     "cards": 4.78,
-     "cards_o45": 0.5464,
-     "corners": 9.03,
-     "corners_o95": 0.433,
-     "btts": 0.4948,
-     "nil": 0.0619,
-     "home": 0.4845,
-     "draw": 0.2062,
-     "away": 0.3093
+     "n": 105,
+     "avg": 2.762,
+     "over25": 0.5429,
+     "cards": 4.73,
+     "cards_o45": 0.5333,
+     "corners": 9.2,
+     "corners_o95": 0.4571,
+     "btts": 0.5048,
+     "nil": 0.0667,
+     "home": 0.4857,
+     "draw": 0.219,
+     "away": 0.2952
     }
    },
    "toto": {
     "all": {
-     "n": 632,
-     "fav_expected": 0.6796,
-     "fav_actual": 0.6994,
-     "diff": 0.0197,
+     "n": 633,
+     "fav_expected": 0.6795,
+     "fav_actual": 0.6998,
+     "diff": 0.0203,
      "se": 0.0185,
-     "t": 1.07,
-     "roi": -0.0072,
+     "t": 1.1,
+     "roi": -0.0064,
      "draw_expected": 0.2091,
-     "draw_actual": 0.1978
+     "draw_actual": 0.1975
     },
     "2012-2019": {
      "n": 300,
@@ -14774,28 +14694,28 @@
      "draw_actual": 0.1833
     },
     "2019-2026": {
-     "n": 332,
-     "fav_expected": 0.6836,
-     "fav_actual": 0.6898,
-     "diff": 0.0062,
+     "n": 333,
+     "fav_expected": 0.6834,
+     "fav_actual": 0.6907,
+     "diff": 0.0073,
      "se": 0.0254,
-     "t": 0.24,
-     "roi": -0.0229,
+     "t": 0.29,
+     "roi": -0.0212,
      "draw_expected": 0.2025,
-     "draw_actual": 0.2108
+     "draw_actual": 0.2102
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 3548,
-    "fav_expected": 0.554,
-    "fav_actual": 0.5462,
-    "diff": -0.0078,
+    "n": 3556,
+    "fav_expected": 0.5541,
+    "fav_actual": 0.5464,
+    "diff": -0.0077,
     "se": 0.0079,
-    "t": -0.98,
-    "roi": -0.0757,
-    "draw_expected": 0.2503,
-    "draw_actual": 0.263
+    "t": -0.97,
+    "roi": -0.0756,
+    "draw_expected": 0.2502,
+    "draw_actual": 0.2632
    },
    "after_break": {
     "after": {
@@ -14810,15 +14730,15 @@
      "draw_actual": 0.2394
     },
     "other": {
-     "n": 2984,
-     "fav_expected": 0.5536,
-     "fav_actual": 0.5486,
-     "diff": -0.0051,
-     "se": 0.0087,
+     "n": 2992,
+     "fav_expected": 0.5538,
+     "fav_actual": 0.5488,
+     "diff": -0.005,
+     "se": 0.0086,
      "t": -0.58,
-     "roi": -0.07,
-     "draw_expected": 0.2504,
-     "draw_actual": 0.2674
+     "roi": -0.0699,
+     "draw_expected": 0.2503,
+     "draw_actual": 0.2677
     },
     "goals_after": {
      "n": 569,
@@ -14836,30 +14756,20 @@
     }
    },
    "derbies": {
-    "n": 150,
+    "n": 151,
     "calib": {
-     "n": 150,
-     "fav_expected": 0.5074,
-     "fav_actual": 0.4267,
-     "diff": -0.0808,
-     "se": 0.0398,
-     "t": -2.03,
-     "roi": -0.211,
-     "draw_expected": 0.2668,
-     "draw_actual": 0.32
+     "n": 151,
+     "fav_expected": 0.5075,
+     "fav_actual": 0.4238,
+     "diff": -0.0836,
+     "se": 0.0397,
+     "t": -2.11,
+     "roi": -0.2162,
+     "draw_expected": 0.2667,
+     "draw_actual": 0.3245
     }
    },
    "referees": [
-    {
-     "name": "I. Papadopoulos",
-     "n": 12,
-     "yellows": 6.5,
-     "reds": 0.33,
-     "fouls": 30.0,
-     "goals": 2.58,
-     "o45": 0.833,
-     "home_win": 0.5
-    },
     {
      "name": "A. Tzilos",
      "n": 10,
@@ -14871,14 +14781,24 @@
      "home_win": 0.2
     },
     {
+     "name": "I. Papadopoulos",
+     "n": 11,
+     "yellows": 6.18,
+     "reds": 0.27,
+     "fouls": 29.9,
+     "goals": 2.45,
+     "o45": 0.818,
+     "home_win": 0.455
+    },
+    {
      "name": "C. Vergetis",
-     "n": 14,
-     "yellows": 5.57,
-     "reds": 0.21,
-     "fouls": 32.7,
-     "goals": 1.21,
-     "o45": 0.5,
-     "home_win": 0.286
+     "n": 13,
+     "yellows": 5.77,
+     "reds": 0.23,
+     "fouls": 33.8,
+     "goals": 1.23,
+     "o45": 0.538,
+     "home_win": 0.231
     },
     {
      "name": "A. Tsakalidis",
@@ -14902,23 +14822,13 @@
     },
     {
      "name": "A. Evangelou",
-     "n": 17,
-     "yellows": 5.0,
-     "reds": 0.29,
-     "fouls": 24.6,
-     "goals": 2.65,
-     "o45": 0.529,
-     "home_win": 0.412
-    },
-    {
-     "name": "V. Fotias",
-     "n": 22,
-     "yellows": 4.68,
-     "reds": 0.27,
-     "fouls": 26.3,
-     "goals": 2.73,
-     "o45": 0.545,
-     "home_win": 0.364
+     "n": 16,
+     "yellows": 4.69,
+     "reds": 0.25,
+     "fouls": 24.0,
+     "goals": 2.75,
+     "o45": 0.5,
+     "home_win": 0.375
     },
     {
      "name": "S. Zampalas",
@@ -14931,6 +14841,26 @@
      "home_win": 0.556
     },
     {
+     "name": "V. Fotias",
+     "n": 21,
+     "yellows": 4.62,
+     "reds": 0.24,
+     "fouls": 26.4,
+     "goals": 2.71,
+     "o45": 0.524,
+     "home_win": 0.333
+    },
+    {
+     "name": "A. Katsikogiannis",
+     "n": 8,
+     "yellows": 4.38,
+     "reds": 0.5,
+     "fouls": 29.6,
+     "goals": 2.25,
+     "o45": 0.625,
+     "home_win": 0.375
+    },
+    {
      "name": "F. Polychronis",
      "n": 18,
      "yellows": 4.33,
@@ -14938,16 +14868,6 @@
      "fouls": 26.6,
      "goals": 2.72,
      "o45": 0.444,
-     "home_win": 0.444
-    },
-    {
-     "name": "A. Katsikogiannis",
-     "n": 9,
-     "yellows": 4.33,
-     "reds": 0.44,
-     "fouls": 30.6,
-     "goals": 2.33,
-     "o45": 0.556,
      "home_win": 0.444
     },
     {
@@ -17027,24 +16947,24 @@
      "away": 0.3233
     },
     "current": {
-     "n": 182,
-     "avg": 2.775,
-     "over25": 0.533,
-     "btts": 0.5385,
-     "nil": 0.0769,
-     "home": 0.4451,
-     "draw": 0.2582,
-     "away": 0.2967
+     "n": 192,
+     "avg": 2.766,
+     "over25": 0.5312,
+     "btts": 0.5365,
+     "nil": 0.0781,
+     "home": 0.4531,
+     "draw": 0.2604,
+     "away": 0.2865
     },
     "all": {
-     "n": 4568,
+     "n": 4578,
      "avg": 2.622,
-     "over25": 0.4877,
-     "btts": 0.516,
+     "over25": 0.4878,
+     "btts": 0.5159,
      "nil": 0.0771,
-     "home": 0.4107,
-     "draw": 0.25,
-     "away": 0.3393
+     "home": 0.4111,
+     "draw": 0.2501,
+     "away": 0.3388
     }
    },
    "goals_by_season": {
@@ -17199,27 +17119,27 @@
      "away": 0.4286
     },
     "2026/2027": {
-     "n": 182,
-     "avg": 2.775,
-     "over25": 0.533,
-     "btts": 0.5385,
-     "nil": 0.0769,
-     "home": 0.4451,
-     "draw": 0.2582,
-     "away": 0.2967
+     "n": 192,
+     "avg": 2.766,
+     "over25": 0.5312,
+     "btts": 0.5365,
+     "nil": 0.0781,
+     "home": 0.4531,
+     "draw": 0.2604,
+     "away": 0.2865
     }
    },
    "toto": {
     "all": {
-     "n": 339,
-     "fav_expected": 0.671,
-     "fav_actual": 0.6667,
-     "diff": -0.0043,
+     "n": 340,
+     "fav_expected": 0.6709,
+     "fav_actual": 0.6647,
+     "diff": -0.0062,
      "se": 0.0254,
-     "t": -0.17,
-     "roi": -0.0384,
+     "t": -0.25,
+     "roi": -0.0412,
      "draw_expected": 0.1986,
-     "draw_actual": 0.2124
+     "draw_actual": 0.2147
     },
     "2012-2019": {
      "n": 160,
@@ -17233,28 +17153,28 @@
      "draw_actual": 0.2313
     },
     "2019-2026": {
-     "n": 179,
-     "fav_expected": 0.6704,
-     "fav_actual": 0.6816,
-     "diff": 0.0111,
-     "se": 0.035,
-     "t": 0.32,
-     "roi": -0.0141,
-     "draw_expected": 0.1951,
-     "draw_actual": 0.1955
+     "n": 180,
+     "fav_expected": 0.6703,
+     "fav_actual": 0.6778,
+     "diff": 0.0074,
+     "se": 0.0349,
+     "t": 0.21,
+     "roi": -0.0196,
+     "draw_expected": 0.1952,
+     "draw_actual": 0.2
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 4568,
+    "n": 4578,
     "fav_expected": 0.4759,
     "fav_actual": 0.4788,
     "diff": 0.0029,
     "se": 0.0073,
     "t": 0.4,
-    "roi": -0.0428,
+    "roi": -0.0427,
     "draw_expected": 0.2642,
-    "draw_actual": 0.25
+    "draw_actual": 0.2501
    },
    "after_break": {
     "after": {
@@ -17269,15 +17189,15 @@
      "draw_actual": 0.2364
     },
     "other": {
-     "n": 4035,
-     "fav_expected": 0.4757,
+     "n": 4045,
+     "fav_expected": 0.4758,
      "fav_actual": 0.4781,
-     "diff": 0.0023,
+     "diff": 0.0024,
      "se": 0.0077,
-     "t": 0.3,
-     "roi": -0.045,
+     "t": 0.31,
+     "roi": -0.0448,
      "draw_expected": 0.2644,
-     "draw_actual": 0.2518
+     "draw_actual": 0.2519
     },
     "goals_after": {
      "n": 533,
@@ -18209,24 +18129,24 @@
      "away": 0.2769
     },
     "current": {
-     "n": 151,
-     "avg": 2.629,
-     "over25": 0.4702,
-     "btts": 0.457,
-     "nil": 0.0795,
-     "home": 0.4967,
-     "draw": 0.2384,
-     "away": 0.2649
+     "n": 159,
+     "avg": 2.686,
+     "over25": 0.4843,
+     "btts": 0.4717,
+     "nil": 0.0818,
+     "home": 0.4969,
+     "draw": 0.239,
+     "away": 0.2642
     },
     "all": {
-     "n": 4333,
-     "avg": 2.417,
-     "over25": 0.436,
-     "btts": 0.478,
-     "nil": 0.0969,
-     "home": 0.4302,
+     "n": 4341,
+     "avg": 2.42,
+     "over25": 0.4365,
+     "btts": 0.4785,
+     "nil": 0.097,
+     "home": 0.4303,
      "draw": 0.2767,
-     "away": 0.2931
+     "away": 0.293
     }
    },
    "goals_by_season": {
@@ -18371,27 +18291,27 @@
      "away": 0.2804
     },
     "2026/2027": {
-     "n": 151,
-     "avg": 2.629,
-     "over25": 0.4702,
-     "btts": 0.457,
-     "nil": 0.0795,
-     "home": 0.4967,
-     "draw": 0.2384,
-     "away": 0.2649
+     "n": 159,
+     "avg": 2.686,
+     "over25": 0.4843,
+     "btts": 0.4717,
+     "nil": 0.0818,
+     "home": 0.4969,
+     "draw": 0.239,
+     "away": 0.2642
     }
    },
    "toto": {
     "all": {
-     "n": 636,
+     "n": 637,
      "fav_expected": 0.6725,
-     "fav_actual": 0.6887,
-     "diff": 0.0162,
-     "se": 0.0186,
-     "t": 0.87,
-     "roi": -0.0135,
+     "fav_actual": 0.6876,
+     "diff": 0.0151,
+     "se": 0.0185,
+     "t": 0.82,
+     "roi": -0.015,
      "draw_expected": 0.2086,
-     "draw_actual": 0.2013
+     "draw_actual": 0.2025
     },
     "2012-2019": {
      "n": 312,
@@ -18405,28 +18325,28 @@
      "draw_actual": 0.2276
     },
     "2019-2026": {
-     "n": 324,
-     "fav_expected": 0.6706,
-     "fav_actual": 0.7191,
-     "diff": 0.0485,
+     "n": 325,
+     "fav_expected": 0.6705,
+     "fav_actual": 0.7169,
+     "diff": 0.0464,
      "se": 0.026,
-     "t": 1.86,
-     "roi": 0.0342,
+     "t": 1.79,
+     "roi": 0.031,
      "draw_expected": 0.2085,
-     "draw_actual": 0.1759
+     "draw_actual": 0.1785
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 4330,
-    "fav_expected": 0.5054,
+    "n": 4338,
+    "fav_expected": 0.5055,
     "fav_actual": 0.506,
-    "diff": 0.0006,
+    "diff": 0.0005,
     "se": 0.0074,
-    "t": 0.08,
-    "roi": -0.0559,
+    "t": 0.07,
+    "roi": -0.0561,
     "draw_expected": 0.2679,
-    "draw_actual": 0.2767
+    "draw_actual": 0.2766
    },
    "after_break": {
     "after": {
@@ -18441,15 +18361,15 @@
      "draw_actual": 0.2907
     },
     "other": {
-     "n": 4244,
-     "fav_expected": 0.5053,
+     "n": 4252,
+     "fav_expected": 0.5054,
      "fav_actual": 0.5045,
      "diff": -0.0009,
      "se": 0.0074,
      "t": -0.12,
-     "roi": -0.0591,
-     "draw_expected": 0.2679,
-     "draw_actual": 0.2764
+     "roi": -0.0593,
+     "draw_expected": 0.2678,
+     "draw_actual": 0.2763
     },
     "goals_after": {
      "n": 86,
@@ -18463,17 +18383,17 @@
     }
    },
    "derbies": {
-    "n": 93,
+    "n": 94,
     "calib": {
-     "n": 93,
-     "fav_expected": 0.5013,
-     "fav_actual": 0.5484,
-     "diff": 0.047,
-     "se": 0.0507,
-     "t": 0.93,
-     "roi": 0.05,
-     "draw_expected": 0.2657,
-     "draw_actual": 0.2581
+     "n": 94,
+     "fav_expected": 0.501,
+     "fav_actual": 0.5426,
+     "diff": 0.0416,
+     "se": 0.0504,
+     "t": 0.82,
+     "roi": 0.0388,
+     "draw_expected": 0.2658,
+     "draw_actual": 0.2553
     }
    },
    "referees": []
@@ -19088,24 +19008,24 @@
      "away": 0.293
     },
     "current": {
-     "n": 102,
-     "avg": 3.657,
-     "over25": 0.7255,
-     "btts": 0.6961,
-     "nil": 0.0392,
-     "home": 0.4216,
-     "draw": 0.2549,
-     "away": 0.3235
+     "n": 107,
+     "avg": 3.645,
+     "over25": 0.729,
+     "btts": 0.7009,
+     "nil": 0.0374,
+     "home": 0.4112,
+     "draw": 0.2617,
+     "away": 0.3271
     },
     "all": {
-     "n": 2777,
-     "avg": 3.027,
-     "over25": 0.5841,
-     "btts": 0.597,
-     "nil": 0.0515,
-     "home": 0.4346,
-     "draw": 0.256,
-     "away": 0.3093
+     "n": 2782,
+     "avg": 3.028,
+     "over25": 0.5845,
+     "btts": 0.5974,
+     "nil": 0.0514,
+     "home": 0.4342,
+     "draw": 0.2563,
+     "away": 0.3095
     }
    },
    "goals_by_season": {
@@ -19250,27 +19170,27 @@
      "away": 0.3509
     },
     "2026/2027": {
-     "n": 102,
-     "avg": 3.657,
-     "over25": 0.7255,
-     "btts": 0.6961,
-     "nil": 0.0392,
-     "home": 0.4216,
-     "draw": 0.2549,
-     "away": 0.3235
+     "n": 107,
+     "avg": 3.645,
+     "over25": 0.729,
+     "btts": 0.7009,
+     "nil": 0.0374,
+     "home": 0.4112,
+     "draw": 0.2617,
+     "away": 0.3271
     }
    },
    "toto": {
     "all": {
-     "n": 363,
-     "fav_expected": 0.677,
-     "fav_actual": 0.6556,
-     "diff": -0.0213,
-     "se": 0.0245,
-     "t": -0.87,
-     "roi": -0.0619,
+     "n": 364,
+     "fav_expected": 0.6768,
+     "fav_actual": 0.6538,
+     "diff": -0.023,
+     "se": 0.0244,
+     "t": -0.94,
+     "roi": -0.0645,
      "draw_expected": 0.1896,
-     "draw_actual": 0.2231
+     "draw_actual": 0.2225
     },
     "2012-2019": {
      "n": 159,
@@ -19284,28 +19204,28 @@
      "draw_actual": 0.239
     },
     "2019-2026": {
-     "n": 204,
-     "fav_expected": 0.6792,
-     "fav_actual": 0.6716,
-     "diff": -0.0076,
-     "se": 0.0326,
-     "t": -0.23,
-     "roi": -0.0422,
+     "n": 205,
+     "fav_expected": 0.6789,
+     "fav_actual": 0.6683,
+     "diff": -0.0106,
+     "se": 0.0325,
+     "t": -0.33,
+     "roi": -0.0468,
      "draw_expected": 0.1848,
-     "draw_actual": 0.2108
+     "draw_actual": 0.2098
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 2774,
+    "n": 2779,
     "fav_expected": 0.5059,
-    "fav_actual": 0.5043,
-    "diff": -0.0015,
+    "fav_actual": 0.5041,
+    "diff": -0.0018,
     "se": 0.0093,
-    "t": -0.17,
-    "roi": -0.0462,
+    "t": -0.19,
+    "roi": -0.0467,
     "draw_expected": 0.244,
-    "draw_actual": 0.2559
+    "draw_actual": 0.2562
    },
    "after_break": {
     "after": {
@@ -19320,15 +19240,15 @@
      "draw_actual": 0.256
     },
     "other": {
-     "n": 2399,
-     "fav_expected": 0.5064,
-     "fav_actual": 0.504,
-     "diff": -0.0025,
+     "n": 2404,
+     "fav_expected": 0.5065,
+     "fav_actual": 0.5037,
+     "diff": -0.0027,
      "se": 0.01,
-     "t": -0.25,
-     "roi": -0.046,
+     "t": -0.27,
+     "roi": -0.0465,
      "draw_expected": 0.2439,
-     "draw_actual": 0.2559
+     "draw_actual": 0.2562
     },
     "goals_after": {
      "n": 375,
@@ -19381,24 +19301,24 @@
      "away": 0.2786
     },
     "current": {
-     "n": 537,
-     "avg": 3.227,
-     "over25": 0.6369,
-     "btts": 0.6313,
-     "nil": 0.0447,
-     "home": 0.4711,
-     "draw": 0.2458,
-     "away": 0.2831
+     "n": 538,
+     "avg": 3.223,
+     "over25": 0.6357,
+     "btts": 0.6301,
+     "nil": 0.0446,
+     "home": 0.4721,
+     "draw": 0.2454,
+     "away": 0.2825
     },
     "all": {
-     "n": 6205,
+     "n": 6206,
      "avg": 2.928,
-     "over25": 0.5729,
-     "btts": 0.5826,
+     "over25": 0.5728,
+     "btts": 0.5825,
      "nil": 0.0633,
      "home": 0.4932,
-     "draw": 0.2524,
-     "away": 0.2545
+     "draw": 0.2523,
+     "away": 0.2544
     }
    },
    "goals_by_season": {
@@ -19543,27 +19463,27 @@
      "away": 0.3074
     },
     "2026": {
-     "n": 537,
-     "avg": 3.227,
-     "over25": 0.6369,
-     "btts": 0.6313,
-     "nil": 0.0447,
-     "home": 0.4711,
-     "draw": 0.2458,
-     "away": 0.2831
+     "n": 538,
+     "avg": 3.223,
+     "over25": 0.6357,
+     "btts": 0.6301,
+     "nil": 0.0446,
+     "home": 0.4721,
+     "draw": 0.2454,
+     "away": 0.2825
     }
    },
    "toto": {
     "all": {
-     "n": 752,
+     "n": 753,
      "fav_expected": 0.6712,
-     "fav_actual": 0.6729,
-     "diff": 0.0017,
+     "fav_actual": 0.6733,
+     "diff": 0.0021,
      "se": 0.0171,
-     "t": 0.1,
-     "roi": -0.0261,
+     "t": 0.13,
+     "roi": -0.0255,
      "draw_expected": 0.1927,
-     "draw_actual": 0.2061
+     "draw_actual": 0.2058
     },
     "2012-2019": {
      "n": 334,
@@ -19577,26 +19497,26 @@
      "draw_actual": 0.2066
     },
     "2019-2026": {
-     "n": 418,
+     "n": 419,
      "fav_expected": 0.6729,
-     "fav_actual": 0.6651,
-     "diff": -0.0078,
+     "fav_actual": 0.6659,
+     "diff": -0.007,
      "se": 0.0229,
-     "t": -0.34,
-     "roi": -0.0389,
+     "t": -0.31,
+     "roi": -0.0377,
      "draw_expected": 0.1871,
-     "draw_actual": 0.2057
+     "draw_actual": 0.2053
     },
     "confirmed": false
    },
    "favourites": {
-    "n": 6204,
-    "fav_expected": 0.5075,
-    "fav_actual": 0.5061,
+    "n": 6205,
+    "fav_expected": 0.5076,
+    "fav_actual": 0.5062,
     "diff": -0.0014,
     "se": 0.0062,
-    "t": -0.23,
-    "roi": -0.0466,
+    "t": -0.22,
+    "roi": -0.0465,
     "draw_expected": 0.2463,
     "draw_actual": 0.2524
    },
@@ -19613,13 +19533,13 @@
      "draw_actual": 0.2588
     },
     "other": {
-     "n": 6119,
+     "n": 6120,
      "fav_expected": 0.5075,
-     "fav_actual": 0.5066,
-     "diff": -0.0009,
+     "fav_actual": 0.5067,
+     "diff": -0.0008,
      "se": 0.0063,
-     "t": -0.14,
-     "roi": -0.0455,
+     "t": -0.13,
+     "roi": -0.0454,
      "draw_expected": 0.2463,
      "draw_actual": 0.2523
     },
@@ -19664,12 +19584,12 @@
    "draw_actual": 0.258
   },
   "other": {
-   "n": 153978,
+   "n": 154202,
    "fav_expected": 0.5022,
    "fav_actual": 0.5018,
    "diff": -0.0004,
    "se": 0.0012,
-   "t": -0.3,
+   "t": -0.31,
    "roi": -0.047,
    "draw_expected": 0.2585,
    "draw_actual": 0.264
@@ -19708,14 +19628,14 @@
    "draw_actual": 0.2659
   },
   "other_2019_2026": {
-   "n": 82961,
-   "fav_expected": 0.5036,
+   "n": 83185,
+   "fav_expected": 0.5037,
    "fav_actual": 0.5022,
    "diff": -0.0015,
    "se": 0.0017,
-   "t": -0.86,
-   "roi": -0.0481,
-   "draw_expected": 0.2553,
+   "t": -0.87,
+   "roi": -0.0482,
+   "draw_expected": 0.2552,
    "draw_actual": 0.2625
   },
   "low_band_after": {
@@ -19730,14 +19650,14 @@
    "draw_actual": 0.1911
   },
   "low_band_other": {
-   "n": 17957,
+   "n": 17990,
    "fav_expected": 0.6775,
    "fav_actual": 0.6794,
    "diff": 0.0019,
    "se": 0.0035,
-   "t": 0.54,
+   "t": 0.55,
    "roi": -0.0267,
-   "draw_expected": 0.1987,
+   "draw_expected": 0.1986,
    "draw_actual": 0.1976
   }
  },
